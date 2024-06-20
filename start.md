@@ -7,7 +7,7 @@ Start by this tutorial to quickly get an idea how the program work.
 - [The program screen](The program screen)
 - [Connecting the equipment](Connecting the equipment)
 - [Global configuration](Global configuration)
-- [Focusing](Focusing)
+- [Focusing.md](Focusing)
 - [Simple capture](Simple capture)
 - [Plate solving](Plate solving)
 - [Automated sequence](Automated sequence)

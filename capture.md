@@ -6,11 +6,11 @@ alt="tool_capture.png" />
 This tool is to take a series of exposures.
 
 Set the **Exposure time**, the **Gain** and **Offset** if supported and
-activated in the [options](preferences#camera), and the **Binning** to
+activated in the [options](preferences.md#camera), and the **Binning** to
 use. Also the camera lens **F-Stop** when using a supported INDI DSLR.
 
 If you activate the "stacking option" in the
-[preferences](preferences#camera) you also see a **Stacking count**
+[preferences](preferences.md#camera) you also see a **Stacking count**
 value. This is the number of exposure it accumulate to save in a single
 file.
 

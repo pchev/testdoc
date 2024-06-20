@@ -4,32 +4,31 @@
 
 **Tutorial**
 
--   [The program screen](The program screen)
--   [Connecting the equipment](Connecting the equipment)
--   [Global configuration](Global configuration)
--   [Focusing](Focusing)
--   [Simple capture](Simple capture)
--   [Plate solving](Plate solving)
--   [Automated sequence](Automated sequence)
--   [Video tutorial](Video tutorial)
--   [FAQ](FAQ)
+- [The program screen](The program screen)
+- [Connecting the equipment](Connecting the equipment)
+- [Global configuration](Global configuration)
+- [Focusing](Focusing)
+- [Simple capture](Simple capture)
+- [Plate solving](Plate solving)
+- [Automated sequence](Automated sequence)
+- [Video tutorial](Video tutorial)
+- [FAQ](FAQ)
 
 **Reference Manual**
 
--   [Menu File](File)
-    -   [Open FITS or picture file](Open FITS or picture file)
-    -   [Save FITS file](Save FITS file)
-    -   [Save picture file](Save picture file)
-    -   [Bad pixel map](Bad pixel map)
-    -   [Dark frame](Dark frame)
-    -   [Flat frame](Flat frame)
-    -   [Open reference image](Open reference image)
-    -   [Clear reference image](Open reference image)
--   [Menu Edit](Edit)
+- [Menu File](File)
+  - [Open FITS or picture file](Open FITS or picture file)
+  - [Save FITS file](Save FITS file)
+  - [Save picture file](Save picture file)
+  - [Bad pixel map](Bad pixel map)
+  - [Dark frame](Dark frame)
+  - [Flat frame](Flat frame)
+  - [Open reference image](Open reference image)
+  - [Clear reference image](Open reference image)
+- [Menu Edit](Edit)
 
-```{=html}
 <!-- -->
-```
+
       *[[Devices Setup]]
         *[[devices_setup#Interface]]
         *[[devices_setup#INDI devices]]
@@ -115,10 +114,10 @@
 
 **Installation**
 
--   [Installation on Ubuntu, Debian](Installation on Ubuntu)
--   [Installation on Linux](Installation on Linux)
--   [Installation on Windows](Installation on Windows)
--   [Installation on macOS](Installation on Mac OS X)
--   [Installation of Hyperleda database](Hyperleda database)
--   [Compilation](Compilation)
--   [External dependencies](start#external_dependencies)
+- [Installation on Ubuntu, Debian](Installation on Ubuntu)
+- [Installation on Linux](Installation on Linux)
+- [Installation on Windows](Installation on Windows)
+- [Installation on macOS](Installation on Mac OS X)
+- [Installation of Hyperleda database](Hyperleda database)
+- [Compilation](Compilation)
+- [External dependencies](start#external_dependencies)

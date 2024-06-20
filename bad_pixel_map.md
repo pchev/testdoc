@@ -56,7 +56,7 @@ Apply to current image**
 If you still see some not removed hot pixel you can retry the procedure
 after setting a lower value for [sigma](preferences#preview).
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Possible errors
 

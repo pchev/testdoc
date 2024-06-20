@@ -27,8 +27,8 @@ sequence](sequence#add_a_script).
 
 Only two common function have a button to take an action:
 
--   **Park** to park the dome at the end of the night.
--   **Slave** to start mount slaving.
+- **Park** to park the dome at the end of the night.
+- **Slave** to start mount slaving.
 
 But if you want you can also define in the [dome
 preference](preferences#dome) to park/unpark the dome along with the

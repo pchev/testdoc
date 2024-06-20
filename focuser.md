@@ -41,7 +41,7 @@ position. The maximum offset 800 as shown should be selected such that
 the HFD value at the beginning and end is above the **Start HFD
 focus**=20 so in this example 25.
 
-`<div style="page-break-before: always !important;"/>`{=html} **Steps to
+<div style="page-break-before: always !important;"/> **Steps to
 follow**  
 If you are using filters, select the luminance filter. Start an preview
 loop of about one second exposure and center on and select a bright
@@ -81,22 +81,22 @@ focuser position.
 
 Check the following important points before you continue:
 
--   The curve must be centered with top left and right about at the same
-    level focus in the middle.
--   It must extent to about the double of the value of Near focus HFD in
-    the options, indicated by a blue line here.
--   The two branches of the V must show a long linear part, specifically
-    on the side of the base of the focus direction arrow (right on the
-    screen shot).
--   The branches must not flatten on the top. If you remark such
-    behavior you must reduce the Max offset value.
--   The move direction should be such that the learn routine moves the
-    focuser in the same the direction as you have to adjust the focuser
-    manually during the night when it is cooling down. If not change the
-    direction in settings. For a reflector (mirrors) type of telescope
-    you typically have to turn the focuser out if the temperature drops.
-    For a refractor (lenses) type of telescope you typically have to
-    turn the focuser in.
+- The curve must be centered with top left and right about at the same
+  level focus in the middle.
+- It must extent to about the double of the value of Near focus HFD in
+  the options, indicated by a blue line here.
+- The two branches of the V must show a long linear part, specifically
+  on the side of the base of the focus direction arrow (right on the
+  screen shot).
+- The branches must not flatten on the top. If you remark such behavior
+  you must reduce the Max offset value.
+- The move direction should be such that the learn routine moves the
+  focuser in the same the direction as you have to adjust the focuser
+  manually during the night when it is cooling down. If not change the
+  direction in settings. For a reflector (mirrors) type of telescope you
+  typically have to turn the focuser out if the temperature drops. For a
+  refractor (lenses) type of telescope you typically have to turn the
+  focuser in.
 
 At the center of the V with the points marked in red.  
 It is important to exclude this points from the linear regression and

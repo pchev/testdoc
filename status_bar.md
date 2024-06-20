@@ -28,10 +28,10 @@ the image
 After the exposure time as elapsed the remaining time is replaced by the
 advance of the image reading process:
 
--   **Downloading**: the image is transferred from the camera to the
-    driver.
--   **Read image**: the image is read from the driver by the program.
--   **Display**: the image is processed to show the preview on screen.
+- **Downloading**: the image is transferred from the camera to the
+  driver.
+- **Read image**: the image is read from the driver by the program.
+- **Display**: the image is processed to show the preview on screen.
 
 ------------------------------------------------------------------------
 
@@ -40,12 +40,12 @@ advance of the image reading process:
 When the mouse cursor is moved over the image the following information
 is show in the left part of the status bar:
 
--   The X/Y image coordinate of the cursor.
--   The pixel intensity.
--   The HFD and FWHM of the star under the cursor.
--   The star total Flux and Signal-to-noise ratio.
--   If the image is plate solved it also show the Right ascension and
-    Declination of the cursor position, using the apparent coordinates
-    if the telescope mount use the coordinates of the date, or J2000 if
-    the telescope use this system. It show the apparent coordinates if
-    no telescope is connected.
+- The X/Y image coordinate of the cursor.
+- The pixel intensity.
+- The HFD and FWHM of the star under the cursor.
+- The star total Flux and Signal-to-noise ratio.
+- If the image is plate solved it also show the Right ascension and
+  Declination of the cursor position, using the apparent coordinates if
+  the telescope mount use the coordinates of the date, or J2000 if the
+  telescope use this system. It show the apparent coordinates if no
+  telescope is connected.

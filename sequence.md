@@ -1,4 +1,4 @@
-\~\~TOC 2-4\~\~
+\~~TOC 2-4\~~
 
 # Sequence Tool
 
@@ -46,29 +46,28 @@ You can edit a sequence while it is running but there is some limitation
 to ensure consistency and be sure you get the required number of
 exposure with the new parameters:
 
--   The option "Record restart information" must be checked.
--   No autofocus or slewing operation are now active.
--   Current camera exposure continue normally during the editing but a
-    new exposure is not started until the editor is closed.
--   Change to future target is applied without limitation.
--   Change to already complete target is used only for an eventual
-    future repetition.
--   The following action are taken if the running target is modified:
-    -   If changing only the repeat count or the autofocus option the
-        sequence will continue.
-    -   If changing the object name, the coordinates or the rotator
-        angle, the sequence is stopped and restarted with the new
-        parameters.
--   The following action are taken if the running step is modified:
-    -   If changing only the total number of exposure, the dithering or
-        autofocus frequency, the sequence will continue.
-    -   If changing the description, exposure time, frame type, binning,
-        filter, gain or offset, the current step is interrupted and the
-        sequence is restarted with the new parameters.
+- The option "Record restart information" must be checked.
+- No autofocus or slewing operation are now active.
+- Current camera exposure continue normally during the editing but a new
+  exposure is not started until the editor is closed.
+- Change to future target is applied without limitation.
+- Change to already complete target is used only for an eventual future
+  repetition.
+- The following action are taken if the running target is modified:
+  - If changing only the repeat count or the autofocus option the
+    sequence will continue.
+  - If changing the object name, the coordinates or the rotator angle,
+    the sequence is stopped and restarted with the new parameters.
+- The following action are taken if the running step is modified:
+  - If changing only the total number of exposure, the dithering or
+    autofocus frequency, the sequence will continue.
+  - If changing the description, exposure time, frame type, binning,
+    filter, gain or offset, the current step is interrupted and the
+    sequence is restarted with the new parameters.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ## Sequence editor
 
@@ -100,7 +99,7 @@ space for more targets.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ## Target list
 
@@ -249,7 +248,7 @@ eclipse sequence.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Set a switch
 
@@ -348,17 +347,17 @@ complete.
 The option **Clear restart information on repeat** define how **Repeat
 the whole list** manage the completion of individual targets.
 
--   If checked (default option), the targets already completed on the
-    previous pass are re-done completely from the start. If the target
-    plan define 5 images of M13 and the number of whole list repetition
-    is 10 you end with 50 images of M13.
--   If unchecked, the target completion is not reset when the whole list
-    is repeated. This meant that targets already completed are not done
-    again. In the previous example you only get 5 images of M13. A
-    typical use is a "Messier marathon", you want 1 image of every
-    Messier object taken when the elevation is high enough. For that you
-    repeat the full Messier list of targets all the night and not redo
-    the objects previously taken, only the new that are now high enough.
+- If checked (default option), the targets already completed on the
+  previous pass are re-done completely from the start. If the target
+  plan define 5 images of M13 and the number of whole list repetition is
+  10 you end with 50 images of M13.
+- If unchecked, the target completion is not reset when the whole list
+  is repeated. This meant that targets already completed are not done
+  again. In the previous example you only get 5 images of M13. A typical
+  use is a "Messier marathon", you want 1 image of every Messier object
+  taken when the elevation is high enough. For that you repeat the full
+  Messier list of targets all the night and not redo the objects
+  previously taken, only the new that are now high enough.
 
 You can force a sequence to restart from the beginning by using the
 **Reset** button in the Sequence tool.
@@ -408,7 +407,7 @@ terminated.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Import a mosaic from the planetarium
 
@@ -416,27 +415,27 @@ You can import a mosaic definition from the HNSKY or Cartes du
 Ciel/Skychart planetarium. Be sure you connect to the planetarium before
 you start.
 
--   Take a preview image, plate solve and [send the image
-    frame](right_click_menu#resolve_and_show_image_frame_in_planetarium)
-    to the planetarium. This ensure the planetarium know your exact CCD
-    frame size and orientation.
--   Use the instruction from the planetarium software
-    [HNSKY](https://www.hnsky.org/help/uk/hnsky.htm#cross) or
-    [Skychart](https://www.ap-i.net/skychartmedia/mosaic_tool)
-    to create the mosaic.  
-    <img src="media/mosaic_cdc.png" width="300" />  
-    <img src="media/mosaic_import.png" class="align-right"
-    width="220" />
--   Give a name to the mosaic frame, this will be the target name prefix
-    in the sequence.
--   In the CCDciel sequence editor, click the "Insert rows" button,
-    select the menu "From planetarium".
--   For HNSKY select from the right click menu "Export via server / All
-    frames".
--   For Skychart click the button "Send via server". You can also save
-    the mosaic to a file, then use the menu "Import mosaic".
--   Close the planetarium import tool and adjust any option you want to
-    take the images.
+- Take a preview image, plate solve and [send the image
+  frame](right_click_menu#resolve_and_show_image_frame_in_planetarium)
+  to the planetarium. This ensure the planetarium know your exact CCD
+  frame size and orientation.
+- Use the instruction from the planetarium software
+  [HNSKY](https://www.hnsky.org/help/uk/hnsky.htm#cross) or
+  [Skychart](https://www.ap-i.net/skychartmedia/mosaic_tool)
+  to create the mosaic.  
+  <img src="media/mosaic_cdc.png" width="300" />  
+  <img src="media/mosaic_import.png" class="align-right"
+  width="220" />
+- Give a name to the mosaic frame, this will be the target name prefix
+  in the sequence.
+- In the CCDciel sequence editor, click the "Insert rows" button, select
+  the menu "From planetarium".
+- For HNSKY select from the right click menu "Export via server / All
+  frames".
+- For Skychart click the button "Send via server". You can also save the
+  mosaic to a file, then use the menu "Import mosaic".
+- Close the planetarium import tool and adjust any option you want to
+  take the images.
 
 <img src="media/mosaic_cdc2.png" width="600" />
 
@@ -481,7 +480,7 @@ button at the bottom right of the window.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ## Plan steps list
 

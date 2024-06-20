@@ -19,10 +19,10 @@ curvature.
 
 Select the method to display the result:
 
--   **Octagon** based on HFD values at the center and eight peripheral
-    area.
--   **Triangle** with adjustable orientation to match the tilt corrector
-    screw.
+- **Octagon** based on HFD values at the center and eight peripheral
+  area.
+- **Triangle** with adjustable orientation to match the tilt corrector
+  screw.
 
 Click **Inspect** to analyze the current image.  
 Click **Start** to start a [preview](preview) loop and analyze each
@@ -55,7 +55,7 @@ between the field flattener and the camera. But be careful to first
 remove tilt and get a precise focus at the image center, otherwise this
 value is meaningless.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### 9 panel image
 

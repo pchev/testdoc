@@ -5,11 +5,11 @@ width="120" />
 
 Open the [Capture](Capture) tab and set the required options:
 
--   The exposure time
--   The binning
--   The name of the object
--   The number of exposures to take
--   Be sure the type is Light, other setting may let the shutter closed!
+- The exposure time
+- The binning
+- The name of the object
+- The number of exposures to take
+- Be sure the type is Light, other setting may let the shutter closed!
 
 You can also choose to dither between exposures and to regularly adjust
 the auto-focus.

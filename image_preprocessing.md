@@ -27,13 +27,13 @@ otherwise the script will not work.
 In the [file preferences](preferences#files) you **must** set the
 following:
 
--   **Separator** must be **\_**
--   **FITS file extension** must be **.fits**
--   For **File name option** you must check only "Object name" and if
-    using a filter wheel also set "Filter". It is very important that
-    "Date(UT)/Sequence" and any other option remain unchecked.
--   For **Folder name options** you must check only "Subfolder by frame
-    type". It is very important that any other option remain unchecked.
+- **Separator** must be **\_**
+- **FITS file extension** must be **.fits**
+- For **File name option** you must check only "Object name" and if
+  using a filter wheel also set "Filter". It is very important that
+  "Date(UT)/Sequence" and any other option remain unchecked.
+- For **Folder name options** you must check only "Subfolder by frame
+  type". It is very important that any other option remain unchecked.
 
 <img src="media/filename1.png" width="250" />
 <img src="media/filename2.png" width="250" />
@@ -49,12 +49,12 @@ Siril operations and messages.
 As it is not possible to make standard script that adapt to every use
 case you must be careful of the following condition before to use them:
 
--   Follow the file and folder naming convention.
--   All the light frames must be taken on the same condition with
-    respect to the temperature, gain and exposure time.
--   The dark must correspond to the light exposure condition.
--   The master flat is mandatory. If you not want to use a flat, create
-    a fits file filled with a uniform value.
+- Follow the file and folder naming convention.
+- All the light frames must be taken on the same condition with respect
+  to the temperature, gain and exposure time.
+- The dark must correspond to the light exposure condition.
+- The master flat is mandatory. If you not want to use a flat, create a
+  fits file filled with a uniform value.
 
 ### Take and process Bias
 

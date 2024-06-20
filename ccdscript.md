@@ -45,7 +45,7 @@ window.
 
 The top button are related to the debugging function as describe below.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ## Script debugger
 

@@ -91,7 +91,7 @@ declination movement change of direction.
 The result is set in the Option tab where you can activate or not the
 automatic backlash compensation.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Tab Guider
 
@@ -127,7 +127,7 @@ pulse duration).
 In the XY-graph there is small checkmark to change the unit from pixels
 to arcseconds.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Tab Camera
 
@@ -167,7 +167,7 @@ the middle. For more stretching move the slider to the right.
 **Luminosity** For your guide camera view. Move the slider to the right
 for more brightness.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Tab Options
 
@@ -176,117 +176,107 @@ alt="internal_guider3.png" />
 
 <u>Options</u>
 
--   **Shortest guide pulse.** This setting will block any guide pulse
-    lower then the setting. At low duration values the guides pulse
-    effect become so inaccurate that the resulting error can become
-    larger then the intended correction. Blocking too short pulses will
-    improve the stability. Default is 40 ms. Equivalent Minimum Move
-    value is given below.
+- **Shortest guide pulse.** This setting will block any guide pulse
+  lower then the setting. At low duration values the guides pulse effect
+  become so inaccurate that the resulting error can become larger then
+  the intended correction. Blocking too short pulses will improve the
+  stability. Default is 40 ms. Equivalent Minimum Move value is given
+  below.
 
-```{=html}
 <!-- -->
-```
--   **Longest guide pulse.** The longest pulse correction used. This is
-    also the value used to remove the backlash during calibration. You
-    may have to reduce the default value of 2500 when using very long
-    focal telescope.
 
-```{=html}
+- **Longest guide pulse.** The longest pulse correction used. This is
+  also the value used to remove the backlash during calibration. You may
+  have to reduce the default value of 2500 when using very long focal
+  telescope.
+
 <!-- -->
-```
--   **Minimum HFD.** Any star with a half flux diameter below this
-    setting will be ignored. This setting can help to ignore hot pixels.
-    If hot pixels are seen as stars and are annotated during guiding
-    increase this value. To assist with setting this value the mean star
-    HFD is reported in the log.
 
-```{=html}
+- **Minimum HFD.** Any star with a half flux diameter below this setting
+  will be ignored. This setting can help to ignore hot pixels. If hot
+  pixels are seen as stars and are annotated during guiding increase
+  this value. To assist with setting this value the mean star HFD is
+  reported in the log.
+
 <!-- -->
-```
--   **Minimum SNR.** Any star with a signal-to-noise value below this
-    setting is ignored. If your guide system detects sufficient stars
-    you could increase the setting to filter out the faintest stars.
 
-```{=html}
+- **Minimum SNR.** Any star with a signal-to-noise value below this
+  setting is ignored. If your guide system detects sufficient stars you
+  could increase the setting to filter out the faintest stars.
+
 <!-- -->
-```
--   **Frame size.** Normally the full sensor area (=Max) of the guide
-    camera is used for guiding. In case the guide camera has a very
-    large sensor or the CPU load of the (small) computer used for
-    guiding is too high you could set a smaller frame size. For example
-    if you specify 100 then the software will download a 100x100 pixels
-    frame only for guiding. As center of the 100x100 frame the brightest
-    star location is used. Any other star found in this frame is also
-    used for guiding. This smaller frame will reduce CPU load and
-    download time significantly. For small frame sizes the guider will
-    find and therefore use only one star (the brightest) for guiding.
 
-```{=html}
+- **Frame size.** Normally the full sensor area (=Max) of the guide
+  camera is used for guiding. In case the guide camera has a very large
+  sensor or the CPU load of the (small) computer used for guiding is too
+  high you could set a smaller frame size. For example if you specify
+  100 then the software will download a 100x100 pixels frame only for
+  guiding. As center of the 100x100 frame the brightest star location is
+  used. Any other star found in this frame is also used for guiding.
+  This smaller frame will reduce CPU load and download time
+  significantly. For small frame sizes the guider will find and
+  therefore use only one star (the brightest) for guiding.
+
 <!-- -->
-```
--   **Activate solar object tracking**. This will allow the telescope to
-    follow a solar object using the two parameters below. If checked the
-    object will be sharp in the image but stars will form streaks.
-    -   **Solar object apparent motion**. The apparent motion of a solar
-        object like a comet or minor planet.
-    -   **Solar object apparent motion PA**. The angle of the apparent
-        solar movement CCW from north. Either filled by the connected
-        planetarium or manual entered.  
-        The solar motion values can be imported from the connected
-        planetarium program together with the object position. For this
-        select "update position from planetarium program" in a
-        [sequence](sequence#target_list). Else the values have to be
-        entered manually from
-        [MPC](https://minorplanetcenter.net//iau/MPEph/MPEph.html)
 
-```{=html}
+- **Activate solar object tracking**. This will allow the telescope to
+  follow a solar object using the two parameters below. If checked the
+  object will be sharp in the image but stars will form streaks.
+  - **Solar object apparent motion**. The apparent motion of a solar
+    object like a comet or minor planet.
+  - **Solar object apparent motion PA**. The angle of the apparent solar
+    movement CCW from north. Either filled by the connected planetarium
+    or manual entered.  
+    The solar motion values can be imported from the connected
+    planetarium program together with the object position. For this
+    select "update position from planetarium program" in a
+    [sequence](sequence#target_list). Else the values have to be entered
+    manually from
+    [MPC](https://minorplanetcenter.net//iau/MPEph/MPEph.html)
+
 <!-- -->
-```
--   **Use backlash compensation** activate the automatic backlash
-    compensation. Use the backlash calibration to set the initial value.
-    Note this is only a starting point value and the backlash is
-    automatically adjusted based on the result during guiding.
 
-```{=html}
+- **Use backlash compensation** activate the automatic backlash
+  compensation. Use the backlash calibration to set the initial value.
+  Note this is only a starting point value and the backlash is
+  automatically adjusted based on the result during guiding.
+
 <!-- -->
-```
--   **Disable guiding.** This will temporary stop all guide actions but
-    the trend will continue. This can be useful to study the mount
-    behavior without guiding.
 
-```{=html}
+- **Disable guiding.** This will temporary stop all guide actions but
+  the trend will continue. This can be useful to study the mount
+  behavior without guiding.
+
 <!-- -->
-```
--   **Initial calibration step** is the time in milliseconds of the
-    first calibration move. Change only when using very long focal
-    length with narrow guide image field.
 
-```{=html}
+- **Initial calibration step** is the time in milliseconds of the first
+  calibration move. Change only when using very long focal length with
+  narrow guide image field.
+
 <!-- -->
-```
--   **Set guide speed**, Set the guide speed you want for both RA and
-    DEC. If unchecked it use the speed set in the mount driver.
 
-```{=html}
+- **Set guide speed**, Set the guide speed you want for both RA and DEC.
+  If unchecked it use the speed set in the mount driver.
+
 <!-- -->
-```
--   **Measure pixel scale \[“/px\] by stop tracking.** The last field of
-    the calibration result contains the conversion factor
-    arcseconds/pixel. This value is used only for the trend to convert
-    pixels to arcseconds and does not influence the guiding in anyway.
-    It is measured by setting the pulse guide ratio of your mount
-    software (e.g EQASCOM) to a pulse rate 0.5x and 1.5x times the
-    normal guide rate. If the option **Measure pixel scale \[”/px\] by
-    stop tracking** is check marked then the conversion factor will be
-    measured differently during calibration. It will measure the
-    conversion factor by stopping the mount tracking a few times for a
-    0.5 second and measure the total drift. It takes more time then the
-    first method. Both methods should give about the same conversion
-    factor in arcseconds/pixel. A third method would be to upload a
-    guide image to nova.astrometry.net for solving and enter the found
-    arcseconds/pixel manually.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+- **Measure pixel scale \[“/px\] by stop tracking.** The last field of
+  the calibration result contains the conversion factor
+  arcseconds/pixel. This value is used only for the trend to convert
+  pixels to arcseconds and does not influence the guiding in anyway. It
+  is measured by setting the pulse guide ratio of your mount software
+  (e.g EQASCOM) to a pulse rate 0.5x and 1.5x times the normal guide
+  rate. If the option **Measure pixel scale \[”/px\] by stop tracking**
+  is check marked then the conversion factor will be measured
+  differently during calibration. It will measure the conversion factor
+  by stopping the mount tracking a few times for a 0.5 second and
+  measure the total drift. It takes more time then the first method.
+  Both methods should give about the same conversion factor in
+  arcseconds/pixel. A third method would be to upload a guide image to
+  nova.astrometry.net for solving and enter the found arcseconds/pixel
+  manually.
+
+<div style="page-break-before: always !important;"/>
 
 ### Tab Advanced
 
@@ -315,8 +305,8 @@ The calibration goes in two phases. Assume you have an equatorial mount
 with EqAscom mount control software and you calibrate your setup with
 the telescope pointing west. After the calibration you will see this:
 
--   Measured at\[E/W\]: **W**
--   Pulse North direction \[cal/flipped\]: **N, ?**
+- Measured at\[E/W\]: **W**
+- Pulse North direction \[cal/flipped\]: **N, ?**
 
 Guiding will work fine. Calibration of the other side of the meridian
 (east) is outstanding which is indicated by the "**?**"
@@ -325,14 +315,14 @@ As soon you slew to the other side of the meridan (east) and start
 guiding a quick calibration phase will be executed and the following
 will be shown:
 
--   Measured at\[E/W\]: **W**:
--   Pulse North direction \[cal/flipped\]: **N, S**
+- Measured at\[E/W\]: **W**:
+- Pulse North direction \[cal/flipped\]: **N, S**
 
 If you start calibration at the east side of the meridian, you will get
 this result for EqAscom:
 
--   Measured at\[E/W\]: **E**
--   Pulse North direction \[cal/flipped\]: **S, N**
+- Measured at\[E/W\]: **E**
+- Pulse North direction \[cal/flipped\]: **S, N**
 
 The last calibration date is reported and any issue. Note that the
 calibration does not age. Re-calibration is only required if your system
@@ -344,7 +334,7 @@ some mount software like GS Server is is required to use the special
 calibration. This will simple set the option "pulse guiding is reversed
 after meridian flip".
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Guide image
 
@@ -353,7 +343,7 @@ after meridian flip".
 The guider image is displayed similar as the images from the main
 camera. It is possible to zoom, save, swipe and solve the guide image.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Tab Spectroscopy
 
@@ -365,52 +355,45 @@ reflective slit spectrograph.
 Check **Activate spectroscopy functions** on top to enable the other
 options.
 
--   **Activate single star guiding on fixed position** When checked the
-    program will guide on a single bright star, the one to measure,
-    directly over the slit. To select the star use the right click menu
-    **Select guide star** or double click at it's position. It is moved
-    at the lock position when the guiding start, be sure the settle
-    timeout in the [auto-guiding options](preferences#auto-guiding) is
-    large enough to allow this move.  
-    ![spectro1.png](media/spectro1.png)  
-    When unchecked it use multi-star guiding and you can set the offset
-    to move the object to measure at the slit position. This is more
-    suited to measure faint stars or nebula.  
-    ![spectro2.png](media/spectro2.png)
+- **Activate single star guiding on fixed position** When checked the
+  program will guide on a single bright star, the one to measure,
+  directly over the slit. To select the star use the right click menu
+  **Select guide star** or double click at it's position. It is moved at
+  the lock position when the guiding start, be sure the settle timeout
+  in the [auto-guiding options](preferences#auto-guiding) is large
+  enough to allow this move.  
+  ![spectro1.png](media/spectro1.png)  
+  When unchecked it use multi-star guiding and you can set the offset to
+  move the object to measure at the slit position. This is more suited
+  to measure faint stars or nebula.  
+  ![spectro2.png](media/spectro2.png)
 
-```{=html}
 <!-- -->
-```
--   **Guide position on the slit** Indicate the X,Y position the object
-    must be on the slit for the measurement. The button **Click on image
-    to set** allow you to mark this position with the mouse. The
-    position is marked on the image with a large green cross.
 
-```{=html}
-<!-- -->
-```
--   **Use astrometry to identify the target**, when guiding is started
-    from a sequence or a Goto function, it take an exposure of the given
-    time to solve and precisely identify the target position on the
-    image.
+- **Guide position on the slit** Indicate the X,Y position the object
+  must be on the slit for the measurement. The button **Click on image
+  to set** allow you to mark this position with the mouse. The position
+  is marked on the image with a large green cross.
 
-```{=html}
 <!-- -->
-```
--   **Star search area** When using single star guiding indicate the
-    size of the guide box, this must include all the star light from
-    both side of the slit. The maximum search box is used to find the
-    brightest object to move at the lock position.
 
-```{=html}
-<!-- -->
-```
--   **Multi-star guide offset** When using multi-star guiding this allow
-    you to move precisely the target at the slit position for
-    measurement.
+- **Use astrometry to identify the target**, when guiding is started
+  from a sequence or a Goto function, it take an exposure of the given
+  time to solve and precisely identify the target position on the image.
 
-```{=html}
 <!-- -->
-```
--   **Draw slit area on the image** this draw a red rectangle in the
-    image where you can indicate the extension and rotation of the slit.
+
+- **Star search area** When using single star guiding indicate the size
+  of the guide box, this must include all the star light from both side
+  of the slit. The maximum search box is used to find the brightest
+  object to move at the lock position.
+
+<!-- -->
+
+- **Multi-star guide offset** When using multi-star guiding this allow
+  you to move precisely the target at the slit position for measurement.
+
+<!-- -->
+
+- **Draw slit area on the image** this draw a red rectangle in the image
+  where you can indicate the extension and rotation of the slit.

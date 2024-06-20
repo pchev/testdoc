@@ -2,29 +2,25 @@
 
 The **Tools** menu include some useful tools:
 
--   [View FITS header](View FITS header)
--   [Image statistics](Image statistics)
+- [View FITS header](View FITS header)
+- [Image statistics](Image statistics)
 
 ------------------------------------------------------------------------
 
--   [Polar alignment without pole visibility](Polar alignment 2 points)
+- [Polar alignment without pole visibility](Polar alignment 2 points)
 
-```{=html}
 <!-- -->
-```
--   [Polar alignment near the pole](Polar alignment)
 
-```{=html}
-<!-- -->
-```
--   [Inspection and collimation](Collimation)
+- [Polar alignment near the pole](Polar alignment)
 
-```{=html}
 <!-- -->
-```
--   [Focuser calibration](Focuser calibration)
 
-```{=html}
+- [Inspection and collimation](Collimation)
+
 <!-- -->
-```
--   [Sensor analysis](Sensor analysis)
+
+- [Focuser calibration](Focuser calibration)
+
+<!-- -->
+
+- [Sensor analysis](Sensor analysis)

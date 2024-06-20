@@ -48,7 +48,7 @@ a remote ASCOM Alpaca server.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### INDI devices
 
@@ -81,7 +81,7 @@ The **About** button show information about the driver.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### ASCOM Alpaca devices
 
@@ -140,7 +140,7 @@ Let this unselected if you use an external guider software.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Finder Camera
 
@@ -204,7 +204,7 @@ in the mount.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Dome
 
@@ -272,7 +272,7 @@ There is no similar function when using ASCOM drivers.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Switch
 

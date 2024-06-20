@@ -14,21 +14,20 @@ fail.
 
 The important points to check in the configuration are:
 
--   The camera pixel size in microns in the [camera
-    options](preferences#camera). It is important to check the driver
-    return the correct size, if not you can override the value.
--   The telescope focal length in millimeter in the [astrometry
-    options](preferences#astrometry). This must be the effective focal
-    length taking account for any corrector or focal reducer. Do not
-    trust any label on the equipment, the best way to get the real focal
-    length is to do a [blind plate
-    solving](http://nova.astrometry.net/), look at the result for "Pixel
-    scale" and use the formula:  
-    Focal_Length = 206.265 \* Pixel_Size / Pixel_Scale.
--   The telescope must return good enough coordinates to use as the
-    starting point. The [astrometry options](preferences#astrometry)
-    "Maximum search radius" must be large enough for any error in the
-    initial position.
+- The camera pixel size in microns in the [camera
+  options](preferences#camera). It is important to check the driver
+  return the correct size, if not you can override the value.
+- The telescope focal length in millimeter in the [astrometry
+  options](preferences#astrometry). This must be the effective focal
+  length taking account for any corrector or focal reducer. Do not trust
+  any label on the equipment, the best way to get the real focal length
+  is to do a [blind plate solving](http://nova.astrometry.net/), look at
+  the result for "Pixel scale" and use the formula:  
+  Focal_Length = 206.265 \* Pixel_Size / Pixel_Scale.
+- The telescope must return good enough coordinates to use as the
+  starting point. The [astrometry options](preferences#astrometry)
+  "Maximum search radius" must be large enough for any error in the
+  initial position.
 
 Then select the software to use and set any of it's specific
 [options](preferences#astrometry).

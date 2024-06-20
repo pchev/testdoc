@@ -69,7 +69,7 @@ close this window until you complete the mount adjustment.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 <img src="media/polar3.png" class="align-right"
 width="250" />
@@ -83,14 +83,14 @@ Then it show the correction to do on the mount in both the horizontal
 and vertical axis.  
 The direction are to be interpreted this way:
 
--   move East : is moving the mount horizontal knob so the front of the
-    telescope tube move to the east.
--   move West : is moving the mount horizontal knob so the front of the
-    telescope tube move to the west.
--   move Down : is moving the mount vertical knob so the front of the
-    telescope tube move down.
--   move Up : is moving the mount vertical knob so the front of the
-    telescope tube move up.
+- move East : is moving the mount horizontal knob so the front of the
+  telescope tube move to the east.
+- move West : is moving the mount horizontal knob so the front of the
+  telescope tube move to the west.
+- move Down : is moving the mount vertical knob so the front of the
+  telescope tube move down.
+- move Up : is moving the mount vertical knob so the front of the
+  telescope tube move up.
 
 ------------------------------------------------------------------------
 

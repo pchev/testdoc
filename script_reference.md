@@ -62,7 +62,7 @@ specific function are added.
 | Str1 .. Str10                                           | Ten global variable for your use                               |
 
   
-\^function SetS(varname:string; str: string):Boolean;\^\^
+^function SetS(varname:string; str: string):Boolean;^^
 
 |                                                                    |                                  |
 |--------------------------------------------------------------------|----------------------------------|
@@ -71,7 +71,7 @@ specific function are added.
 | Str1 .. Str10                                                      | Ten global variable for your use |
 
   
-\^function GetSL(varname:string; var strl: Tstringlist):Boolean;\^\^
+^function GetSL(varname:string; var strl: Tstringlist):Boolean;^^
 
 |                                                          |                                  |
 |----------------------------------------------------------|----------------------------------|
@@ -80,7 +80,7 @@ specific function are added.
 | Strl1 .. Strl10                                          | Ten global variable for your use |
 
   
-\^function SetSL(varname:string; stlr: Tstringlist):Boolean;\^\^
+^function SetSL(varname:string; stlr: Tstringlist):Boolean;^^
 
 |                                                                        |                                  |
 |------------------------------------------------------------------------|----------------------------------|
@@ -89,7 +89,7 @@ specific function are added.
 | Strl1 .. Strl10                                                        | Ten global variable for your use |
 
   
-\^function GetI(varname:string; var i: Integer):Boolean;\^\^
+^function GetI(varname:string; var i: Integer):Boolean;^^
 
 |                                                       |                                  |
 |-------------------------------------------------------|----------------------------------|
@@ -100,7 +100,7 @@ specific function are added.
 | Int1 .. Int10                                         | Ten global variable for your use |
 
   
-\^function SetI(varname:string; i: Integer):Boolean;\^\^
+^function SetI(varname:string; i: Integer):Boolean;^^
 
 |                                                                     |                                  |
 |---------------------------------------------------------------------|----------------------------------|
@@ -109,7 +109,7 @@ specific function are added.
 | Int1 .. Int10                                                       | Ten global variable for your use |
 
   
-\^function GetD(varname:string; var x: double):boolean;\^\^
+^function GetD(varname:string; var x: double):boolean;^^
 
 |                                                      |                                        |
 |------------------------------------------------------|----------------------------------------|
@@ -125,7 +125,7 @@ specific function are added.
 | Double1 .. Double10                                  | Ten global variable for your use       |
 
   
-\^function SetD(varname:string; x: Double):Boolean;\^\^
+^function SetD(varname:string; x: Double):Boolean;^^
 
 |                                                                    |                                  |
 |--------------------------------------------------------------------|----------------------------------|
@@ -134,7 +134,7 @@ specific function are added.
 | Double1 .. Double10                                                | Ten global variable for your use |
 
   
-\^function GetB(varname:string; var x: boolean):boolean;\^\^
+^function GetB(varname:string; var x: boolean):boolean;^^
 
 |                                                       |                                            |
 |-------------------------------------------------------|--------------------------------------------|
@@ -157,7 +157,7 @@ specific function are added.
 | CAPTURE_RUNNING                                       | True if a capture is running               |
 
   
-\^function GetV(varname:string; var v: Variant):Boolean;\^\^
+^function GetV(varname:string; var v: Variant):Boolean;^^
 
 |                                                                                                       |                                                     |
 |-------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
@@ -167,7 +167,7 @@ specific function are added.
 | Variant1 .. Variant10                                                                                 | Ten global variable for your use                    |
 
   
-\^function SetV(varname:string; v: Variant):Boolean;\^\^
+^function SetV(varname:string; v: Variant):Boolean;^^
 
 |                                                                     |                                  |
 |---------------------------------------------------------------------|----------------------------------|
@@ -284,7 +284,7 @@ Valid CmdArg() command are:
 | Wait wt seconds before to continue the execution |
 
   
-\^function WaitTill(hour:string; showdialog: boolean):boolean;\^
+^function WaitTill(hour:string; showdialog: boolean):boolean;^
 
 <table>
 <tbody>
@@ -309,7 +309,7 @@ wait is canceled.</td>
 | Convert Equatorial ra,de to Alt/Az a,h for the location and time of the current chart. RA in hours, all other angle in degree |
 
   
-\^Procedure Hz2Eq(var a,h : double; var ra,de : double);\^
+^Procedure Hz2Eq(var a,h : double; var ra,de : double);^
 
 |                                                                                                                               |
 |-------------------------------------------------------------------------------------------------------------------------------|
@@ -324,73 +324,73 @@ wait is canceled.</td>
 | Return a string formated Right Ascension of ar value |
 
   
-\^Function DEtoStr(var de: Double) : string;\^
+^Function DEtoStr(var de: Double) : string;^
 
 |                                                  |
 |--------------------------------------------------|
 | Return a string formated Declination of de value |
 
   
-\^Function StrtoAR(str:string; var ar: Double) : boolean;\^
+^Function StrtoAR(str:string; var ar: Double) : boolean;^
 
 |                                                            |
 |------------------------------------------------------------|
 | Convert a formated string to Right Ascension decimal value |
 
   
-\^Function StrtoDE(str:string; var de: Double) : boolean;\^
+^Function StrtoDE(str:string; var de: Double) : boolean;^
 
 |                                                        |
 |--------------------------------------------------------|
 | Convert a formated string to Declination decimal value |
 
   
-\^Function JDtoStr(var jd: Double) : string;\^
+^Function JDtoStr(var jd: Double) : string;^
 
 |                                           |
 |-------------------------------------------|
 | Format a julian date to YYYY-MM-DD string |
 
   
-\^Function StrtoJD(dt:string; var jdt: Double) : boolean;\^
+^Function StrtoJD(dt:string; var jdt: Double) : boolean;^
 
 |                                                           |
 |-----------------------------------------------------------|
 | Convert a formated string YYYY-MM-DD to julian date value |
 
   
-\^Function FormatFloat(Const Format : String; var Value : double) :
-String;\^
+^Function FormatFloat(Const Format : String; var Value : double) :
+String;^
 
 |                                                                                                                                    |
 |------------------------------------------------------------------------------------------------------------------------------------|
 | Format a decimal number according to the [Format](http://www.freepascal.org/docs-html/rtl/sysutils/formatfloat.html) specification |
 
   
-\^Function Format(Const Fmt : String; const Args : Array of const) :
-String;\^
+^Function Format(Const Fmt : String; const Args : Array of const) :
+String;^
 
 |                                                                                            |
 |--------------------------------------------------------------------------------------------|
 | The [Format](http://www.freepascal.org/docs-html/rtl/sysutils/format.html) Pascal function |
 
   
-\^Procedure StrtoFloatD(str:string; var defval: Double; var val:
-Double);\^
+^Procedure StrtoFloatD(str:string; var defval: Double; var val:
+Double);^
 
 |                                                                                             |
 |---------------------------------------------------------------------------------------------|
 | Convert a string to a floating point value. Return defval if the string is a invalid number |
 
   
-\^function IsNumber(str: String): boolean;\^
+^function IsNumber(str: String): boolean;^
 
 |                                                    |
 |----------------------------------------------------|
 | Return True if the string represent a valid number |
 
   
-\^function StringReplace(str,s1,s2: String): string;\^
+^function StringReplace(str,s1,s2: String): string;^
 
 |                                           |
 |-------------------------------------------|
@@ -405,14 +405,14 @@ Double);\^
 | A message confirmation dialog. Return True if YES is clicked. |
 
   
-\^Procedure ShowMessage(const aMsg: string);\^
+^Procedure ShowMessage(const aMsg: string);^
 
 |                    |
 |--------------------|
 | Display a message. |
 
   
-\^Procedure LogMsg(const aMsg: string);\^
+^Procedure LogMsg(const aMsg: string);^
 
 |                            |
 |----------------------------|
@@ -427,21 +427,21 @@ Double);\^
 | Execute the specified command. Return immediately without waiting for the execution to end. |
 
   
-\^function RunWait(cmdline:string):boolean;\^
+^function RunWait(cmdline:string):boolean;^
 
 |                                                      |
 |------------------------------------------------------|
 | Execute the specified command. Wait for termination. |
 
   
-\^function RunOutput(cmdline:string; var output:TStringlist):boolean;\^
+^function RunOutput(cmdline:string; var output:TStringlist):boolean;^
 
 |                                                                                                                                                                             |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Execute the specified command, wait for termination and put the stdout to "output". **Beware** this function can completely lock the main program if it not finish in time. |
 
   
-\^function OpenFile(fn:string):boolean;\^
+^function OpenFile(fn:string):boolean;^
 
 |                                                |
 |------------------------------------------------|

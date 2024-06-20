@@ -85,7 +85,7 @@ size](preferences#focus).
 Optimum focus is reached when the Sharpness or HFD / FWHM are at minimum
 value, and the intensity is at the maximum value.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Auto-focus
 
@@ -119,7 +119,7 @@ again to close the graph.
 You can review this graph later using the button **View last
 autofocus**.
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### Spectrum profile
 

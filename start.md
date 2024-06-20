@@ -4,49 +4,48 @@
 
 Start by this tutorial to quickly get an idea how the program work.
 
--   [The program screen](The program screen)
--   [Connecting the equipment](Connecting the equipment)
--   [Global configuration](Global configuration)
--   [Focusing](Focusing)
--   [Simple capture](Simple capture)
--   [Plate solving](Plate solving)
--   [Automated sequence](Automated sequence)
--   [Video tutorial](Video tutorial)
--   [FAQ](FAQ)
+- [The program screen](The program screen)
+- [Connecting the equipment](Connecting the equipment)
+- [Global configuration](Global configuration)
+- [Focusing](Focusing)
+- [Simple capture](Simple capture)
+- [Plate solving](Plate solving)
+- [Automated sequence](Automated sequence)
+- [Video tutorial](Video tutorial)
+- [FAQ](FAQ)
 
 ## Reference Manual
 
 This give detailed information on every program aspect. The pages follow
 the order of the main menu.
 
--   [Menu File](File)
--   [Menu Edit](Edit) with the devices and preferences setting
--   [Menu Tools](Tools)
--   [Menu Image](right_click_menu) same as the image right click menu
--   [Menu Display](display) to show the different tool box
--   [Menu Help](Help)
--   [Status bar](Status bar)
--   [CCDciel status](CCDciel status) web page.
--   [Scripting](ccdscript)
--   [JSON-RPC interface](jsonrpc_reference) for Python and other
-    software.
--   [Pascal interface](script_reference) for Pascal scripting.
--   [Command line options](cmdline)
--   [Image preprocessing](Image preprocessing)
+- [Menu File](File)
+- [Menu Edit](Edit) with the devices and preferences setting
+- [Menu Tools](Tools)
+- [Menu Image](right_click_menu) same as the image right click menu
+- [Menu Display](display) to show the different tool box
+- [Menu Help](Help)
+- [Status bar](Status bar)
+- [CCDciel status](CCDciel status) web page.
+- [Scripting](ccdscript)
+- [JSON-RPC interface](jsonrpc_reference) for Python and other software.
+- [Pascal interface](script_reference) for Pascal scripting.
+- [Command line options](cmdline)
+- [Image preprocessing](Image preprocessing)
 
 ## Installation
 
 To install the software look at the page corresponding to your computer.
 
--   [Installation on Ubuntu, Debian](Installation on Ubuntu)
--   [Installation on Linux](Installation on Linux)
--   [Installation on Windows](Installation on Windows)
--   [Installation on macOS](Installation on Mac OS X)
--   [Installation of Hyperleda database](Hyperleda database) (all
-    computer)
--   [Compilation](Compilation) of the source code
+- [Installation on Ubuntu, Debian](Installation on Ubuntu)
+- [Installation on Linux](Installation on Linux)
+- [Installation on Windows](Installation on Windows)
+- [Installation on macOS](Installation on Mac OS X)
+- [Installation of Hyperleda database](Hyperleda database) (all
+  computer)
+- [Compilation](Compilation) of the source code
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### External dependencies
 
@@ -76,17 +75,17 @@ least one in each category:
 
 CCDciel make use of the following development tools:
 
--   [Free Pascal](https://www.freepascal.org/) compiler
--   [Lazarus](http://www.lazarus-ide.org) IDE and library
--   [BGRABitmap](http://wiki.freepascal.org/BGRABitmap) component
--   [Synapse](https://www.ararat.cz/synapse) library
--   [WCSTools](http://tdc-www.harvard.edu/wcstools/) library
--   [LibRaw](https://www.libraw.org/) library
+- [Free Pascal](https://www.freepascal.org/) compiler
+- [Lazarus](http://www.lazarus-ide.org) IDE and library
+- [BGRABitmap](http://wiki.freepascal.org/BGRABitmap) component
+- [Synapse](https://www.ararat.cz/synapse) library
+- [WCSTools](http://tdc-www.harvard.edu/wcstools/) library
+- [LibRaw](https://www.libraw.org/) library
 
 ### Developer
 
--   Patrick Chevalley
--   Han Kleijn
+- Patrick Chevalley
+- Han Kleijn
 
 The source code is available from
 [GitHub](https://github.com/pchev/ccdciel)

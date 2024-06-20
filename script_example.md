@@ -62,7 +62,7 @@ The Tstringlist type is use here to send a command argument to CCDciel.
 
 ------------------------------------------------------------------------
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ``` pascal
   begin

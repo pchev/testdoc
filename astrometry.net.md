@@ -53,11 +53,11 @@ application is to use the custom script option.
 In the CCDciel Preferences at the [astrometry
 tab](preferences#astrometry):
 
--   Check **Use custom script**
--   Enter the script name:
-    /Applications/CCDciel/scripts/astrometry-macos.sh
--   You can modify the script to set the application path, by default it
-    is /Applications/Astrometry.app
+- Check **Use custom script**
+- Enter the script name:
+  /Applications/CCDciel/scripts/astrometry-macos.sh
+- You can modify the script to set the application path, by default it
+  is /Applications/Astrometry.app
 
 ### Windows
 
@@ -72,15 +72,14 @@ preferences](preferences#astrometry).
 At the time of writing all these application use the same 2010 version
 0.38 of Astrometry.net.
 
--   [ANSVR](https://adgsoftware.com/ansvr/), set Cygwin path to
-    C:\Users\\your user name\]\AppData\Local\cygwin_ansvr  
-    Install up to step 10 as indicated in the web based instruction.
--   [Astrotortilla](https://sourceforge.net/projects/astrotortilla/),
-    set Cygwin path to C:\cygwin
--   [All sky plate
-    solver](http://www.astrogb.com/astrogb/All_Sky_Plate_Solver.html),
-    set Cygwin path to C:\Users\\your user
-    name\]\AppData\Local\Astrometry
--   [Windows subsystem for Linux](Windows subsystem for Linux), let you
-    use a more recent version of astrometry.net but it require you
-    install the 64 bits version of CCdciel.
+- [ANSVR](https://adgsoftware.com/ansvr/), set Cygwin path to
+  C:\Users\\your user name\]\AppData\Local\cygwin_ansvr  
+  Install up to step 10 as indicated in the web based instruction.
+- [Astrotortilla](https://sourceforge.net/projects/astrotortilla/), set
+  Cygwin path to C:\cygwin
+- [All sky plate
+  solver](http://www.astrogb.com/astrogb/All_Sky_Plate_Solver.html), set
+  Cygwin path to C:\Users\\your user name\]\AppData\Local\Astrometry
+- [Windows subsystem for Linux](Windows subsystem for Linux), let you
+  use a more recent version of astrometry.net but it require you install
+  the 64 bits version of CCdciel.

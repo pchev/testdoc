@@ -24,10 +24,10 @@ at the top of the window show this status.
 
 The measurement include:
 
--   The star X/Y pixel position in the image
--   The maximum pixel intensity, in ADU, found in the measurement box
--   The sky background level around the star and it's standard deviation
--   The total flux of the star, in ADU, background subtracted
--   The signal to noise ratio of the measurement and how this affect the
-    magnitude measurement
--   The computed star magnitude
+- The star X/Y pixel position in the image
+- The maximum pixel intensity, in ADU, found in the measurement box
+- The sky background level around the star and it's standard deviation
+- The total flux of the star, in ADU, background subtracted
+- The signal to noise ratio of the measurement and how this affect the
+  magnitude measurement
+- The computed star magnitude

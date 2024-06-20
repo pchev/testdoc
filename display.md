@@ -36,7 +36,7 @@ It includes the following options:
     *[[Clock]]
     *Reset to default -> 1 column layout -> 2 column layout
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 By default many tools are grouped in four tabs on the right of the
 window. You can adjust the width of the right panel with the mouse
@@ -45,10 +45,10 @@ depending on your screen size.
 
 This correspond to the main functionality for a capture session.
 
--   Connection and preview
--   Focusing
--   Simple capture
--   Automated sequence
+- Connection and preview
+- Focusing
+- Simple capture
+- Automated sequence
 
 You can use the keyboard F1 to F4 to select one of the tabs.This same
 function are also available from the main menu:  

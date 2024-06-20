@@ -56,14 +56,14 @@ width="500" />
 
 The direction are to be interpreted this way:
 
--   move East : is moving the mount horizontal knob so the top of the
-    polar axis move to the east.
--   move West : is moving the mount horizontal knob so the top of the
-    polar axis move to the west.
--   move Down : is moving the mount vertical knob so the top of the
-    polar axis move down.
--   move Up : is moving the mount vertical knob so the top of the polar
-    axis tube move up.
+- move East : is moving the mount horizontal knob so the top of the
+  polar axis move to the east.
+- move West : is moving the mount horizontal knob so the top of the
+  polar axis move to the west.
+- move Down : is moving the mount vertical knob so the top of the polar
+  axis move down.
+- move Up : is moving the mount vertical knob so the top of the polar
+  axis tube move up.
 
 Adjust the [luminosity slider](visualisation) so the sky background is
 dark enough to clearly see the guide lines.  

@@ -11,31 +11,31 @@ specific astronomy modules, you can follow the instructions below
 
 ### Windows
 
--   Download the Python installer from
-    <https://www.python.org/downloads/windows>  
-    Get the last stable installer corresponding to your system, for
-    example **Windows installer (64-bit)**
--   Run the downloaded installer and click on "Install Now", follow the
-    next steps to the end.
+- Download the Python installer from
+  <https://www.python.org/downloads/windows>  
+  Get the last stable installer corresponding to your system, for
+  example **Windows installer (64-bit)**
+- Run the downloaded installer and click on "Install Now", follow the
+  next steps to the end.
 
 <img src="media/python_install_1.png" class="align-center"
 width="400" />
 
--   Open a command line prompt to use pip to install the additional
-    modules you need.  
-    For example: py -m pip install astropy astroplan matplotlib numpy
-    requests pyserial tk
+- Open a command line prompt to use pip to install the additional
+  modules you need.  
+  For example: py -m pip install astropy astroplan matplotlib numpy
+  requests pyserial tk
 
 <img src="media/python_install_2.png"
 class="align-center" />
 
--   In CCDciel [preference](preferences#files) change the Python command
-    to **py.exe**
+- In CCDciel [preference](preferences#files) change the Python command
+  to **py.exe**
 
 <img src="media/python_install_3.png"
 class="align-center" />
 
-`<div style="page-break-before: always !important;"/>`{=html}
+<div style="page-break-before: always !important;"/>
 
 ### macOS
 
@@ -43,18 +43,18 @@ Old Mac version used to provide a Python version 2, this is not suitable
 for our use. New macOS do not provide anything. In all case you need to
 install Python 3 as describe below.
 
--   Download the Python installer from
-    <https://www.python.org/downloads/macos>, Get the last stable
-    universal installer.
--   Open the downloaded installer, follow the steps to the end.
--   Open a command line prompt to create a virtual
-    environment:`python3 -m venv ~/.venvs/astro`
--   Activate the environment: `source ~/.venvs/astro/bin/activate`
--   From the same activated shell install the modules you need:
-    `pip3 install astropy astroplan matplotlib numpy pyserial tk`
--   In CCDciel [preference](preferences#files) change the Python command
-    to:  
-    /Users/{username}/.venvs/astro/bin/python3
+- Download the Python installer from
+  <https://www.python.org/downloads/macos>, Get the last stable
+  universal installer.
+- Open the downloaded installer, follow the steps to the end.
+- Open a command line prompt to create a virtual
+  environment:`python3 -m venv ~/.venvs/astro`
+- Activate the environment: `source ~/.venvs/astro/bin/activate`
+- From the same activated shell install the modules you need:
+  `pip3 install astropy astroplan matplotlib numpy pyserial tk`
+- In CCDciel [preference](preferences#files) change the Python command
+  to:  
+  /Users/{username}/.venvs/astro/bin/python3
 
 ### Linux
 
@@ -63,10 +63,10 @@ system.
 If you want more, the best is to create a virtual environment to install
 the additional modules.
 
--   Create the virtual environment: `python3 -m venv ~/.venvs/astro`
--   Activate the environment: `source ~/.venvs/astro/bin/activate`
--   From the same activated shell install the modules you need:
-    `pip3 install astropy astroplan matplotlib numpy pyserial tk`
--   In CCDciel [preference](preferences#files) change the Python command
-    to:  
-    /home/{username}/.venvs/astro/bin/python3
+- Create the virtual environment: `python3 -m venv ~/.venvs/astro`
+- Activate the environment: `source ~/.venvs/astro/bin/activate`
+- From the same activated shell install the modules you need:
+  `pip3 install astropy astroplan matplotlib numpy pyserial tk`
+- In CCDciel [preference](preferences#files) change the Python command
+  to:  
+  /home/{username}/.venvs/astro/bin/python3

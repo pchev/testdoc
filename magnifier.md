@@ -1,0 +1,7 @@
+# Magnifier Tool
+
+This tool show a magnified part of the image below the mouse cursor.
+
+![](media/tool_magnifier.png)
+
+The zoom level is at least of 2x, or 3x the main image zoom level.

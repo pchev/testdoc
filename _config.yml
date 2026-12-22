@@ -18,9 +18,9 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Test documentation features
+title: Test doc
 email: your-email@example.com
-description: Test documentation features
+description: Test documentation
 
 remote_theme: just-the-docs/just-the-docs
 enable_dark_mode_toggle: false

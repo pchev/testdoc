@@ -4,8 +4,8 @@
 
 Start by this tutorial to quickly get an idea how the program work.
 
-- [The program screen](The program screen)
-- [Connecting the equipment](Connecting the equipment)
+- [The program screen](the_program_screen.md)
+- [Connecting the equipment](connecting_the_equipment.md)
 - [Global configuration](global_configuration.md)
 - [Focusing](focusing.md)
 - [Simple capture](Simple capture)

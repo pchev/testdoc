@@ -15,7 +15,7 @@ program.
 
 **Journaling**  
 The program record all the messages to a file. You can look at the log
-using the function in the [Help](Help) menu. It also save the images in
+using the function in the [Help](help.md) menu. It also save the images in
 the case the auto-focus fail to find stars or when plate solving fail,
 they can be used later to help to adjust the parameters.  
 The log file and failed auto-focus images are conserved for a period of

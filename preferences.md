@@ -1,3 +1,5 @@
+<a id="Preferences"></a>
+
 # Preferences
 
 From the menu Edit -\> Preferences. Set the global preferences and
@@ -6,6 +8,8 @@ options for the program.
 ## Preferences
 
 <img src="media/pref0.png" width="350" />
+
+[see observatory](#observatory)
 
 **Language**  
 You can change the program language from the list.
@@ -118,6 +122,7 @@ headers with a dynamic value.
 
 <div style="page-break-before: always !important;"/>
 
+<a id="observatory"></a>
 ## Observatory
 
 <img src="media/pref2.png" width="350" />

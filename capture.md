@@ -51,10 +51,15 @@ solver](preferences#astrometry) and [slewing](preferences#slew) options.
 The **Script** to use with this capture. When selected this show the
 additional options for when to execute it.
 
-    ***at start of the series** will be executed when the Start button is clicked, parameter is -1 
-    ***before each exposure** will be executed just before to start the exposure, parameter is 0,exptime,stackcount,current frame,total frames. 
-    ***after an image is saved** will be executed after each image, parameter is 1. 
-    ***at end of the series** will be executed after all the images are taken, parameter is 2 for normal end or 3 for abnormal.
+- **at start of the series** will be executed when the Start button is
+  clicked, parameter is -1
+- **before each exposure** will be executed just before to start the
+  exposure, parameter is 0,exptime,stackcount,current frame,total
+  frames.
+- **after an image is saved** will be executed after each image,
+  parameter is 1.
+- **at end of the series** will be executed after all the images are
+  taken, parameter is 2 for normal end or 3 for abnormal.
 
 An [example
 script](https://github.com/pchev/ccdciel/blob/master/scripts/examples/test_capture.script)

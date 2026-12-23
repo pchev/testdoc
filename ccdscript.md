@@ -8,16 +8,19 @@ termination](sequence#termination_options).
 
 There is also standard script that are executed on defined occasion,
 create a script with the following name :  
-**\*startup** is executed when the program in launched. This is the
+\* **startup** is executed when the program in launched. This is the
 place you can automatically start other program, connect the devices,
 the autoguider and the planetarium. This can also be use to
 automatically start a sequence when the program start.  
-**\*shutdown** is executed when the program is closed, it can be use to
+\* **shutdown** is executed when the program is closed, it can be use to
 close other software or power off the observatory.
 
-    ***beforeconnect** is executed just before the devices are connected to the program, receive the profile name as parameter.
-    ***connected** is executed after all the devices are connected, receive the profile name as parameter.
-    ***disconnected** is executed after all the devices are disconnected, receive the profile name as parameter.  
+- **beforeconnect** is executed just before the devices are connected to
+  the program, receive the profile name as parameter.
+- **connected** is executed after all the devices are connected, receive
+  the profile name as parameter.
+- **disconnected** is executed after all the devices are disconnected,
+  receive the profile name as parameter.
 
 The scripts are written using the **Python** programming language.  
 On Windows, basic Python functionality are provided with CCDciel. But

@@ -19,11 +19,14 @@ line with “siril.pkg” and click Download.
 
 You can select the following from any CCDciel script selection box:
 
-    ***siril_bias** : Process the bias files and produce the master bias.
-    ***siril_dark** : Process the dark files and produce the master dark.
-    ***siril_flat** : Process the flat files and produce the master flat, one per filter if it apply.
-    ***siril_light** : Preprocess all the light frame using the master dark and flat.
-    ***siril_light_color** : Preprocess all the color light frame using the master dark and flat.
+- **siril_bias** : Process the bias files and produce the master bias.
+- **siril_dark** : Process the dark files and produce the master dark.
+- **siril_flat** : Process the flat files and produce the master flat,
+  one per filter if it apply.
+- **siril_light** : Preprocess all the light frame using the master dark
+  and flat.
+- **siril_light_color** : Preprocess all the color light frame using the
+  master dark and flat.
 
 You need to follow a standard scheme for the file and folder name,
 otherwise the script will not work.  

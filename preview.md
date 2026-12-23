@@ -29,10 +29,25 @@ exposed image.
 
 The Option on top let you select an action to do on every preview image.
 
-    ***Astrometry** , every preview image is solved and the current center coordinates are shown at the bottom of the preview tool:\\ {{:en:documentation:tool_preview2.png}}
-    ***Image inspection** , show the [[collimation#image_inspection|image inspection]] overlay.
-    ***Stack** , visible only if you activate the "stacking option" in the [[preferences#camera|preferences]] \\ When it is checked, every preview loop frame is added to the previous ones. If available the images are processed with [[dark_frame|Dark]] and [[bad_pixel_map|BPM]]. If the option is activated the frames can be aligned. \\ After you start the Loop, you see the object image to appear progressively in the screen as the number of frame increase. This function is often use in public demonstration.\\ You can use the menu [[save_fits_file|File/ Save FITS file...]] to record the stacked image after you stop the Loop. \\ A new stack is started when you restart the Loop.
-    ***Preprocessing** , preprocess every image with the loaded [[dark_frame|dark]] and [[flat_frame|flat]] frames.
+- **Astrometry** , every preview image is solved and the current center
+  coordinates are shown at the bottom of the preview tool:  
+  ![tool_preview2.png](media/tool_preview2.png)
+- **Image inspection** , show the [image
+  inspection](collimation#image_inspection) overlay.
+- **Stack** , visible only if you activate the “stacking option” in the
+  [preferences](preferences#camera)  
+  When it is checked, every preview loop frame is added to the previous
+  ones. If available the images are processed with [Dark](dark_frame)
+  and [BPM](bad_pixel_map). If the option is activated the frames can be
+  aligned.  
+  After you start the Loop, you see the object image to appear
+  progressively in the screen as the number of frame increase. This
+  function is often use in public demonstration.  
+  You can use the menu [File/ Save FITS file...](save_fits_file) to
+  record the stacked image after you stop the Loop.  
+  A new stack is started when you restart the Loop.
+- **Preprocessing** , preprocess every image with the loaded
+  [dark](dark_frame) and [flat](flat_frame) frames.
 
 When the FITS file contain multiple image extension it is possible to
 navigate from one image to the other using the arrow at the bottom of

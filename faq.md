@@ -162,7 +162,7 @@ with a simple INDI client.
 
 Try the same operation in CCDciel with a simulator, this is the first
 thing to do to [isolate the
-problem](https://ascom-standards.org/about/problemsolving.htm). Both
+problem](https://ascom-standards.org/About/ProblemSolving.htm). Both
 ASCOM and INDI have many simulator drivers for all kind of devices. If
 you can reproduce the error with the simulator please open directly a
 new issue in the [CCDciel bug

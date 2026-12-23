@@ -22,7 +22,7 @@ Use the **Delete** button to remove a profile you no more need.
 Next you can define the default server host name or IP and port for the
 [INDI server](https://www.indilib.org/about/discover-indi.html) and
 [ASCOM Alpaca
-server](https://github.com/ascominitiative/ascomremote/releases) and
+server](https://github.com/ASCOMInitiative/ASCOMRemote/releases) and
 apply this settings for all the corresponding devices.
 
 You can use [IndiStarter](https://github.com/pchev/indistarter/wiki) to

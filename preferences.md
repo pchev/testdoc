@@ -793,7 +793,7 @@ correctly.
 ## Auto-guiding
 
 **Software selection** Select your autoguiding software, this can be the
-[Internal guider](internal_guider), [phd2](https://openphdguiding.org/),
+[Internal guider](Internal_guider), [PHD2](https://openphdguiding.org/),
 or only dithering using mount command.
 
 **Internal guiders**  

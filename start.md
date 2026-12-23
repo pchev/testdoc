@@ -77,7 +77,7 @@ CCDciel make use of the following development tools:
 
 - [Free Pascal](https://www.freepascal.org/) compiler
 - [Lazarus](http://www.lazarus-ide.org) IDE and library
-- [BGRABitmap](http://wiki.freepascal.org/bgrabitmap) component
+- [BGRABitmap](http://wiki.freepascal.org/BGRABitmap) component
 - [Synapse](https://www.ararat.cz/synapse) library
 - [WCSTools](http://tdc-www.harvard.edu/wcstools/) library
 - [LibRaw](https://www.libraw.org/) library

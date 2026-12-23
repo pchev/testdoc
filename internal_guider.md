@@ -264,7 +264,7 @@ width="250" alt="internal_guider3.png" />
     select “update position from planetarium program” in a
     [sequence](sequence#target_list). Else the values have to be entered
     manually from
-    [MPC](https://minorplanetcenter.net//iau/mpeph/mpeph.html)
+    [MPC](https://minorplanetcenter.net//iau/MPEph/MPEph.html)
 
 <!-- -->
 

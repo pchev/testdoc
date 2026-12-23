@@ -78,7 +78,7 @@ At the time of writing all these application use the same 2010 version
 - [Astrotortilla](https://sourceforge.net/projects/astrotortilla/), set
   Cygwin path to C:\cygwin
 - [All sky plate
-  solver](http://www.astrogb.com/astrogb/all_sky_plate_solver.html), set
+  solver](http://www.astrogb.com/astrogb/All_Sky_Plate_Solver.html), set
   Cygwin path to C:\Users\\your user name\]\AppData\Local\Astrometry
 - [Windows subsystem for Linux](windows_subsystem_for_linux), let you
   use a more recent version of astrometry.net but it require you install

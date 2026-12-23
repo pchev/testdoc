@@ -1,6 +1,6 @@
-**[Home](/en/start)**
+\*\* [Home](/en/start)\*\*
 
-**[Documentation](start)**
+\*\* [Documentation](start)\*\*
 
 **Tutorial**
 
@@ -24,95 +24,92 @@
   - [Dark frame](dark_frame)
   - [Flat frame](flat_frame)
 - [Menu Edit](edit)
-
-<!-- -->
-
-      *[[Devices Setup]]
-        *[[devices_setup#Interface]]
-        *[[devices_setup#INDI devices]]
-        *[[devices_setup#ASCOM devices]]
-        *[[devices_setup#ASCOM Alpaca devices]]
-        *[[devices_setup#Camera]]
-        *[[devices_setup#Guide Camera]]
-        *[[devices_setup#Finder Camera]]
-        *[[devices_setup#Filter wheel]]
-        *[[devices_setup#Focuser]]
-        *[[devices_setup#Rotator]]
-        *[[devices_setup#Mount]]
-        *[[devices_setup#Dome]]
-        *[[devices_setup#Weather station]]
-        *[[devices_setup#Safety monitor]]
-        *[[devices_setup#Watchdog]]
-        *[[devices_setup#Switch]]
-      *[[Preferences]]
-        *[[Preferences#Files]]
-        *[[Preferences#Observatory]]
-        *[[Preferences#Camera]]
-        *[[Preferences#Custom image type]]
-        *[[Preferences#Preview]]
-        *[[Preferences#Flat]]
-        *[[Preferences#Focus]]
-        *[[Preferences#Auto-Focus]]
-        *[[Preferences#Astrometry]]
-        *[[Preferences#Slewing]]
-        *[[Preferences#Meridian]]
-        *[[Preferences#Auto-guiding]]
-        *[[Preferences#Dome]]
-        *[[Preferences#Planetarium]]
-        *[[Preferences#Weather station]]
-        *[[Preferences#Safety monitor]]
-        *[[Preferences#Sequence]]
-        *[[Preferences#Performance]]
-        *[[Preferences#Notifications]]
-      *[[Install script]]
-      *[[INDI settings]] 
-      *[[ASCOM settings]]
-    * [[Tools|Menu Tools]]
-      *[[View FITS header]]
-      *[[Image statistics]]
-      *[[Cone error|Measure telescope cone error]]
-      *[[Polar alignment 2 points|Polar alignment without pole visibility]]
-      *[[Polar alignment|Polar alignment near the pole]]
-      *[[collimation|Inspection and collimation]]
-      *[[Focuser calibration]]
-      *[[Sensor analysis]]
-    * [[right_click_menu|Menu Image]]
-    * [[display|Menu Display]]
-      *[[Image window]] 
-      *[[Connection]]
-      *[[Preview]]
-      *[[Autoguider]]
-      *[[Internal Guider]]
-      *[[Finder camera]]
-      *[[Planetarium]]
-      *[[Script]]
-      *[[Weather station]]
-      *[[Safety monitor]]
-      *[[Focuser]]
-      *[[Star profile|Focus]]
-      *[[Spectral profile]]
-      *[[Magnifier]]
-      *[[Capture]]
-      *[[Filters]]
-      *[[Frame]]
-      *[[Rotator]]
-      *[[CCD Temperature|Sensor Temperature]]
-      *[[Telescope mount]]
-      *[[Dome]]
-      *[[Switch]]
-      *[[Cover calibrator]]
-      *[[Sequence]]
-      *[[Video]]
-      *[[Visualisation]]
-      *[[Messages]]
-      *[[Clock]]
-    * [[Help|Menu Help]]
-    * [[Status bar]]
-    * [[CCDciel status|CCDciel status web page]]
-    * [[ccdscript|Scripting]]
-    * [[jsonrpc_reference|Script reference]]
-    * [[cmdline|Command line options]]
-    * [[Image preprocessing]]
+  - [Devices Setup](devices_setup)
+    - [devices_setup#Interface](devices_setup#interface)
+    - [devices_setup#INDI devices](devices_setup#indi_devices)
+    - [devices_setup#ASCOM devices](devices_setup#ascom_devices)
+    - [devices_setup#ASCOM Alpaca devices](devices_setup#ascom_alpaca_devices)
+    - [devices_setup#Camera](devices_setup#camera)
+    - [devices_setup#Guide Camera](devices_setup#guide_camera)
+    - [devices_setup#Finder Camera](devices_setup#finder_camera)
+    - [devices_setup#Filter wheel](devices_setup#filter_wheel)
+    - [devices_setup#Focuser](devices_setup#focuser)
+    - [devices_setup#Rotator](devices_setup#rotator)
+    - [devices_setup#Mount](devices_setup#mount)
+    - [devices_setup#Dome](devices_setup#dome)
+    - [devices_setup#Weather station](devices_setup#weather_station)
+    - [devices_setup#Safety monitor](devices_setup#safety_monitor)
+    - [devices_setup#Watchdog](devices_setup#watchdog)
+    - [devices_setup#Switch](devices_setup#switch)
+  - [Preferences](preferences)
+    - [Preferences#Files](preferences#files)
+    - [Preferences#Observatory](preferences#observatory)
+    - [Preferences#Camera](preferences#camera)
+    - [Preferences#Custom image type](preferences#custom_image_type)
+    - [Preferences#Preview](preferences#preview)
+    - [Preferences#Flat](preferences#flat)
+    - [Preferences#Focus](preferences#focus)
+    - [Preferences#Auto-Focus](preferences#auto-focus)
+    - [Preferences#Astrometry](preferences#astrometry)
+    - [Preferences#Slewing](preferences#slewing)
+    - [Preferences#Meridian](preferences#meridian)
+    - [Preferences#Auto-guiding](preferences#auto-guiding)
+    - [Preferences#Dome](preferences#dome)
+    - [Preferences#Planetarium](preferences#planetarium)
+    - [Preferences#Weather station](preferences#weather_station)
+    - [Preferences#Safety monitor](preferences#safety_monitor)
+    - [Preferences#Sequence](preferences#sequence)
+    - [Preferences#Performance](preferences#performance)
+    - [Preferences#Notifications](preferences#notifications)
+  - [Install script](install_script)
+  - [INDI settings](indi_settings)
+  - [ASCOM settings](ascom_settings)
+- [Menu Tools](tools)
+  - [View FITS header](view_fits_header)
+  - [Image statistics](image_statistics)
+  - [Measure telescope cone error](cone_error)
+  - [Polar alignment without pole visibility](polar_alignment_2_points)
+  - [Polar alignment near the pole](polar_alignment)
+  - [Inspection and collimation](collimation)
+  - [Focuser calibration](focuser_calibration)
+  - [Sensor analysis](sensor_analysis)
+- [Menu Image](right_click_menu)
+- [Menu Display](display)
+  - [Image window](image_window)
+  - [Connection](connection)
+  - [Preview](preview)
+  - [Autoguider](autoguider)
+  - [Internal Guider](internal_guider)
+  - [Finder camera](finder_camera)
+  - [Planetarium](planetarium)
+  - [Script](script)
+  - [Weather station](weather_station)
+  - [Safety monitor](safety_monitor)
+  - [Focuser](focuser)
+  - [Focus](star_profile)
+  - [Spectral profile](spectral_profile)
+  - [Magnifier](magnifier)
+  - [Capture](capture)
+  - [Filters](filters)
+  - [Frame](frame)
+  - [Rotator](rotator)
+  - [Sensor Temperature](ccd_temperature)
+  - [Telescope mount](telescope_mount)
+  - [Dome](dome)
+  - [Switch](switch)
+  - [Cover calibrator](cover_calibrator)
+  - [Sequence](sequence)
+  - [Video](video)
+  - [Visualisation](visualisation)
+  - [Messages](messages)
+  - [Clock](clock)
+- [Menu Help](help)
+- [Status bar](status_bar)
+- [CCDciel status web page](ccdciel_status)
+- [Scripting](ccdscript)
+- [Script reference](jsonrpc_reference)
+- [Command line options](cmdline)
+- [Image preprocessing](image_preprocessing)
 
 **Installation**
 

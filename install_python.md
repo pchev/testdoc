@@ -34,7 +34,6 @@ alt="python_install_2.png" />
 <img src="media/python_install_3.png" class="align-center"
 alt="python_install_3.png" />
 
-\<WRAP pagebreak /\>
 
 ### Python on macOS
 

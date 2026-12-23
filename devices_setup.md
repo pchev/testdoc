@@ -48,7 +48,6 @@ a remote ASCOM Alpaca server.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ### INDI devices
 
@@ -79,7 +78,6 @@ The **Setup** button let you configure the options specific for this
 driver.  
 The **About** button show information about the driver.
 
-\<WRAP pagebreak /\>
 
 ### ASCOM Alpaca devices
 

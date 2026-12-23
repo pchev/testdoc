@@ -30,7 +30,8 @@ or 200 seconds. For modern cameras with a very low dark current it could
 be required to increase it to 1000 seconds. The dark current test will
 abort is the difference recorderd is two or less adu.
 
-\<WRAP pagebreak /\> Actual gain in e-/adu:![](analysis2.png)
+
+Actual gain in e-/adu:![](analysis2.png)
 
 Read noise for each gain. One line is for the pure read noise. The
 second line is for the combination of read noise and random telegraph
@@ -44,7 +45,8 @@ using sigma clipping to remove hot pixels.
 
 ![](analysis3.png)
 
-\<WRAP pagebreak /\> Full well capacity: ![](analysis4.png)
+
+Full well capacity: ![](analysis4.png)
 
 Charge persistence (cmos image lag). The bars indicate the median dark
 pixel values. This dark series is taken directly after the last flat. If

@@ -33,8 +33,9 @@ When ready click the **Start** button.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\> The telescope will move to the two points, take a
-preview image and plate solve.
+
+The telescope will move to the two points, take a preview image and
+plate solve.
 
 <img src="media/align4.png" data-query="?250" width="250"
 alt="align4.png" />

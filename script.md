@@ -33,7 +33,6 @@ To specify the arguments for the script click the button **“…”**. This
 add an input box where you can type the parameters.  
 ![tool_script3.png](media/tool_script3.png)
 
-\<WRAP pagebreak /\>
 
 The **Script list** button open a list of the script that are currently
 running.  

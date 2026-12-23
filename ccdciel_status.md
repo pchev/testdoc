@@ -1,7 +1,7 @@
 # The status web page
 
-You can open the status web page from the menu **[Help](help) -\>
-CCDciel status**  
+You can open the status web page from the menu \*\* [Help](help) -\>
+CCDciel status\*\*  
 or directly from your web browser: <http://localhost:3277>  
 It is also possible to get this page from another computer or phone in
 the local network or from the Internet if you make the required

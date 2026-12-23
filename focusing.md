@@ -30,7 +30,8 @@ image as small and bright as possible. It could be beneficial to use a
 very short exposure time to reduce the seeing and have a quick visual
 feedback.
 
-When ready uncheck “Manual focus aid”. \<WRAP pagebreak /\>
+When ready uncheck “Manual focus aid”.
+
 
 ### Auto-focus
 

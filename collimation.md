@@ -56,7 +56,6 @@ between the field flattener and the camera. But be careful to first
 remove tilt and get a precise focus at the image center, otherwise this
 value is meaningless.
 
-\<WRAP pagebreak /\>
 
 ### 9 panel image
 
@@ -74,7 +73,6 @@ button to apply.
 Return to the normal display using the button **Stop** or by closing
 this window.
 
-\<WRAP pagebreak /\>
 
 ### Single star
 

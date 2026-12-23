@@ -54,7 +54,6 @@ ASCII characters.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Files
 
@@ -107,7 +106,8 @@ If you use a customized INDI driver that produce a FITS file exactly the
 way you need it, you can select to not modify the FITS header in
 CCDciel.
 
-\<WRAP pagebreak /\> **Custom headers**  
+
+**Custom headers**  
 It is possible to define custom headers to add to every captured FITS
 file.  
 Enter valid keyword and values in the table. It is possible to set text
@@ -127,17 +127,18 @@ Use the available [script](ccdscript) function if you need to add
 headers with a dynamic value.
 
 The following keyword are reserved and cannot be used in this function:
-\<WRAP lo\> SIMPLE, BITPIX, NAXIS, NAXIS1, NAXIS2, NAXIS3, XTENSION,
-END, BZERO, BSCALE, ROWORDER, DATAMIN, DATAMAX, DATE, DATE-OBS,
-SWCREATE, IMAGETYP, MJD-OBS, EXPTIME, STACKCNT, STACKEXP, STACKOP,
-STACKALN, GAIN, OFFSET, ISOSPEED, GAMMA, BRIGHTNS, F_STOP, XPIXSZ,
-YPIXSZ, PIXSIZE1, PIXSIZE2, XBINNING, YBINNING, XBAYROFF, YBAYROFF,
-BAYERPAT, MULT_R, MULT_G, MULT_B, FRAMEX, FRAMEY, FRAMEHGT, FRAMEWDH,
-XORGSUBF, YORGSUBF, GUIDEX, GUIDEY \</WRAP\>
+
+SIMPLE, BITPIX, NAXIS, NAXIS1, NAXIS2, NAXIS3, XTENSION, END, BZERO,
+BSCALE, ROWORDER, DATAMIN, DATAMAX, DATE, DATE-OBS, SWCREATE, IMAGETYP,
+MJD-OBS, EXPTIME, STACKCNT, STACKEXP, STACKOP, STACKALN, GAIN, OFFSET,
+ISOSPEED, GAMMA, BRIGHTNS, F_STOP, XPIXSZ, YPIXSZ, PIXSIZE1, PIXSIZE2,
+XBINNING, YBINNING, XBAYROFF, YBAYROFF, BAYERPAT, MULT_R, MULT_G,
+MULT_B, FRAMEX, FRAMEY, FRAMEHGT, FRAMEWDH, XORGSUBF, YORGSUBF, GUIDEX,
+GUIDEY
+
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Observatory
 
@@ -179,7 +180,6 @@ azimuth recorded in the FITS header is always from the North.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Camera
 
@@ -211,7 +211,8 @@ other operations.
 Manage a list of subframe size and position that can be quickly selected
 from the [frame tool](frame)
 
-\<WRAP pagebreak /\> **Short exposure stacking**  
+
+**Short exposure stacking**  
 Check **Show stacking option for Preview/Capture/Sequence** if you want
 to use this options. You can let it disabled to not risk an unwanted use
 during the imaging session.
@@ -254,7 +255,6 @@ quality.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Preview
 
@@ -306,7 +306,6 @@ suitable camera and is available only with INDI devices.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Custom image type
 
@@ -330,7 +329,6 @@ Sequences options.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Flat
 
@@ -366,7 +364,6 @@ panel you can enter the required azimuth and elevation.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Focus
 
@@ -415,7 +412,6 @@ temperature drop can be set in tab
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Auto-Focus
 
@@ -590,7 +586,6 @@ temperature drop can be set in the
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Astrometry
 
@@ -659,7 +654,6 @@ alt="pref5a.png" />
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Slewing
 
@@ -722,7 +716,6 @@ telescope move to the final position.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Meridian
 
@@ -788,7 +781,6 @@ correctly.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Auto-guiding
 
@@ -819,7 +811,6 @@ All the other internal guider specific settings are in the
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 **PHD2 options**  
 
@@ -884,7 +875,6 @@ stabilize after the dithering.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Dome
 
@@ -927,7 +917,6 @@ time for the mechanical part to stabilize.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Planetarium
 
@@ -960,7 +949,6 @@ There is two additional options for Skychart.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Weather station
 
@@ -1000,7 +988,6 @@ good, 0 when it is bad.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Safety monitor
 
@@ -1039,7 +1026,6 @@ also park and close the dome as configured.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Sequence
 
@@ -1182,7 +1168,6 @@ interval.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Performance
 
@@ -1202,8 +1187,8 @@ pattern with OSC sensors.
 
 **Do not display image during capture** totally disable the display of
 the image during a sequence. This is a good way to optimize the
-inter-frame delay, but also look at the option **[Start new exposure as
-early as possible](#sequence)**
+inter-frame delay, but also look at the option \*\* [Start new exposure
+as early as possible](#sequence)\*\*
 
 When the option to not display the images is set, you can temporarily
 change this behavior using a new button that appear on the right of the
@@ -1213,7 +1198,6 @@ change this behavior using a new button that appear on the right of the
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Notifications
 

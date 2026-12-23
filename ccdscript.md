@@ -50,7 +50,6 @@ The **Save** button to record your change and return to the main window.
 
 The top button are related to the debugging function as describe below.
 
-\<WRAP pagebreak /\>
 
 ## Script debugger
 

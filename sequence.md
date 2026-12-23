@@ -74,7 +74,6 @@ exposure with the new parameters:
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Sequence editor
 
@@ -108,7 +107,6 @@ width="600" alt="sequence_split.png" />
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Target list
 
@@ -563,7 +561,6 @@ width="250" alt="target_save.png" />
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 ## Plan steps list
 
@@ -612,11 +609,12 @@ spectra acquisition, or to modify the camera gain for this step.
 
 <img src="media/plan_stepscript.png" data-query="?400"
 width="400" alt="plan_stepscript.png" />  
-\<WRAP pagebreak /\> For star photometry or spectroscopy you can use an
-automatic exposure time based on the star magnitude ba selecting a
-specific profile. This is particularly useful for large survey when it
-can be tedious to manually set an exposure time for each star. Do not
-try to use this function for DSO, this not work!
+
+For star photometry or spectroscopy you can use an automatic exposure
+time based on the star magnitude ba selecting a specific profile. This
+is particularly useful for large survey when it can be tedious to
+manually set an exposure time for each star. Do not try to use this
+function for DSO, this not work!
 
 <img src="media/plan_autoexposure.png" data-query="?400"
 width="400" alt="plan_autoexposure.png" />  

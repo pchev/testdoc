@@ -8,37 +8,39 @@ need just by dragging the tool title to one of the main window border.
 
 It includes the following options:
 
-    *[[Image window]]
-    *[[Connection]]
-    *[[Preview]]
-    *[[Autoguider]]
-    *[[Internal Guider]]
-    *[[Finder camera]]
-    *[[Planetarium]]
-    *[[Script]]
-    *[[Weather station]]
-    *[[Safety monitor]]
-    *[[Focuser]]
-    *[[Star profile|Focus]]
-    *[[Spectral profile]]
-    *[[Magnifier]]
-    *[[Capture]]
-    *[[Filters]]
-    *[[Frame]]
-    *[[Rotator]]
-    *[[CCD Temperature]]
-    *[[Telescope mount]]
-    *[[Dome]]
-    *[[Switch]]
-    *[[Cover calibrator]]
-    *[[Sequence]]
-    *[[Video]]
-    *[[Visualisation]]
-    *[[Messages]]
-    *[[Clock]]
+- [Image window](image_window)
+- [Connection](connection)
+- [Preview](preview)
+- [Autoguider](autoguider)
+- [Internal Guider](internal_guider)
+- [Finder camera](finder_camera)
+- [Planetarium](planetarium)
+- [Script](script)
+- [Weather station](weather_station)
+- [Safety monitor](safety_monitor)
+- [Focuser](focuser)
+- [Focus](star_profile)
+- [Spectral profile](spectral_profile)
+- [Magnifier](magnifier)
+- [Capture](capture)
+- [Filters](filters)
+- [Frame](frame)
+- [Rotator](rotator)
+- [CCD Temperature](ccd_temperature)
+- [Telescope mount](telescope_mount)
+- [Dome](dome)
+- [Switch](switch)
+- [Cover calibrator](cover_calibrator)
+- [Sequence](sequence)
+- [Video](video)
+- [Visualisation](visualisation)
+- [Messages](messages)
+- [Clock](clock)
+
+<!-- -->
+
     *Reset to default -> 1 column layout -> 2 column layout
 
-\<WRAP pagebreak /\>
 
 By default many tools are grouped in four tabs on the right of the
 window. You can adjust the width of the right panel with the mouse

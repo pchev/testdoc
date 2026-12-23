@@ -44,7 +44,6 @@ To install the software look at the page corresponding to your computer.
   computer)
 - [Compilation](compilation) of the source code
 
-\<WRAP pagebreak /\>
 
 ### External dependencies
 

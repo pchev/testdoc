@@ -93,7 +93,6 @@ direction of the declination movement changes. The measured value is
 stored in the Option tab. If required you could activate the backlash
 compensation in the option tab.
 
-\<WRAP pagebreak /\>
 
 ### Tab Guider
 
@@ -134,7 +133,6 @@ unless there is a large correction pulse (\>3 x min pulse duration).
 In the XY-graph there is small checkmark to change the unit from pixels
 to arcseconds.
 
-\<WRAP pagebreak /\>
 
 ### Tab Camera
 
@@ -200,7 +198,6 @@ blackout have to be specified.
 <img src="media/internal_guider2_2.png" data-query="?250"
 width="250" alt="internal_guider2_2.png" />
 
-\<WRAP pagebreak /\>
 
 ### Tab Options
 
@@ -324,7 +321,6 @@ width="250" alt="internal_guider3.png" />
   arcseconds/pixel. A third method is to solve the guide image and enter
   the found arcseconds/pixel manually.
 
-\<WRAP pagebreak /\>
 
 ### Tab Advanced
 
@@ -379,7 +375,6 @@ some mount software like GS Server is is required to use the special
 calibration. This will simple set the option “pulse guiding is reversed
 after meridian flip”.
 
-\<WRAP pagebreak /\>
 
 ### Guide image
 
@@ -388,7 +383,6 @@ after meridian flip”.
 The guider image is displayed similar as the images from the main
 camera. It is possible to zoom, save, swipe and solve the guide image.
 
-\<WRAP pagebreak /\>
 
 ### Tab Spectroscopy
 
@@ -488,7 +482,6 @@ using offset from this position.
 
 ![internal_guider9.png](media/internal_guider9.png)
 
-\<WRAP pagebreak /\>
 
 Example of guiding a single bright star directly on the slit:
 
@@ -509,7 +502,6 @@ them.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 \*\* Setting the guide position \*\*
 

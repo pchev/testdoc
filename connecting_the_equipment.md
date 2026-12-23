@@ -25,8 +25,9 @@ devices. You can use
 <img src="media/devsetup_indi.png" data-query="?350"
 width="350" alt="devsetup_indi.png" />
 
-\<WRAP pagebreak /\> For [ASCOM](ascom) it is important you install the
-ASCOM platform and every required driver before to start CCDCiel.  
+
+For [ASCOM](ascom) it is important you install the ASCOM platform and
+every required driver before to start CCDCiel.  
 ASCOM can also be connected remotely from CCDciel running on Linux or
 macOS.
 

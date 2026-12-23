@@ -46,8 +46,9 @@ When ready click the **Start** button.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\> The next screen shows the progress of the
-measurement, take exposure, plate solve, move to next position.
+
+The next screen shows the progress of the measurement, take exposure,
+plate solve, move to next position.
 
 <img src="media/polar2.png" data-query="?250" width="250"
 alt="polar2.png" />
@@ -72,7 +73,6 @@ close this window until you complete the mount adjustment.
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\>
 
 This show the result of the computation with the current mount axis
 direction and the total polar alignment error. Be careful at the value

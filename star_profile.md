@@ -88,7 +88,6 @@ size](preferences#focus).
 Optimum focus is reached when the Sharpness or HFD / FWHM are at minimum
 value, and the intensity is at the maximum value.
 
-\<WRAP pagebreak /\>
 
 ### Auto-focus
 

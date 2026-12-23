@@ -45,8 +45,9 @@ tracking status and the remaining time to reach the
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\> The [status bar](status_bar) shows the image number
-(count) in progress and the remaining exposure time
+
+The [status bar](status_bar) shows the image number (count) in progress
+and the remaining exposure time
 
 ![status_exp.png](media/status_exp.png)
 

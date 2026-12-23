@@ -26,12 +26,15 @@ processed dark as less noise and you can use a lower
 
 Procedure:
 
-     - Camera should be connected and cooling on if available.
-     - Set the required binning in [[preview|Preview tool]]. Use the same binning as for the focus and slewing
-     - Select an exposure time between 10 and 60 seconds. 
-     - Cover the camera or telescope similar as taking a dark image. If your camera has a shutter it will remain closed during the exposure.
-    - Select menu **File → Bad pixel map → Create from camera** 
-    - Click Continue. A dark will be taken and number of hot pixels will be reported in the log window.
+1.  Camera should be connected and cooling on if available.
+2.  Set the required binning in [Preview tool](preview). Use the same
+    binning as for the focus and slewing
+3.  Select an exposure time between 10 and 60 seconds.
+4.  Cover the camera or telescope similar as taking a dark image. If
+    your camera has a shutter it will remain closed during the exposure.
+5.  Select menu **File → Bad pixel map → Create from camera**
+6.  Click Continue. A dark will be taken and number of hot pixels will
+    be reported in the log window.
 
 ![](media/bpm_create.png)
 
@@ -56,16 +59,14 @@ Apply to current image**
 If you still see some not removed hot pixel you can retry the procedure
 after setting a lower value for [sigma](preferences#preview).
 
-<div style="page-break-before: always !important;"/>
-
 ### Possible errors
 
-**Error:** If you get an error message: "too many hot pixels", increase
+**Error:** If you get an error message: “too many hot pixels”, increase
 the sigma threshold value in the menu **Edit → Preferences →
 [preferences#preview](preferences#preview)** options. If successful the
 program log will report the number of hot pixels suppressed.
 
-![](media/bmp-threshold.png).  
+![bmp-threshold.png](media/bmp-threshold.png).  
 A typical threshold value is 5 for CCD and 8 for a modern CMOS sensors.
 Decrease the threshold value if you want suppress more hot pixels.
 Normally you should suppress maybe 5 to 30 hot pixels but you can go

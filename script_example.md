@@ -1,162 +1,124 @@
-## Pascal language example
+## Script example
 
-Here is the code of a Pascal version of scope_unpark script you can use
-to unpark the telescope.
-
+Here is the code of the Python script scope_unpark you can use to unpark
+the telescope.  
 The full script code look as following:
 
-``` pascal
-{
-  This script unpark the telescope mount
-}
+``` python
+#  This script unpark the telescope mount
 
-var ok,parked: boolean;
-    arg: TStringList;
-    r: string;
-begin
+from ccdciel import ccdcielex
+import sys
 
-  // telescope connected?
-  GetB('TELESCOPE_CONNECTED',ok);
-  if not ok then begin
-    logMsg('Telescope not connected!');
-    exit;
-  end;
+try:
+   connected = (ccdcielex('Telescope_Connected')['result'])
+   if not connected :
+      ccdcielex('LogMsg','Telescope not connected!')
+      sys.exit(1)
+   
+   parked = (ccdcielex('Telescope_Parked')['result'])
+   if not parked :
+      ccdcielex('LogMsg','Telescope already unparked')
+      sys.exit(0)
 
-  // get park status
-  GetB('TELESCOPE_PARKED',parked);
+   r = (ccdcielex('Telescope_Park',False)['result']['status'])
+   ccdcielex('LogMsg','Telescope Unpark %r' %(r))
 
-  if parked then begin
-    getSl('STRL1',arg);
-    arg.clear;
-    arg.add('OFF');
-    r:=cmdArg('TELESCOPE_PARK',arg);
-    if r<>msgOK then logMsg('Telescope park: '+r);
-  end
-  else begin
-    logMsg('Telescope already unparked');
-  end;
-end.                                            
+except Exception as e:
+  print('error '+e.message)
 ```
 
-Take a look at each part in detail:
-
-``` pascal
-{
-  This script unpark the telescope mount
-}
-```
-
-Is a comment, you can use // {..} (\*..\*) to enclose your comments.
+Is a comment to explain what this script do
 
 ------------------------------------------------------------------------
 
-``` pascal
-var ok,parked: boolean;
-    arg: TStringList;
-    r: string;
+``` python
+from ccdciel import ccdcielex
 ```
 
-Define the variable we use later in the script.  
-Important variable type are: integer, double, string, boolean.  
-The Tstringlist type is use here to send a command argument to CCDciel.
+Import the Python CCDciel interface module.
+
+``` python
+import sys
+```
+
+You can import any other Python module you need.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
-
-``` pascal
-  begin
+``` python
+try:
 ```
 
-The start of our script.
+Start of exception block that will catch any error in the CCDciel
+interface.
 
 ------------------------------------------------------------------------
 
-``` pascal
-GetB('TELESCOPE_CONNECTED',ok);
+``` python
+   connected = (ccdcielex('Telescope_Connected')['result'])
 ```
 
-We ask CCDciel about the status of a boolean variable to know if the
-telescope is connected, the result is in our variable ok.
+We ask CCDciel if the telescope is connected, the result is in our
+variable “connected”.
 
 ------------------------------------------------------------------------
 
-``` pascal
-  if not ok then begin
-    logMsg('Telescope not connected!');
-    exit;
-  end;
+``` python
+   if not connected :
+      ccdcielex('LogMsg','Telescope not connected!')
+      sys.exit(1)
 ```
 
-We test the result of the previous command, ok is true if the telescope
-is connected, so we add the negation "not" to test for "not connected".
-If the result of the test "not connected" is true we execute the code
-block starting at "begin" up to the corresponding "end", this write a
-message in the log and exit the script.
+We test the result of the previous command, “connected” is True if the
+telescope is connected, so we add the negation “not” to test for “not
+connected”. If the result of the test “not connected” is true we execute
+the indented code block, this write a message in the log and exit the
+script.
 
 ------------------------------------------------------------------------
 
-``` pascal
-GetB('TELESCOPE_PARKED',parked);
+``` python
+   parked = (ccdcielex('Telescope_Parked')['result'])
 ```
 
 We continue and we do the same to check if the telescope is parked, with
-the result in our parked variable..
+the result in our “parked” variable.
 
 ------------------------------------------------------------------------
 
-``` pascal
-    if parked then begin
+``` python
+   if not parked :
 ```
 
-We test if the telescope is parked, in this case we can unpark.
+We test if the telescope is already unparked, in this case we exit the
+script.
 
 ------------------------------------------------------------------------
 
-``` pascal
-GetSL('STRL1',arg);
-arg.clear;
+``` python
+   r = (ccdcielex('Telescope_Park',False)['result']['status'])
 ```
 
-Request a TStringList object identified by STRL1. We clear any data that
-may stay in the object. We need this TStringlist to pass argument to a
-CCDciel command.
-
-This code is using the CCDCiel specific [GetSL](script_reference) to
-access a global stringlist. An alternative way for getSL is the create a
-stringlist in standard Pascal as follows:
-
-    arg:=TStringList.Create;
-    arg.clear;
-
-end at the end of the program free it:
-
-    arg.Free;
+We call the method ‘Telescope_Park’ with the argument False to unpark
+the telescope. This effectively unpark the telescope and the status of
+the command is in variable “r”.
 
 ------------------------------------------------------------------------
 
-``` pascal
-    arg.add('OFF');
-    r:=cmdArg('TELESCOPE_PARK',arg);
+``` python
+   ccdcielex('LogMsg','Telescope Unpark %r' %(r))
 ```
 
-Add the argument 'OFF' for the command and execute 'TELESCOPE_PARK'
-'OFF'. This effectively unpark the telescope and the result is in
-variable r.
+This write a message to the log to show the status of the command, this
+can be ‘OK!’ or ‘Failed!’.
 
 ------------------------------------------------------------------------
 
-``` pascal
-if r<>msgOK then logMsg('Telescope park: '+r);
+``` python
+except Exception as e:
+  print('error '+e.message)  
 ```
 
-We test the result is different than msgOK, in this case we write a
-message to the log to show the error from the driver.
-
-------------------------------------------------------------------------
-
-``` pascal
- end.
-```
-
-The end of the script.
+End of the exception block, this is executed only in case of error with
+the CCDciel interface.

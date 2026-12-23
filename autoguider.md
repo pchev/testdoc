@@ -1,6 +1,6 @@
 # Autoguider Tool
 
-![](media/tool_autoguider.png)
+![tool_autoguider.png](media/tool_autoguider.png)
 
 This tool is to interface with the [external
 autoguider](preferences#autoguider).
@@ -17,12 +17,12 @@ when the autoguider is connected.
 When using PHD2, check the box on the right to show the guide graph for
 the last 100 guide frames.
 
-![](media/tool_autoguider2.png)
+![tool_autoguider2.png](media/tool_autoguider2.png)
 
 The blue curve represent the RA error, the red the Declination error and
 the yellow is the star mass.  
 The vertical scale is in arc-second. It is adjusted automatically for
-the current range, so don't be afraid by large apparent variation as
+the current range, so don’t be afraid by large apparent variation as
 long the total range is small.
 
 Below the graph is the current RMS error and RA oscillation index of the

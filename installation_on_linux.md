@@ -3,8 +3,7 @@
 If your Linux system use deb packages,see [Installation on Ubuntu,
 Debian](Installation on Ubuntu).
 
-On Fedora you can use ccdciel, qt5pas and libpasastro packaged with the
-system.
+On Fedora you can install ccdciel packaged with the system.
 
 On Gentoo Linux use the overlay available here:
 <https://github.com/jamesbates/gentoo-overlay>
@@ -13,7 +12,13 @@ For other Linux system you can download rpm or tar packages from the
 Sourceforge [download](http://sourceforge.net/projects/ccdciel/files/)
 link.
 
-The requirement are Qt5, LibQt5Pas and
+For FITS file compression support the fpack, funpack command are
+required. The installation is not automatic when installing from a RPM
+file because of inconsistencies between Fedora and OpenSuse. Be sure you
+install them using the package from your distribution, it can be fpack,
+cfitsio, cfitsio-utils, …
+
+The requirement are Qt5, LibQt5Pas or Qt6, LibQt6Pas and
 [libpasastro](https://github.com/pchev/libpasastro).
 
 See also the list of [dependencies](start#external_dependencies) to

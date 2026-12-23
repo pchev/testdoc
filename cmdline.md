@@ -4,14 +4,14 @@ CCDciel accepts the following options on the command line:
 
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>Option</th>
 <th>Parameter</th>
 <th>Function</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td>--basedir<br />
 -b</td>
 <td>Base directory</td>
@@ -20,7 +20,7 @@ files. The default is in the user profile, %LOCALAPPDATA%\ccdciel or
 ~/.config/ccdciel<br />
 Example: --basedir=E:\ccdciel_files , -b E:\ccdciel_files</td>
 </tr>
-<tr class="even">
+<tr>
 <td>--config<br />
 -c</td>
 <td>configuration file path</td>
@@ -28,7 +28,7 @@ Example: --basedir=E:\ccdciel_files , -b E:\ccdciel_files</td>
 last one you load<br />
 Example: --config=default , -c default</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>--run_sequence<br />
 -r</td>
 <td>sequence file path</td>
@@ -38,7 +38,7 @@ sequence. The camera cooler and the autoguider connection are set
 according to the configuration.<br />
 Example: --run_sequence=/tmp/seq1.targets , -r /tmp/seq1.targets</td>
 </tr>
-<tr class="even">
+<tr>
 <td>--shutdown<br />
 -s</td>
 <td></td>

@@ -1,9 +1,13 @@
 # Logging
 
-![](media/tool_log.png)
+![tool_log.png](media/tool_log.png)
 
 This text window will report all messages (Log) from the program and
 drivers.
+
+![tool_log2.png](media/tool_log2.png)
+
+The top left button allow to select the level of detail to display.
 
 If [configured](preferences#files), the messages (log) will be also
 stored in a text log file for further study. It essential to use this

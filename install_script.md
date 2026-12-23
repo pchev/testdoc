@@ -4,7 +4,7 @@ From the menu Edit -\> Install script.
 
 This allow to get script example you can use directly or customize.
 
-![tool_script2.png](/en/documentation/tool_script2.png)
+![tool_script2.png](media/tool_script2.png)
 
 Select the row with the script you want and click **Download**.  
 The script is installed and it open in the

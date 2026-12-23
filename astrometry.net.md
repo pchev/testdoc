@@ -11,7 +11,7 @@ host using the provided script.
 At page <http://astrometry.net/use.html> you can find detailed
 instructions how to install the software and indexes.
 
-### Linux
+### Astrometry.net on Linux
 
 On Linux astrometry.net is probably packaged by your distribution. This
 is the easiest and preferred way to install the software.  
@@ -23,7 +23,7 @@ Then to install some indexes:
 
      sudo apt-get install astrometry-data-2mass-08-19 astrometry-data-2mass-07
 
-### macOS
+### Astrometry.net on macOS
 
 For macOS a good solution is to install astrometry.net using
 [Homebrew](https://brew.sh/).  
@@ -40,13 +40,13 @@ run in a terminal:
     cd Documents/astrometry
     curl -O http://broiler.astrometry.net/~dstn/4200/index-42[08-19].fits
 
-Repeat with "index-4207-\[00-11\].fits" if you need more indexes.  
+Repeat with “index-4207-\[00-11\].fits” if you need more indexes.  
 Next edit the file /usr/local/etc/astrometry.cfg, search a line that
-begin with "add_path" and replace the path by "/Users/\[your user
-name\]/Documents/astrometry".  
+begin with “add_path” and replace the path by “/Users/\[your user
+name\]/Documents/astrometry”.  
 In the CCDciel Preferences at the [astrometry
-tab](preferences#astrometry), enter /usr/local/bin in the field "command
-path".
+tab](preferences#astrometry), enter /usr/local/bin in the field “command
+path”.
 
 Another option if you already have astrometry.net packaged with another
 application is to use the custom script option.  
@@ -59,7 +59,7 @@ tab](preferences#astrometry):
 - You can modify the script to set the application path, by default it
   is /Applications/Astrometry.app
 
-### Windows
+### Astrometry.net on Windows
 
 A number of Windows package include a fully automated install of Cygwin
 and astrometry.net and it is best to get one of them. CCDciel do not use

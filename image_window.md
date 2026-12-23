@@ -14,4 +14,7 @@ size. The main camera is show at the bottom, the guider and finder
 camera share the top.  
 This is specifically useful when working with the spectroscope.
 
+The keyboard shortcut Alt+W allow to quickly switch between this two
+mode.
+
 ![multipanel.png](media/multipanel.png)

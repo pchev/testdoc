@@ -6,76 +6,74 @@ and camera because it is not immediately evident what to set for all
 this numbers.
 
 The principle is you start by centering and manually focusing a star
-that is used by the procedure to find how the star diameter change with
-an increasing movement of the focuser.
-
-At the end it propose you new auto-focus parameters you can save to the
+field that is used by the procedure to find how the stars diameter
+change with the position of the focuser.  
+At the end it propose new auto-focus parameters you can save to the
 configuration.
 
 To start the procedure select the menu **Tools -\> Focuser calibration**
 
-<img src="media/foccal1.png" width="300" />
+<img src="media/foccal1.png" data-query="?300" width="300"
+alt="foccal1.png" />
 
-The first screen give you information about centering, focusing and
-correctly exposing the star.  
-Do it now, before to click the Next button.
+In the first screen, set the **exposure** parameters and the preferred
+**move direction**, this will also be used later when autofocusing.  
+Change the value for **Step size**. When the focuser position change by
+this value there must be a small change in the star diameter in the
+image. But be sure to not set it too large, it can be increased
+automatically later in the procedure.  
+If you already know a value for the focuser **backlash** you can set it
+now.  
+When ready click the Start button.
 
-<img src="media/foccal2.png" width="300" />
+------------------------------------------------------------------------
 
-The next screen let you select the direction you want to move the
-focuser in the auto-focus operations. Depending on you setting the
-focuser can work better when moved in or out of focus. If you want to
-configure the temperature compensation, set the direction to compensate
-when the focuser cool down during the night.
+<img src="media/foccal2.png" data-query="?300" width="300"
+alt="foccal2.png" />
 
-If the focuser need a backlash correction you can enter the value now.
-But be sure to let it disabled if the compensation is done elsewhere.  
-Indicate the number of additional steps to use for the compensation,
-this must be greater than the actual backlash, don't hesitate to use a
-large value.
+It start by estimating the influence of the seeing condition to the star
+diameter.  
+Then it start moving the focuser, this can result in increasing or
+decreasing star diameter.  
+Anyway it will continue in the same direction until the diameter is
+increased by a significant amount.  
+Then it reverse the direction to search for the minimal diameter.  
+<img src="media/focuser_backlash.png" data-query="?300"
+width="300" alt="focuser_backlash.png" />
 
-<img src="media/foccal3.png" width="300" />
+During this move back the two curve must ideally be superimposed. If not
+this is an indication you must change the Backlash setting.  
+In this case you can click the **Cancel** button now, modify the
+**backlash** value and restart.  
+Increase the backlash value by a bit more than the horizontal distance
+between the two lines at a given HFD.
 
-Then it offer you to change two measurement parameters, the maximum
-defocused star diameter (HFD) it will try to reach, and the initial
-movement of the focuser in step.
+------------------------------------------------------------------------
 
-You can change the first parameter if you know what your equipment can
-achieve, otherwise keep the default and follow the recommendation if the
-first try fail.  
-The minimum movement is not really important to change because any way
-the program will double the value until it see enough change in the star
-diameter. You can just save a few time if you know your focuser need
-more steps even for fine focus.
+<img src="media/foccal3.png" data-query="?300" width="300"
+alt="foccal3.png" />
 
-<img src="media/foccal4.png" width="190" /><img src="/en/documentation/foccal5.png" width="190" /><img src="/en/documentation/foccal6.png" width="190" />
+The measurement continue after it found the minimum HFD position.
 
-It start slowly, just wait until it reach the maximum diameter.  
-Then it start to move the focuser on the opposite side, much quickly as
-it know what speed to use.  
-You can check if the curve is symmetrical and as not evidence of gross
-error.
+------------------------------------------------------------------------
 
-<img src="media/foccal7.png" width="300" />
+<img src="media/foccal4.png" data-query="?300" width="300"
+alt="foccal4.png" />
 
-Now the program know how your focusing system react.  
-You can review the parameters before to click Next to save them to the
-configuration.  
+It stop after there is enough measurement, the focuser is moved to the
+minimum HFD position. After reviewing the curve click the **Next**
+button to show the result.
+
+------------------------------------------------------------------------
+
+<img src="media/foccal5.png" data-query="?300" width="300"
+alt="foccal5.png" />
+
+Review the parameters and click **Save** to record them in the
+configuration and exit the calibration tool.
+
 Later you can view or change this values in the [auto-focus
 parameters](preferences#auto-focus).
 
-<img src="media/foccal8.png" width="300" />
-
-The procedure is completed and you can close this window.
-
-You can now open the [auto-focus parameters](preferences#auto-focus) and
-without changing any of the detailed parameters you can change the
-auto-focus method depending on your preferences.
-
-Select also how you prefer to run the auto-focus automatically as part
-of a sequence.  
-You have the choice to stay at the current target position and use
-whatever stars are present, or slew to a nearby star of fixed
-magnitude.  
-Later you can also alter this choice target by target in the sequence
-editor.
+It is good to test this new parameters immediately by using the
+**Autofocus** button in the [Focus](star_profile) tab.

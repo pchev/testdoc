@@ -15,7 +15,7 @@ The FITS file must contain a 2 or 3 dimensions image in the primary
 array. The format of the pixel can be 8, 16 or 32 bit integer, 32 or 64
 bit floating point. 3 dimensions array are interpreted as a RGB color
 image.  
-If the file extension end with '.fz' it is automatically unpacked using
+If the file extension end with ‘.fz’ it is automatically unpacked using
 [funpack](https://heasarc.gsfc.nasa.gov/fitsio/fpack/)
 
 DSLR raw file can be any format supported by

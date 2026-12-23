@@ -3,13 +3,13 @@
 The status bar at the bottom of the program window show a number of
 information.
 
-![](media/status4.png)
+![status4.png](media/status4.png)
 
 On the right, three lamp indicate the status of the
 [planetarium](planetarium), [autoguider](autoguider) and [devices
 connection](connection).
 
-![](media/status1.png)
+![status1.png](media/status1.png)
 
 When a capture is running the status bar show the sequence number and
 the remaining time of the current exposure. On the right it show the
@@ -17,7 +17,7 @@ name of the last saved image and the size of this image.
 
 ------------------------------------------------------------------------
 
-![](media/status2.png)
+![status2.png](media/status2.png)
 
 When a preview is running it show the remaining time of the current
 exposure, the time of the currently displayed preview and the size of
@@ -35,7 +35,7 @@ advance of the image reading process:
 
 ------------------------------------------------------------------------
 
-![](media/status3.png)
+![status3.png](media/status3.png)
 
 When the mouse cursor is moved over the image the following information
 is show in the left part of the status bar:

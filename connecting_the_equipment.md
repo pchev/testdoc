@@ -10,7 +10,8 @@ All the devices and all the program options will be stored in this
 profile, allowing to have completely different settings for your
 different equipment or locations.
 
-<img src="media/devsetup1.png" width="290" />
+<img src="media/devsetup1.png" data-query="?350" width="350"
+alt="devsetup1.png" />
 
 The devices can be connected locally to your computer, or remotely via a
 INDI or ASCOM Alpaca. You can mix devices using different protocol and
@@ -21,16 +22,18 @@ running before you can click the **Get** button to list the available
 devices. You can use
 [IndiStarter](https://sourceforge.net/projects/indistarter/) for that.
 
-<img src="media/devsetup_indi.png" width="290" />
+<img src="media/devsetup_indi.png" data-query="?350"
+width="350" alt="devsetup_indi.png" />
 
-<div style="page-break-before: always !important;"/> For [ASCOM](ASCOM)
-it is important you install the ASCOM platform and every required driver
-before to start CCDCiel.  
+\<WRAP pagebreak /\> For [ASCOM](ASCOM) it is important you install the
+ASCOM platform and every required driver before to start CCDCiel.  
 ASCOM can also be connected remotely from CCDciel running on Linux or
 macOS.
 
-<img src="media/devsetup_ascom.png" width="290" />
-<img src="media/devsetup_ascomremote.png" width="290" />
+<img src="media/devsetup_ascom.png" data-query="?290"
+width="290" alt="devsetup_ascom.png" />
+<img src="media/devsetup_ascomremote.png" data-query="?290"
+width="290" alt="devsetup_ascomremote.png" />
 
 Be sure to select the mandatory camera driver and other equipment like
 mount or focuser but that can also be done later.
@@ -51,12 +54,12 @@ top. The red dot indicates no connection to any device. Below the
 connect button you will see the mandatory camera, mount if selected and
 any other equipment.
 
-![](media/connect1.png)
+![connect1.png](media/connect1.png)
 
 Click on Connect and after a few seconds the light should change to
 green if all listed equimpment is connected.
 
-![](media/connect2.png)
+![connect2.png](media/connect2.png)
 
 In the connection phase, the indication light will first turn orange and
 finally green if all equipment is successfully connected. In case of a

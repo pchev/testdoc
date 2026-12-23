@@ -1,6 +1,6 @@
 # Dome Tool
 
-![](media/tool_dome.png)
+![tool_dome.png](media/tool_dome.png)
 
 This tool show the status of the dome.
 

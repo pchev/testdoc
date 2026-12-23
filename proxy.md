@@ -31,15 +31,15 @@ virtual host configuration:
                ProxyPassReverse http://192.168.1.10:3277/
           </Location>
 
-Where "/.../.htpasswd" is the password file, "myuser" a user name in
-this file, "192.168.1.10" the IP address of the observatory computer
-running CCDciel.  
+Where “/…/.htpasswd” is the password file, “myuser” a user name in this
+file, “192.168.1.10” the IP address of the observatory computer running
+CCDciel.  
 Use the
 [htpasswd](https://httpd.apache.org/docs/current/en/programs/htpasswd.html)
 command to generate the password file.  
 You can now access this page with the URL:
 https://myhome.server.dynamic.ip/ccdciel/ , give the password for myuser
-... et voila.
+… et voila.
 
 ### ASCOM Remote Server
 
@@ -54,7 +54,7 @@ Use a configuration similar to above:
                ProxyPassReverse http://192.168.1.104:11111/api/
           </Location>
 
-The password file and user is the same as above, "192.168.1.104" is the
+The password file and user is the same as above, “192.168.1.104” is the
 IP address of the computer running the ASCOM Remote Server on port
 11111.  
 To use this connection, setup the ASCOM remote protocol to https, the

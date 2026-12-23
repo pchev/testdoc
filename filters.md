@@ -1,6 +1,7 @@
 # Filter Tool
 
-<img src="media/tool_filter.png" width="200" />
+<img src="media/tool_filter.png" data-query="?200"
+width="200" alt="tool_filter.png" />
 
 With this tool you can control your filter wheel.
 

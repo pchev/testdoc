@@ -1,6 +1,6 @@
 # Script
 
-![](media/tool_script.png)
+![tool_script.png](media/tool_script.png)
 
 This tool let you create or run a [script](ccdscript)
 
@@ -12,10 +12,32 @@ The same scripts can be used as a step in a [sequence](sequence), or in
 specific conditions, but this box is a convenient way to create, test
 and quickly run any script.
 
-To specify the arguments for the script click the button **"..."**. This
-add an input box where you can type the parameters.
+To create a new script click the **New** button, a prompt ask you for
+the script name.
 
-After you click the **New** button, a prompt ask you for the script name
-and the programming language you want to use.
+![tool_script1.png](media/tool_script1.png)
 
-![](media/tool_script1.png)
+This create a new script with the following template, see the full
+[reference documentation](jsonrpc_reference) and how to use the
+[editor]([[ccdscript) for the details.
+
+    # Python program for CCDciel
+    # see: https://www.ap-i.net/ccdcielmedia/jsonrpc_reference
+
+    from ccdciel import ccdcielex              
+
+The button **Download** allow to get [script example](install_script)
+you can directly use or customize.
+
+To specify the arguments for the script click the button **“…”**. This
+add an input box where you can type the parameters.  
+![tool_script3.png](media/tool_script3.png)
+
+\<WRAP pagebreak /\>
+
+The **Script list** button open a list of the script that are currently
+running.  
+If you want to stop one of this script, select the corresponding row and
+click **Stop selected**
+
+![tool_script4.png](media/tool_script4.png)

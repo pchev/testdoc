@@ -1,8 +1,9 @@
 # ASCOM settings
 
-From the menu Edit -\> ASCOM ... Setup.
+From the menu Edit -\> ASCOM … Setup.
 
-<img src="media/ascom_setting.png" width="200" />
+<img src="media/ascom_setting.png" data-query="?200"
+width="200" alt="ascom_setting.png" />
 
 The menu include an entry for each defined ASCOM device. This open the
 ASCOM driver setup dialog for your device to let you set any specific

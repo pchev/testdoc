@@ -1,6 +1,7 @@
 # Frame Tool
 
-<img src="media/tool_frame.png" width="200" />
+<img src="media/tool_frame.png" data-query="?200"
+width="200" alt="tool_frame.png" />
 
 This tool is to set the sensor area used for imaging.
 

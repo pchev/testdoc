@@ -5,8 +5,9 @@ devices to use with the program.
 
 ### Interface
 
-The first tab "Interface" let you select the profile you want to use.  
-<img src="media/devsetup1.png" width="350" />  
+The first tab “Interface” let you select the profile you want to use.  
+<img src="media/devsetup1.png" data-query="?350" width="350"
+alt="devsetup1.png" />  
 All the devices and all the program [preferences](preferences) will be
 stored in this profile, allowing to have completely different settings
 for your different equipment or locations.
@@ -24,14 +25,13 @@ Next you can define the default server host name or IP and port for the
 server](https://github.com/ASCOMInitiative/ASCOMRemote/releases) and
 apply this settings for all the corresponding devices.
 
-CCDciel itself never start the INDI or ASCOM Remote server, even if
-running locally. It is assumed they are already running and configured
+You can use [IndiStarter](https://github.com/pchev/indistarter/wiki) to
+start the INDI server automatically. Check **Start Indistarter** and
+select the corresponding profile.
+
+The ASCOM Remote server is assumed to be already running and configured
 with the drivers you need.  
-For INDI you can start it using the [command
-line](https://indilib.org/develop/developer-manual/92-indi-server.html),
-[IndiStarter](https://github.com/pchev/indistarter/wiki), or [Indi
-Webmanager](https://www.indilib.org/support/tutorials/162-indi-web-manager.html).  
-For ASCOM Remote click the "ASCOM Remote" icon in the Start menu.
+Click the “ASCOM Remote” icon in the Start menu of the remote computer.
 
 You can search for Alpaca server and devices on your local network by
 using the button **Discover**. This require that discovery and
@@ -48,11 +48,12 @@ a remote ASCOM Alpaca server.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ### INDI devices
 
-<img src="media/devsetup_indi.png" width="350" />
+<img src="media/devsetup_indi.png" data-query="?350"
+width="350" alt="devsetup_indi.png" />
 
 Select the INDI tab for each INDI device you want to use and check the
 server host name or IP address is right. If need you can set a different
@@ -65,11 +66,10 @@ device is connected and if not already connected in INDI. This is the
 same as the INDI client Options/Configuration/Load button, be sure you
 saved the right configuration from the INDI panel.
 
-------------------------------------------------------------------------
-
 ### ASCOM devices
 
-<img src="media/devsetup_ascom.png" width="350" />
+<img src="media/devsetup_ascom.png" data-query="?350"
+width="350" alt="devsetup_ascom.png" />
 
 Select the ASCOM tab for each local ASCOM device you want to use. This
 tab is available only if CCDciel is running on Windows.  
@@ -79,13 +79,12 @@ The **Setup** button let you configure the options specific for this
 driver.  
 The **About** button show information about the driver.
 
-------------------------------------------------------------------------
-
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ### ASCOM Alpaca devices
 
-<img src="media/devsetup_ascomremote.png" width="350" />
+<img src="media/devsetup_ascomremote.png" data-query="?350"
+width="350" alt="devsetup_ascomremote.png" />
 
 Select the ASCOM Alpaca tab for each ASCOM Alpaca remote device you want
 to use. You can use a ASCOM Alpaca device also from Linux and macOS.  
@@ -96,9 +95,10 @@ the server host name or IP address is right. If need you can define a
 different server for every device. The user name and password can be
 used for authentication when using a [proxy](proxy) service.  
 Then enter the remote device number to use for the device type. This is
-for example the "Device Number" you configured in the ASCOM Remote
+for example the “Device Number” you configured in the ASCOM Remote
 Server configuration.  
-<img src="media/ascom_remote1.png" width="350" />
+<img src="media/ascom_remote1.png" data-query="?350"
+width="350" alt="ascom_remote1.png" />
 
 ------------------------------------------------------------------------
 
@@ -113,20 +113,16 @@ it is read from the ASCOM driver. Checked from compatibility with Linux
 version, uncheck for compatibility with many Windows software.  
 Select if you want the **DATE-OBS** keyword to be from the ASCOM driver.
 Beware some camera do not respect the UTC rule.  
-When **Try to fix pixel range** is selected the program will try to
-recover the original pixel value depending on the CMOS camera bit depth.
-For example with a 12bit camera the pixel are stored with a range from 0
-to 4095. This revert the multiplication by 16 done by the driver.
-
 **INDI:**  
 The **Sensor** field, visible when a SBIG camera is selected, is to
 select the sensor to use for dual-chip camera, you probably always want
-"Main sensor" here.  
+“Main sensor” here.  
+  
 Select how you want INDI to transfer the image data:  
 **Network** the normal transfer mode you can use with local and remote
 INDI server.  
 **RAM disk** may improve the performance if you use a local INDI server.
-Be sure the path you set point to an in memory disk, it's size need to
+Be sure the path you set point to an in memory disk, it’s size need to
 be two time the size of one of your FITS image.
 
 ------------------------------------------------------------------------
@@ -134,13 +130,19 @@ be two time the size of one of your FITS image.
 ### Guide Camera
 
 Select the guide camera to use with the CCDciel
-[internal guider](internal guider).
-
+[internal guider](internal guider).  
 Let this unselected if you use an external guider software.
 
-------------------------------------------------------------------------
+It is possible to set here the ROI to use with the spectroscopy function
+of the guider. Give the values for 1x1 binning.  
+Because of how the slit reference position work it is not possible to
+set this later.  
+If the same camera is also used as the finder this ROI is automatically
+applied to the finder.  
+This setting has no effect when the internal guider spectroscopy
+functions are not enabled.
 
-<div style="page-break-before: always !important;"/>
+------------------------------------------------------------------------
 
 ### Finder Camera
 
@@ -157,13 +159,12 @@ You can change between finder and main camera at any time from the
 
 ### Filter wheel
 
-After selecting the driver, check "Use filter wheel".
-
-Select "In camera" if the filter wheel is commanded by the camera
-driver.
-
-Select "Manual" to use a manual filter wheel.  
-<img src="media/manual_wheel.png" width="300" />
+After selecting the driver, check “Use filter wheel”.  
+Select “In camera” if the filter wheel is commanded by the camera
+driver.  
+Select “Manual” to use a manual filter wheel.  
+<img src="media/manual_wheel.png" data-query="?300"
+width="300" alt="manual_wheel.png" />
 
 Enter the number of slot and the name for each filter.  
 The program will pause and ask you to change the filter when required.
@@ -188,8 +189,7 @@ After selecting the driver, check “Use rotator”.
 
 ### Mount
 
-After selecting the driver, check “Use mount”.
-
+After selecting the driver, check “Use mount”.  
 You can set the following options at your convenience depending on your
 environment. For example if the mount include a GPS or if you
 synchronize the site location across different software.
@@ -203,8 +203,6 @@ mount.
 in the mount.
 
 ------------------------------------------------------------------------
-
-<div style="page-break-before: always !important;"/>
 
 ### Dome
 
@@ -227,8 +225,7 @@ function along with the telescope mount park/unpark.
 
 ### Weather station
 
-After selecting the driver, check "Use weather station".
-
+After selecting the driver, check “Use weather station”.  
 For ASCOM and ASCOM Remote, you can select if you want to use a
 ObservingConditions or SafetyMonitor driver.  
 You can define the ObservingConditions limits in the
@@ -243,11 +240,14 @@ they are good again.
 **The equipment is NOT put in safety**, if required see the Safety
 monitor below.
 
+If available, the temperature, humidity and pressure are used to improve
+the atmospheric refraction computation.
+
 ------------------------------------------------------------------------
 
 ### Safety monitor
 
-After selecting the driver, check "Use safety monitor".  
+After selecting the driver, check “Use safety monitor”.  
 For ASCOM and ASCOM Remote, be sure the SafetyMonitor driver limits are
 set to ensure safe operation. For example no rain.
 
@@ -261,7 +261,7 @@ You can define the action to take when the condition are not safe in the
 
 ### Watchdog
 
-Check "Use watchdog", select the INDI driver and set the threshold value
+Check “Use watchdog”, select the INDI driver and set the threshold value
 in minutes.
 
 The
@@ -272,17 +272,25 @@ There is no similar function when using ASCOM drivers.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
-
 ### Switch
 
-Check "Use switch".  
+Check “Use switch”.  
 Select the number of different switch driver you want to connect. This
 add the corresponding number of tab where you can define the connection
 to the different switch.  
 Be sure to add a nickname for each switch, this is this name that
 identify the switch later in the program.
 
-<img src="media/setup_switch.png" width="400" />
+<img src="media/setup_switch.png" data-query="?400"
+width="400" alt="setup_switch.png" />
+
+------------------------------------------------------------------------
+
+### Cover calibrator
+
+After selecting the driver, check “Use Cover calibrator”.  
+Both the cover and flat calibrator functions are supported.
+
+------------------------------------------------------------------------
 
 Click OK after you complete your setting.

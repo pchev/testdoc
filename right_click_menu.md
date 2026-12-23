@@ -3,7 +3,8 @@
 The main menu Image, or a right click on the preview image to show the
 following menu:
 
-<img src="media/rightclick.png" width="250" />
+<img src="media/rightclick.png" data-query="?250"
+width="250" alt="rightclick.png" />
 
 ## Plate solving functions
 
@@ -77,7 +78,8 @@ the celestial position angle.
 
 ### Resolve and annotate DSO
 
-<img src="media/plot_dso.png" width="300" />
+<img src="media/plot_dso.png" data-query="?300" width="300"
+alt="plot_dso.png" />
 
 Resolve the image using the
 [preferences#astrometry](preferences#astrometry) software and if the
@@ -86,7 +88,7 @@ present in the image.
 
 ### Resolve and annotate galaxies (Hyperleda)
 
-This is the same as "annotate DSO" but using the [Hyperleda
+This is the same as “annotate DSO” but using the [Hyperleda
 database](http://leda.univ-lyon1.fr/) of more than 2 million galaxies.  
 You need to [install](hyperleda_database) the data separately before you
 can use this function.
@@ -134,6 +136,12 @@ When checked, debayer and display the color image if the current image
 is a raw color image with bayer matrix.
 
 When unchecked , display the raw image in black/white.
+
+### Noise filter
+
+Apply a median filtering to the image. This improve the detection of
+faint star on CMOS sensor with RTS noise.  
+Use before **Image inspection** if you need to measure more stars.
 
 ### Image inspection
 

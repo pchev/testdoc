@@ -1,13 +1,13 @@
-# Documentation
+# Documentation index
 
 ## Tutorial
 
 Start by this tutorial to quickly get an idea how the program work.
 
-- [The program screen](the_program_screen.md)
-- [Connecting the equipment](connecting_the_equipment.md)
-- [Global configuration](global_configuration.md)
-- [Focusing](focusing.md)
+- [The program screen](The program screen)
+- [Connecting the equipment](Connecting the equipment)
+- [Global configuration](Global configuration)
+- [Focusing](Focusing)
 - [Simple capture](Simple capture)
 - [Plate solving](Plate solving)
 - [Automated sequence](Automated sequence)
@@ -28,8 +28,7 @@ the order of the main menu.
 - [Status bar](Status bar)
 - [CCDciel status](CCDciel status) web page.
 - [Scripting](ccdscript)
-- [JSON-RPC interface](jsonrpc_reference) for Python and other software.
-- [Pascal interface](script_reference) for Pascal scripting.
+- [Script reference](jsonrpc_reference) for Python and other software.
 - [Command line options](cmdline)
 - [Image preprocessing](Image preprocessing)
 
@@ -45,7 +44,7 @@ To install the software look at the page corresponding to your computer.
   computer)
 - [Compilation](Compilation) of the source code
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ### External dependencies
 
@@ -54,13 +53,14 @@ least one in each category:
 
     ***Equipment driver**
       * [[ASCOM]] or [[INDI]]
+      * [[https://www.openastro.net/docs/intro|Alpaca bridge]]
     ***Plate solving**
       * [[ASTAP]]
       * [[Astrometry.net]] 
-      * [[Star Locator Elbrus]]
       * [[PlateSolve 2]]
+      * PlateSolve 3
     ***Auto-guider**
-      * [[https://openphdguiding.org/|PHD2]] or [[https://sourceforge.net/projects/linguider/|Lin_guider]]
+      * [[https://openphdguiding.org/|PHD2]]
     ***Planetarium**
       * [[https://www.ap-i.net/skychart/fr/start|Cartes du Ciel]]
       * [[http://www.hnsky.org/software.htm|Hallo Northern SKY]], need a version more recent than 4.1.5
@@ -92,7 +92,7 @@ The source code is available from
 
 ## License
 
-    Copyright (C) 2015-2022 Patrick Chevalley, http://www.ap-i.net/ccdciel
+    Copyright (C) 2015-2025 Patrick Chevalley, http://www.ap-i.net/ccdciel
       
     This program is free software; you can redistribute it and/or modify it under 
     the terms of the GNU General Public License as published by the Free Software 

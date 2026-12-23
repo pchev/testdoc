@@ -1,7 +1,5 @@
 # FAQ
 
-![](INLINETOC  2-4)
-
 ### Can you add support for my device?
 
 With CCDciel you can use any device with a ASCOM, INDI or Alpaca
@@ -22,26 +20,20 @@ will work with any software.
 Beware many ASCOM driver work only with 32bit application, even on
 Windows 64bit.  
 CCDciel must show an explicit message in this case, and the ASCOM
-Chooser can show an error with: "System.BadImageFormatException",
-"Incorrect format".  
+Chooser can show an error with: “System.BadImageFormatException”,
+“Incorrect format”.  
 The solution is to ask the device manufacturer for a 64bit or universal
 driver. In the mean time you can install the 32bit version of CCDciel as
 a work around.
 
 ### Can I change the gain for the camera?
 
-You can set the gain and offset in CCDciel, in Preview, Capture and
-Sequence step.  
-But to avoid unwanted effect this setting is hidden by default, in this
-case the gain always remain what you set in the driver. This is the
-recommended way to use the camera.  
-If you really want to set the gain in CCDciel you have to check "Manage
-the Gain and Offset if available" in the [camera
-preference](preferences#camera).  
-Beware you must be sure to configure the gain/offset to use for the
-different operation in the program. You must also fully understand all
-the effect of this setting before to use it for other purpose than
-camera testing.
+You can set the gain and offset in CCDciel if this is implemented in the
+camera ASCOM or INDI driver.  
+Be sure to configure the gain/offset to use for the different operation
+in the [Camera preferences](preferences#camera).  
+A separate gain can be set temporarily in the [Preview](Preview) for
+testing purpose.
 
 ### Are DSLR supported?
 
@@ -55,7 +47,7 @@ save the setting in the Option tab. Sure use JPEG only for preview.
 See: [Indi DSLR
 documentation](https://www.indilib.org/devices/cameras/gphoto.html)  
 To reload this settings every time you connect the camera to CCDciel you
-have to check "Load configuration on startup" for the [INDI
+have to check “Load configuration on startup” for the [INDI
 camera](devices_setup#indi_devices)  
 In every case CCDciel save the image file in FITS format to take
 advantage of the information stored in the header. Most EXIF tags are
@@ -71,8 +63,8 @@ INDI to a Raspberry Pi and CCDciel run on another computer. The same
 issue can be expected with Alpaca camera.  
 The network speed is the critical point in this case, specifically with
 big sensors. Remember a 20Mpx camera will produce a 40MB FITS file to
-transfer over the network. And this network time is added to the "USB
-time" to transfer the image from the camera to the RPi.  
+transfer over the network. And this network time is added to the “USB
+time” to transfer the image from the camera to the RPi.  
 This is very critical when using a WiFi connection, in this case it can
 take about 8 seconds if the signal is very good but can take up to 40
 seconds if it fallback to 11Mbps, and even more if retries are
@@ -90,7 +82,7 @@ data size two or three time smaller than FITS.
 
 This is normally not to the imaging application to do that, but if you
 not have another solution process as follow.  
-With INDI use the options in the "Site management" tab to set this
+With INDI use the options in the “Site management” tab to set this
 position.  
 With ASCOM create a script named for example setpark.js with notepad and
 add the following content after replacing My.ASCOM.Telescope.Driver by
@@ -143,15 +135,15 @@ pointing model, or at least make the new points to not be added to the
 model but used as an offset.
 
 For Eqmod ASCOM:  
-In the Alignment/Sync box click the two button with a red cross "clear
-align data" and "clear sync data".  
-For User Interface select "dialog based", for Alignment Behavior select
-"nearest point".  
+In the Alignment/Sync box click the two button with a red cross “clear
+align data” and “clear sync data”.  
+For User Interface select “dialog based”, for Alignment Behavior select
+“nearest point”.  
 For Eqmod INDI:  
-In the Sync tab set "sync mode=standard sync" and click "clear sync
-delta".  
-In the Align tab for "manage list" click "clear list" and set "alignment
-mode=nearest point".  
+In the Sync tab set “sync mode=standard sync” and click “clear sync
+delta”.  
+In the Align tab for “manage list” click “clear list” and set “alignment
+mode=nearest point”.  
 
 ### My device do not work with CCDciel
 
@@ -213,3 +205,15 @@ many unwanted issues.
 The important point is you run all your software with the same user. But
 running all with the standard user is much simpler and better than
 running all in administrator!
+
+### I need black colors as I can see in some screenshot here
+
+The program use the system theme color, so change them to a dark
+theme.  
+But there is some subtleties and you may need the following.
+
+    *On Linux: Use a dark Qt theme, for example Breeze-dark. When using a GNOME or Xfce desktop you need to install qt5ct to set the theme, and set the environment variable QT_QPA_PLATFORMTHEME=qt5ct
+    *On macOS: Since macOS 10.14 you can set a dark theme in the preferences.
+    *On Windows:  
+      *Open the Windows settings, search "night light", turn it on and adjust the color.
+      *Or download a compatible dark theme, for example [[ https://www.deviantart.com/eversins/art/GreyEveTheme-FINAL-Windows-10-High-Contrast-Theme-643504863| GreyEveTheme]]. Extract the zip and double click on the .theme file

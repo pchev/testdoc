@@ -8,8 +8,8 @@ process the tool will ask you to remove the flat panel and cap the
 telescope for darks.
 
 It is important that CCDCiel has access to your camera gain setting in
-menu Edit, Preferences, tab Camera and check mark option "Manage gain
-and Offset if available". After using the tool you can uncheck it.
+menu Edit, Preferences, tab Camera and check mark option “Manage gain
+and Offset if available”. After using the tool you can uncheck it.
 
 The recorded data values can be copied to a spreadsheet/word-processor.
 
@@ -30,7 +30,7 @@ or 200 seconds. For modern cameras with a very low dark current it could
 be required to increase it to 1000 seconds. The dark current test will
 abort is the difference recorderd is two or less adu.
 
-Actual gain in e-/adu:![](analysis2.png)
+\<WRAP pagebreak /\> Actual gain in e-/adu:![](analysis2.png)
 
 Read noise for each gain. One line is for the pure read noise. The
 second line is for the combination of read noise and random telegraph
@@ -44,7 +44,7 @@ using sigma clipping to remove hot pixels.
 
 ![](analysis3.png)
 
-Full well capacity: ![](analysis4.png)
+\<WRAP pagebreak /\> Full well capacity: ![](analysis4.png)
 
 Charge persistence (cmos image lag). The bars indicate the median dark
 pixel values. This dark series is taken directly after the last flat. If

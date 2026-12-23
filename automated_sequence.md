@@ -1,12 +1,14 @@
 # Tutorial 7. Automated sequence
 
-<img src="media/tool_sequence.png" class="align-right" />
-
 A [sequence](sequence) allows you to fully automate the imaging. At the
 sequence tab you can specify all the steps required for unattended
 operation.  
-The sequence example on the right will first image the objects M13 and
-M92, then wait for dawn to take some sky flat.  
+This sequence example will first image the objects M13 and M92, then
+wait for dawn to take some sky flat.
+
+<img src="media/tool_sequence.png" data-query="?250"
+width="250" alt="tool_sequence.png" />
+
 Attached to the M13 and M92 objects is the same LRGB-4H plan specifying
 24 images using a luminance filter (L), 8 images using a red filter (R)
 and finally 8 images using a blue filter (B). All images with an

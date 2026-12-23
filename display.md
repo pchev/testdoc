@@ -20,6 +20,7 @@ It includes the following options:
     *[[Safety monitor]]
     *[[Focuser]]
     *[[Star profile|Focus]]
+    *[[Spectral profile]]
     *[[Magnifier]]
     *[[Capture]]
     *[[Filters]]
@@ -29,6 +30,7 @@ It includes the following options:
     *[[Telescope mount]]
     *[[Dome]]
     *[[Switch]]
+    *[[Cover calibrator]]
     *[[Sequence]]
     *[[Video]]
     *[[Visualisation]]
@@ -36,12 +38,13 @@ It includes the following options:
     *[[Clock]]
     *Reset to default -> 1 column layout -> 2 column layout
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 By default many tools are grouped in four tabs on the right of the
 window. You can adjust the width of the right panel with the mouse
-depending on your screen size.  
-![](media/tabs.png)
+depending on your screen size.
+
+![tabs.png](media/tabs.png)
 
 This correspond to the main functionality for a capture session.
 
@@ -51,8 +54,10 @@ This correspond to the main functionality for a capture session.
 - Automated sequence
 
 You can use the keyboard F1 to F4 to select one of the tabs.This same
-function are also available from the main menu:  
-<img src="media/tool_menu.png" width="400" />
+function are also available from the main menu:
+
+<img src="media/tool_menu.png" data-query="?400" width="400"
+alt="tool_menu.png" />
 
 The F11 key make the captured image full screen. Press any key to return
 to the standard display.

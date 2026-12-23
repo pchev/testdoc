@@ -4,7 +4,7 @@ From the menu File -\> Save FITS file.
 
 This let you save to a FITS file the image in the preview window.
 
-If the file extension is '.fits.fz' the file is automatically packed
+If the file extension is ‘.fits.fz’ the file is automatically packed
 with [fpack](https://heasarc.gsfc.nasa.gov/fitsio/fpack/).
 
 This is not used part of the capture sequence as the files are

@@ -11,11 +11,11 @@ secondary mirror to fall on the primary.
 
 ### Image inspection
 
-<img src="media/collimation4.png" class="align-right"
-width="250" />
-
 This panel allow to measure the median HFD value, sensor tilt and
 curvature.
+
+<img src="media/collimation4.png" data-query="?250"
+width="250" alt="collimation4.png" />
 
 Select the method to display the result:
 
@@ -33,7 +33,8 @@ image.
 The routine will detect and annotate the stars with their HFD value and
 plot a tilt and Off-axis aberration (curvature) indicator in the image.
 
-<img src="media/tilt_test.jpg" width="400" />
+<img src="media/tilt_test.jpg" data-query="?400" width="400"
+alt="tilt_test.jpg" />
 
 In the log the following will be reported:
 
@@ -55,14 +56,15 @@ between the field flattener and the camera. But be careful to first
 remove tilt and get a precise focus at the image center, otherwise this
 value is meaningless.
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ### 9 panel image
 
 This panel allow to display a zoomed image of the corner and center of
 the image to help to detect the aberration. This can be used to adjust a
 comma corrector, a tilt adapter, or to collimate a RC telescope.  
-<img src="media/collimation3.png" width="600" />
+<img src="media/collimation3.png" data-query="?600"
+width="600" alt="collimation3.png" />
 
 Load an existing image for analysis and click the **Set** button or
 click the **Start** button to loop from the camera.  
@@ -71,6 +73,8 @@ with enough stars in each box. After every change click the **Set**
 button to apply.  
 Return to the normal display using the button **Stop** or by closing
 this window.
+
+\<WRAP pagebreak /\>
 
 ### Single star
 
@@ -82,7 +86,8 @@ This start a preview exposure loop. Center the star in the bull eye,
 defocus enough to see the concentric ring in the image, adjust the
 exposure time so the image is not overexposed but high enough to
 mitigate the seeing fluctuation.  
-<img src="media/collimation1.png" width="600" />
+<img src="media/collimation1.png" data-query="?600"
+width="600" alt="collimation1.png" />
 
 When ready click the **Start** button.  
 This crop the image to the size defined for the [focus
@@ -90,7 +95,8 @@ window](preferences#focus) and draw concentric circle centered on the
 star.  
 You can adjust the **Number of circles** so they match the main ring in
 the star image.  
-<img src="media/collimation2.png" width="600" />
+<img src="media/collimation2.png" data-query="?600"
+width="600" alt="collimation2.png" />
 
 Slowly adjust the position of the star in the image field using the
 telescope fine movement (guide speed) until all the circle are

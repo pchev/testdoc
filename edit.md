@@ -4,6 +4,7 @@ The **Edit** menu contain the configuration settings:
 
     *[[Devices Setup]]
     *[[Preferences]]
+    *[[Install script]]
 
 ------------------------------------------------------------------------
 

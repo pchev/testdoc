@@ -3,10 +3,10 @@
 With some camera it is difficult to use a [bad pixel map](bad pixel map)
 to cleanup the auto-focus frames. In this case you can define here a
 dark frame that will be subtracted to remove the hot pixels.  
-Beware this processing require the dark frame is acquire with the same
-exposure time and at the same temperature than the auto-focus frames.
-This also use more resources than the bad pixel map processing. So the
-bad pixel map must be used in preference if applicable.
+Beware this processing require the dark frame is acquire with the global
+gain and offset. This also use more resources than the bad pixel map
+processing. So the bad pixel map must be used in preference if
+applicable.
 
 This same dark frame is also used with the [image
 stacking](preferences#camera]) option.
@@ -32,19 +32,19 @@ Procedure:
 
 1.  Camera should be connected and cooling on if available.
 2.  Set the required binning in [Preview tool](preview). Use the same
-    binning as for the focus and slewing
-3.  Select the same exposure time as used for the auto-focus.
-4.  Cover the camera or telescope. If your camera has a shutter it will
+    settings as for the focus and slewing
+3.  Cover the camera or telescope. If your camera has a shutter it will
     remain closed during the exposure.
-5.  Select menu **File → Dark frame → Create from camera**
-6.  Click Continue. A dark will be taken and saved for future use.
+4.  Select menu **File → Dark frame → Create from camera**  
+    <img src="media/multi-dark.png" data-query="?250"
+    width="250" alt="multi-dark.png" />
+5.  Select if you want a single or multiple exposure. A dark will be
+    taken and saved for future use.
 
 ### Load a dark file
 
-Select menu **File → Dark frame → Load dark file**
-
-Select the dark file from the file dialog.
-
+Select menu **File → Dark frame → Load dark file**  
+Select the dark file from the file dialog.  
 The file must be taken with the same binning, exposure time, temperature
 than used for auto-focus. This file must use a pixel format of 16bit.
 

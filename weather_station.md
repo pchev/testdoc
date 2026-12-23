@@ -1,6 +1,6 @@
 # Weather station tool
 
-![](media/tool_weather.png)
+![tool_weather.png](media/tool_weather.png)
 
 This tool show the status of the weather monitor, when the light is
 green the observing condition are good, for example there is no clouds.
@@ -16,4 +16,4 @@ This is related but independent of the [Safety monitor](Safety monitor).
 
 The Detail button open a window with all the current sensors values:
 
-![](media/tool_weather2.png)
+![tool_weather2.png](media/tool_weather2.png)

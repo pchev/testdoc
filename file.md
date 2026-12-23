@@ -14,10 +14,5 @@ The **File** menu includes the following options:
 
 ------------------------------------------------------------------------
 
-- [Open reference image](Open reference image)
-- [Clear reference image](Open reference image)
-
-------------------------------------------------------------------------
-
 - Save configuration now
 - [Quit](Quit)

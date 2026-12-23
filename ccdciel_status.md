@@ -7,7 +7,8 @@ It is also possible to get this page from another computer or phone in
 the local network or from the Internet if you make the required
 configuration in your network equipement.
 
-<img src="media/ccdciel_status.png" width="300" />
+<img src="media/ccdciel_status.png" data-query="?300"
+width="300" alt="ccdciel_status.png" />
 
 This page give information about the connections, the devices, the
 focus, the running sequence with completion indicator, the last image

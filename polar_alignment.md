@@ -1,35 +1,38 @@
 ## Polar alignment near the pole
 
 This tool is designed to help to refine the mount polar alignment. It
-require the telescope to be pointed very near the pole, if this is not
-possible use the method [without pole
+require the telescope ra axis to be pointed within 2 degrees of the
+celestial pole, if this is not possible use the method [without pole
 visibility](Polar alignment 2 points).
+
+Before starting this tool the mount must be pole aligned as good as
+possible. For the northern hemisphere you could start by aiming at the
+star Polaris which is about 40 arcmin from the true celestial pole.
+
+The camera uses the [Slew setting](preferences#slew) exposure, binning
+and filter. Be sure this setting give a fast enough image refresh. If
+slewing is configured to use a finder camera, this finder is also used
+for the polar alignment.
 
 To start the procedure select the menu **Tools -\> Polar alignment, near
 the pole**
 
-<img src="media/polar1.png" class="align-right"
-width="250" />
-
-Before starting this tool the mount must be pole aligned as good as
-possible. The camera must be connected and if possible the mount must be
-initialized to allow to automatically slew at the required position.  
-Point the telescope near the pole, at a declination between 89° and 90°.
-It is important that the pole is not exactly at the image center.  
-The camera uses the [Slew setting](preferences#slew) exposure, binning
-and filter. Be sure this setting give a fast enough image refresh.  
-If slewing is configured to use a finder camera, this finder is also
-used for the polar alignment.
+<img src="media/polar1.png" data-query="?250" width="250"
+alt="polar1.png" />
 
 In the first window, select if you want to align on the true or
 refracted pole. The default is the refracted pole if the observatory
 latitude is higher than 30°. The true pole give better result in the
 tropical zone.
 
-Select if the mount can slew automatically. This generally require the
-handpad is initialized and a quick star alignment was done. Select
-Manual if you prefer to move manually or if the mount is not connected
-to the program.
+If the mount can slew select “Automatic”. This generally requires an
+initialized handpad and a star alignment. The mount will later automatic
+slew to a position 2 degrees from the celestial pole,
+
+if you prefer to move manually or if the mount is not connected to the
+program then select “Manual”. Point the telescope manually to a
+declination of about 88 degrees, so 2 degrees ( or more for large
+errors) from the pole.
 
 Select if the mount will move West or East direction, and the movement
 between two measurement. The mount will move two time this amount, so be
@@ -43,11 +46,11 @@ When ready click the **Start** button.
 
 ------------------------------------------------------------------------
 
-<img src="media/polar2.png" class="align-right"
-width="250" />
+\<WRAP pagebreak /\> The next screen shows the progress of the
+measurement, take exposure, plate solve, move to next position.
 
-The next screen shows the progress of the measurement, take exposure,
-plate solve, move to next position.
+<img src="media/polar2.png" data-query="?250" width="250"
+alt="polar2.png" />
 
 If you select the automatic telescope move you have nothing to do until
 this step is complete.
@@ -69,15 +72,15 @@ close this window until you complete the mount adjustment.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
-
-<img src="media/polar3.png" class="align-right"
-width="250" />
+\<WRAP pagebreak /\>
 
 This show the result of the computation with the current mount axis
 direction and the total polar alignment error. Be careful at the value
 after the +/- sign, if it is not zero this indicate an inconsistency in
 the measurement.
+
+<img src="media/polar3.png" data-query="?250" width="250"
+alt="polar3.png" />
 
 Then it show the correction to do on the mount in both the horizontal
 and vertical axis.  
@@ -97,8 +100,8 @@ The direction are to be interpreted this way:
 At the same time the camera start a loop of exposure and an overlay is
 show on the image.
 
-<img src="media/polar4.png" class="align-right"
-width="300" />
+<img src="media/polar4.png" data-query="?300" width="300"
+alt="polar4.png" />
 
 Adjust the [luminosity slider](visualisation) so the sky background is
 dark enough to clearly see the guide lines.  
@@ -137,7 +140,8 @@ When using a plate solving application that is fast enough, for example
 [ASTAP](ASTAP), you can check the box **Plate solve to update the
 correction**
 
-<img src="media/polar_astrometry.png" width="400" />
+<img src="media/polar_astrometry.png" data-query="?400"
+width="400" alt="polar_astrometry.png" />
 
 This continuously update the correction value in arc minutes for both
 direction.

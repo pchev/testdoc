@@ -1,5 +1,3 @@
-<a id="Preferences"></a>
-
 # Preferences
 
 From the menu Edit -\> Preferences. Set the global preferences and
@@ -7,19 +5,21 @@ options for the program.
 
 ## Preferences
 
-<img src="media/pref0.png" width="350" />
-
-[see observatory](#observatory)
+<img src="media/pref0.png" data-query="?350" width="350"
+alt="pref0.png" />
 
 **Language**  
 You can change the program language from the list.
 
-Select if you want to use Celsius or Fahrenheit temperature scale in the
-program.
+The **highlight color** allow to quickly recognize different instances
+of the program running a different profile.
+
+Select if you want to use Celsius or Fahrenheit **temperature scale** in
+the program.
 
 **Journaling**  
 The program record all the messages to a file. You can look at the log
-using the function in the [Help](help.md) menu. It also save the images in
+using the function in the [Help](Help) menu. It also save the images in
 the case the auto-focus fail to find stars or when plate solving fail,
 they can be used later to help to adjust the parameters.  
 The log file and failed auto-focus images are conserved for a period of
@@ -31,7 +31,8 @@ disable this option here.
 
 **Python command**  
 Set the command to start a [Python script](ccdscript). You can use a
-specific Python installation by changing the default value.
+specific Python virtual environment by setting the path of the python
+executable in this environment.
 
 **TCP/IP server port**  
 Set the port the TCP/IP server will listen on. Use the default unless it
@@ -53,11 +54,12 @@ ASCII characters.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Files
 
-<img src="media/pref1.png" width="350" />
+<img src="media/pref1.png" data-query="?350" width="350"
+alt="pref1.png" />
 
 **Capture folder**  
 The base capture folder should be specified. The other configured
@@ -84,7 +86,8 @@ You can reorder the different elements with a mouse drag and drop of the
 sequence number column.
 
 Select the **separator** character you want between the fields, and the
-length of numeric sequence.
+length of numeric sequence. It is also possible to **remove space** from
+the object name if your processing software has difficulties with that.
 
 The file format can be [FITS](https://fits.gsfc.nasa.gov/fits_home.html)
 or [Astro-TIFF](https://astro-tiff.sourceforge.io/), a 16bit TIFF file
@@ -100,8 +103,11 @@ Select also the file format you want. BMP and JPG are stretched 8bit
 images, PNG and TIFF are saved as linear 16bit, the same as the [Save
 picture](save_picture_file) menu.
 
-<div style="page-break-before: always !important;"/> **Custom
-headers**  
+If you use a customized INDI driver that produce a FITS file exactly the
+way you need it, you can select to not modify the FITS header in
+CCDciel.
+
+\<WRAP pagebreak /\> **Custom headers**  
 It is possible to define custom headers to add to every captured FITS
 file.  
 Enter valid keyword and values in the table. It is possible to set text
@@ -110,22 +116,33 @@ If a keyword is already set by the standard CCDciel processing and you
 add the same keyword here your value take precedence and replace the
 standard value.  
 For example the following input:  
-<img src="media/custheader1.png" width="450" />
+<img src="media/custheader1.png" data-query="?450"
+width="450" alt="custheader1.png" />
 
 Add the following to the header:  
-<img src="media/custheader2.png" width="450" />
+<img src="media/custheader2.png" data-query="?450"
+width="450" alt="custheader2.png" />
 
 Use the available [script](ccdscript) function if you need to add
 headers with a dynamic value.
 
+The following keyword are reserved and cannot be used in this function:
+\<WRAP lo\> SIMPLE, BITPIX, NAXIS, NAXIS1, NAXIS2, NAXIS3, XTENSION,
+END, BZERO, BSCALE, ROWORDER, DATAMIN, DATAMAX, DATE, DATE-OBS,
+SWCREATE, IMAGETYP, MJD-OBS, EXPTIME, STACKCNT, STACKEXP, STACKOP,
+STACKALN, GAIN, OFFSET, ISOSPEED, GAMMA, BRIGHTNS, F_STOP, XPIXSZ,
+YPIXSZ, PIXSIZE1, PIXSIZE2, XBINNING, YBINNING, XBAYROFF, YBAYROFF,
+BAYERPAT, MULT_R, MULT_G, MULT_B, FRAMEX, FRAMEY, FRAMEHGT, FRAMEWDH,
+XORGSUBF, YORGSUBF, GUIDEX, GUIDEY \</WRAP\>
+
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
-<a id="observatory"></a>
 ## Observatory
 
-<img src="media/pref2.png" width="350" />
+<img src="media/pref2.png" data-query="?350" width="350"
+alt="pref2.png" />
 
 **Preset list**  
 Each new observatory name is added to the preset list for an easy later
@@ -146,7 +163,7 @@ mandatory you set them before you can use the timing functions in the
 sequence planner.
 
 **Rise/Set condition**  
-The "Horizon profile" and "Minimum observing elevation" are used to
+The “Horizon profile” and “Minimum observing elevation” are used to
 compute the object rise and set time in the [sequence
 planner](sequence#target_editor). If this values are set the rise/set
 time are relative to this limits.  
@@ -162,17 +179,18 @@ azimuth recorded in the FITS header is always from the North.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Camera
 
-<img src="media/pref12.png" width="350" />
+<img src="media/pref12.png" data-query="?350" width="350"
+alt="pref12.png" />
 
 **Sensor temperature**  
 Configure how you prefer to cool down and warm up you CCD sensor.  
 Consult your camera documentation to know if you need to limit the
 temperature change.  
-In this case check "Limit temperature change" and indicate the maximum
+In this case check “Limit temperature change” and indicate the maximum
 rate in degree per minute.  
 Check the corresponding box if you want your camera to start cooling as
 soon it is connect to the program and indicate the target temperature
@@ -184,36 +202,47 @@ driver, check the box to get it automatically.
 The maximum ADU is used to avoid saturated stars during autofocus and
 photometry.  
 The pixel size is required to speedup the astrometry solving by
-estimating the image scale.  
+estimating the image scale.
+
+The camera **Gain** and **Offset** to use for the image capture and
+other operations.
+
 **Predefined ROI**  
 Manage a list of subframe size and position that can be quickly selected
 from the [frame tool](frame)
 
-**Gain / Offset**  
-Select if you want to manage the camera gain and offset from CCDciel or
-use the fixed value set in the camera driver.  
-If this box is checked you **must** set the gain and offset in the
-[Preview](Preview), [Capture](Capture) and [Sequence](Sequence) box. You
-must also set the gain and offset you want for the
-[\#auto-focus](#auto-focus) and [\#slewing](#slewing) operation.  
-This can work only if the camera driver expose this values. For ASCOM
-driver this is available only with new drivers using the version 3 of
-the camera interface.
-
-**Short exposure stacking**  
+\<WRAP pagebreak /\> **Short exposure stacking**  
 Check **Show stacking option for Preview/Capture/Sequence** if you want
 to use this options. You can let it disabled to not risk an unwanted use
 during the imaging session.
 
-    ***Star alignment** align the frames on a reference star. Use it for EAA along with the dark, BPM and debayer option. No further pre-preprocessing is possible when any of this option is used.
-    ***Apply Dark and BPM** apply the setting from File -> [[Dark frame]] and File -> [[Bad pixel map]].
-    ***Apply Flat** apply the setting from File -> [[Flat frame]].
-    ***Debayer** the image using the [[preferences#preview]] setting.
-    ***Floating point file** using 32bit FITS file. This ensure the maximum of precision and prevent data overflow. Be careful how to use this kind of image with your processing software. 
-    ***Add images** or **Mean of images** is the operation used to stack the images.
-    ***Save individual images before stacking** in a specific folder named with the object name and the time the stacking start.
+- **Star alignment** align the frames on a reference star. Use it for
+  EAA along with the dark, BPM and debayer option. No further
+  pre-preprocessing is possible when any of this option is used.
+- **Rotation** correct the alignment for field rotation. This require
+  the [astrometry](preferences#astrometry) to be configured.
+- **Apply Dark and BPM** apply the setting from File -\>
+  [Dark frame](Dark frame) and File -\> [Bad pixel map](Bad pixel map).
+- **Apply Flat** apply the setting from File -\>
+  [Flat frame](Flat frame).
+- **Debayer** the image using the
+  [preferences#preview](preferences#preview) setting.
+- **Floating point file** using 32bit FITS file. This ensure the maximum
+  of precision and prevent data overflow. Be careful how to use this
+  kind of image with your processing software.
+- **Add images** or **Mean of images** is the operation used to stack
+  the images.
+- **Save individual images before stacking** in a specific folder named
+  with the object name and the time the stacking start.
 
-<div style="page-break-before: always !important;"/> **Readout modes**  
+**Spectroscopy options**  
+When using a color camera to acquire spectra images it can be good to
+check this option **Monochrome 2x2 binning** to record a B/W image
+instead. This make the further processing more easy.  
+Each B/W pixel is the sum of the blue and red with the mean of the two
+green pixels.
+
+**Readout modes**  
 If your camera support different readout modes you can activate the
 **use of specific readout mode for different actions**.  
 Then select which one to use for the different operations. Normally you
@@ -225,12 +254,15 @@ quality.
 
 ------------------------------------------------------------------------
 
+\<WRAP pagebreak /\>
+
 ## Preview
 
-<img src="media/pref9.png" width="350" />
+<img src="media/pref9.png" data-query="?350" width="350"
+alt="pref9.png" />
 
 This settings affect only the [preview](preview), the FITS files are
-always recorded in RAW format to allow further preprocessing.
+always recorded in RAW format.
 
 **Color preview**  
 If you use a color camera you can **debayer** the preview image by
@@ -240,13 +272,14 @@ of the DSLR raw file. If this not work try the other option in the list.
 You can also do some color balance with the cursors on the right. For
 DSLR raw files you can select to use the color balance set in the file.
 By default the background color is neutralized, this can be disabled if
-the image do not contain a classic sky background.
+the image do not contain a classic sky background.  
+When using a slit spectrograph it is possible to **colorize the spectra
+image** using the wavelength FITS keyword. This also colorize the
+[spectra profile](star_profile#spectrum_profile).
 
-**Reference image**  
-The **reference image** help you to frame a previous image, for example
-to continue a sequence.  
-Select the threshold and color for the display of the [reference
-image](open_reference_image).
+**Filter strength** The noise filter strength in a 1 to 6 range. The
+higher remove more noise but also some fine details. The filter is
+applied to the autofocus images and manually using the right click menu.
 
 **Image clipping**  
 The image **clipping indicator** level. You can set the low and high
@@ -262,6 +295,10 @@ Select the threshold for detection of hot pixels for the
 Select the type and size of mouse cursor you want over the image
 display.
 
+**Additional crosshair circle**  
+Draw additional circle of specified diameter in orange color with the
+crosshair display.
+
 **Video**  
 Check the box to show the Video tab if available for your camera.  
 Select the preview rate for the **video**. [Video](Video) require a
@@ -269,11 +306,12 @@ suitable camera and is available only with INDI devices.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Custom image type
 
-<img src="media/pref20.png" width="350" />
+<img src="media/pref20.png" data-query="?350" width="350"
+alt="pref20.png" />
 
 This allow to define additional custom image type in addition to the
 standard Light, Flat, Dark, Bias.
@@ -292,11 +330,12 @@ Sequences options.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Flat
 
-<img src="media/pref13.png" width="350" />
+<img src="media/pref13.png" data-query="?350" width="350"
+alt="pref13.png" />
 
 **Automatic flat**  
 Configure the method to use to capture a flat series from a sequence.
@@ -327,33 +366,36 @@ panel you can enter the required azimuth and elevation.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Focus
 
-<img src="media/pref3.png" width="350" />
+<img src="media/pref3.png" data-query="?350" width="350"
+alt="pref3.png" />
 
 **Star profile**  
-Select the camera ROI size of the zoomed window for the single star
-focus mode.  
-Normally a single pixel star is rejected as a hot pixel. If your optical
-configuration produce undersampled image with single pixel star you can
-check this box. But be careful to make a [bad pixel map](bad pixel map)
-to reject the hot pixel.
+<u>Focus window size</u>: Sets the camera ROI size (regio of interest)
+of the zoomed window for the single star and manual focus mode.  
+<u>System is undersampled, accept one pixel star</u>: Normally a single
+pixel star is rejected as a hot pixel. If your optical configuration
+produce undersampled image with single pixel star you can check this
+box. But be careful to make a [bad pixel map](bad pixel map) to reject
+the hot pixel.
 
 **Focuser correction**  
 If this is not already done by your focuser driver you can activate a
-backlash compensation. But be sure to let it disabled if the
+<u>backlash compensation</u>. But be sure to let it disabled if the
 compensation is done elsewhere. Indicate the number of additional steps
 to use for the compensation, this must be greater than the actual
-backlash, don't hesitate to use a large value.  
-Indicate the direction the focuser will always finish to move, the best
-depend on your configuration. If you configure the auto-focus this
-control is disabled and will be set to the same as the focus move
-direction.  
-If it take some time for the focus position to stabilize after a move
-you can set a delay to wait after every focuser movement. This is more
-likely of use if the motor directly move the primary mirror of a SCT.
+backlash, don’t hesitate to use a large value.  
+<u>IN/OUT</u> (For manual focus) Indicate the direction the focuser will
+always finish to move, the best depend on your configuration. If you
+configure the auto-focus this IN/OUT control is disabled and will be set
+to the same as the focus move direction.  
+<u>Stabilization delay after move</u>: If it take some time for the
+focus position to stabilize after a move you can set a delay in seconds
+to wait after every focuser movement. This is more likely of use if the
+motor directly move the primary mirror of a SCT.
 
 **Filter offset**  
 For each filter you can set an offset in focuser steps that will be
@@ -363,8 +405,8 @@ the [automatic sky flat](sequence#target_editor). For example if your R
 filter require 2x the exposure of the L filter and the Halpha 30x set :
 L=1 R=2 Ha=30  
 For narrow band filter this exposure factor can be very large. In this
-case you can use the option "Allow to select a brighter star for high
-filter exposure factor" in the [\#auto-focus](#auto-focus) preference.
+case you can use the option “Allow to select a brighter star for high
+filter exposure factor” in the [\#auto-focus](#auto-focus) preference.
 
 **Temperature compensation**  
 Temperature compensation and automatic triggering of autofocus after a
@@ -373,158 +415,67 @@ temperature drop can be set in tab
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Auto-Focus
 
-<img src="media/pref10-1.png" width="350" />
+<img src="media/pref10-1.png" data-query="?350" width="350"
+alt="pref10-1.png" />
 
 This section is initially empty. It can be hard to fill with the right
 values for your specific equipment. It is strongly suggested you use the
-[focuser calibration](focuser calibration) wizard to set the correct
+[focuser calibration](focuser calibration) tool to set the correct
 default parameters.
 
-After the wizard is run it select the preferred Dynamic method. You can
+After the tool is run it select the preferred Dynamic method. You can
 return at this page if you want to change the method or adjust some
 parameters.
 
-<img src="media/pref10-2.png" width="310" />
-<img src="media/pref10.png" width="320" />
+<img src="media/pref10-2.png" data-query="?350" width="350"
+alt="pref10-2.png" />
 
 Select the auto-focus method:
 
-- **Dynamic:** (hyperbole curve fitting) This method can be used with
-  either an absolute or relative position focuser. Like the dynamic
-  method it de-focus the star(s) and tries to fit the corresponding HFD
-  values(s) to a hyperbole function. From the hyperbole function the
-  bottom position so the focus can be calculated. This method has the
-  advantage that it doesn't require a calibration in advance. It also
-  requires less de-focusing of the stars (can work in bottom non-linear
-  part of the curve) and therefore will work with fainter stars.  
-  This method will work well if you want to use the option "stay in
-  place" for autofocus and it will use multiple stars for reliable
-  detection.
-- **V curve:** (asymptote crossing) This is a method for an absolute
-  position focuser. It will measure the size (HFD value) of a de-focused
-  star at several focuser positions to calculate the best focus
-  position. In advance your system has to be analyzed using the V-curve
-  learning tool. This routine will measure the star size (HFD value) as
-  function of the focuser position of your setup. The slope of the two
-  linear lines (asymptote) left and right of the focus position are
-  constant and they cross at the best focus position. Temperature
-  changes, filters and slippage will only shift the focus but not the
-  slope of the two lines.  
-  Once the V-curve (the slope of the two lines) has been measured
-  accurately and saved using the V-curve learning tool, every auto focus
-  operation will be done quick and efficient.  
-  This method work best with a single bright star and you need to
-  configure the focus star magnitude you want to slew to before the
-  autofocus routine is executed.
-- **Iterative:** A dumb method that move in one direction or another as
-  long the star diameter is smaller. Movement step is reduced at each
-  direction reversal. It has the advantage to work with any kind of
-  focuser, including DC motor, and you can start with a very de-focused
-  star. But it is slow and imprecise.
-- **Planet** This method is similar to Dynamic but it use a measurement
-  of the image sharpness instead of the star HFD. This make this method
-  suitable to focus on the Sun, the Moon or the planets.
 - **None:** If you want to use your focuser only manually.
-
-<div style="page-break-before: always !important;"/> Performance
-comparison V-curve and dynamic focusing:
-
-<table>
-<thead>
-<tr class="header">
-<th>Method</th>
-<th>Target field</th>
-<th>V- curve focusing</th>
-<th>Dynamic focusing</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Slew to database star</td>
-<td>Always a bright star</td>
-<td>+++</td>
-<td>+++</td>
-</tr>
-<tr class="even">
-<td>Slew to database star +<br />
-Allow to select a brighter star</td>
-<td>Narrow band filter</td>
-<td>+++</td>
-<td>+++</td>
-</tr>
-<tr class="odd">
-<td>Stay in place</td>
-<td>Medium bright stars</td>
-<td>++</td>
-<td>+++</td>
-</tr>
-<tr class="even">
-<td>Stay in place</td>
-<td>Faint stars</td>
-<td>+</td>
-<td>++</td>
-</tr>
-<tr class="odd">
-<td>Stay in place</td>
-<td>Narrow band filter + faint stars</td>
-<td>-</td>
-<td>-</td>
-</tr>
-<tr class="even">
-<td><em>Dynamic focusing can work in the bottom non-linear part of the
-V-curve. HFD as low as 4 (twice minimum)</em></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td><em>V-curve focusing requires a peak HFD value of typical 15 to 20.
-Below peak value HFD is 10, the focus result will be less
-accurate.</em></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+- **Dynamic:** (hyperbole curve fitting) This method can be used with
+  either an absolute or relative position focuser. It de-focus the
+  star(s) and tries to fit the corresponding HFD values(s) to a
+  hyperbole function. From the hyperbole function the minima, so the
+  focus can be calculated. This method work well with the option “stay
+  in place” for autofocus, it use multiple stars for reliable detection.
+- **Planet** This method is similar to Dynamic but it measures the image
+  sharpness (gradient) instead of the stars HFD. This make it possible
+  to autofocus on the Sun, the Moon or the planets. Note that the
+  difference between the minimum value and maximum is about 40%
+  maximum.So the focus curve is flatter. Set the number of sample points
+  between 20 or 30 to average out noise. At severe de-focus positions
+  the curve will turns into a horizontal line which should be avoided.
+  Reduce the focuser step size till there is maybe 20% difference
+  between minimum and maximum value. Below an example of an autofocus
+  curve of the planet Jupiter:
+  <img src="media/jupiter_focus1.png" class="align-center"
+  data-query="?400" width="400" alt="jupiter_focus1.png" />
 
 **Common parameters**
 
-    ***Exposure time** to use for the auto-focus operation. This time is multiplied by the filter exposure factor above.
-    ***Gain** and **Offset** to use for the auto-focus operation. This require you activate the camera [[#camera|option]]
-    ***Binning** to use for the auto-focus. Use binning 1x1 unless you are way oversampled.
-    ***The move direction** of the focuser. Depending on you setting the focuser can work better when moved in or out of focus.
-    ***Autofocus tolerance** is the maximum HFD that can be considered as a successful focus. If the HFD after and auto focus operation is higher than this value the focuser position is set back to it's previous value.
-    ***The minimum SNR** of the star during the measurement. If a measurement SNR is lower than this value the auto focus operation is canceled and the focuser position is set back to it's previous value.
-    * **Number of exposure per point** The number of exposure we take to get a mean HFD value for each focuser position. Increase this value if the seeing is not good. But set to 1 when using multiple stars detection.
-
-**Option valid when running from a sequence**
-
-- Default behavior for **Focus star selection** when the autofocus is
-  run from a sequence. Select if you want to slew to a bright star or
-  stay on the object you are imaging to do the auto-focus. This can be
-  selected object by object in the [target
-  editor](sequence#target_editor). When using the Autofocus button in
-  the Star profile tool it always stay at the current position, allowing
-  you to manually select the target.
-- When measuring multiple stars it is possible to select the **sensor
-  area used for focusing** in percent of the sensor area, the default is
-  to use 30%.
-- If you stay on position, you can select to **Pause guiding during
-  autofocus** or not. You must pause when using a OAG, but it is
-  recommended continue guiding when using a separate guide scope.
-
-<!-- -->
-
-    ***Focus star selection** when using "Slew to focus star". Select the magnitude of a star that give a good SNR for the auto-focus operation using the above exposure time. The telescope is moved to a nearby star of this magnitude to run the auto-focus. You can set here the precision require for the slew to put the star in half the image height. Use a lower precision than for [[#slew|target slewing]] to speedup the process. If **Allow to select a brighter star for high filter exposure factor** the program can use a brighter star to avoid too long exposure time with narrow band filter.
-
-If the auto-focus fails to find stars and the journaling to file is
-active, the image is saved in the same folder as the log so you can
-review them later to help to adjust the parameters.
+- **Exposure time** to use for the auto-focus operation. This time is
+  multiplied by the filter exposure factor above.
+- **Binning** to use for the auto-focus. Use binning 1x1 unless you are
+  way oversampled.
+- **Noise filter** to apply a median filter to the image. This can help
+  with faint star detection.
+- **The move direction** of the focuser. Depending on you setting the
+  focuser can work better when moved in or out of focus.
+- **Autofocus tolerance** is the maximum HFD that can be considered as a
+  successful focus. If the HFD after and auto focus operation is higher
+  than this value the focuser position is set back to it’s previous
+  value.
+- **The minimum SNR** of the star during the measurement. If a
+  measurement SNR is lower than this value the auto focus operation is
+  canceled and the focuser position is set back to it’s previous value.
+- **Number of exposure per point** The number of exposure we take to get
+  a mean HFD value for each focuser position. Increase this value if the
+  seeing is not good. But set to 1 when using multiple stars detection.
 
 **Dynamic parameters**
 
@@ -534,63 +485,14 @@ review them later to help to adjust the parameters.
 - **Movement between points:** The number of focuser steps we move
   between each measurement of the curve. It must be set high enough to
   make a measurable change in star diameter, but not to high so faint
-  stars can still be detected. The HFD value should increase at least
-  twice the minimum. So if the focused stars have a typical HFD value of
-  2.5, the resulting V-curve should reach a HFD value of 5 or higher.
+  stars can still be detected. The HFD value should increase at two
+  above the minimum. So if the focused stars have a typical HFD value of
+  2.5, the resulting V-curve should reach a HFD value of 4.5 or higher.
   Larger steps will make it less vulnerable for focus drift but due to
   the larger HFD values it requires brighter stars for enough signal to
   noise ratio. The maximum focuser movement in and out of current
   position will be (Number of dynamic points)\*(Movement between
   points)/2
-
-<div style="page-break-before: always !important;"/> **V curve
-parameters**
-
-- **Start focus HFD:** The focus starting point on the V curve used to
-  determine the Near focus position. Use a high value near the top of
-  the V curve but inside the measurement area. A typical value is 20.0.
-- **Near focus HFD:** We move the focuser to get this HFD to make the
-  measurement on the V curve. This is **not** the focus HFD, it must be
-  half way on the linear part of the curve. For example if your focus
-  HFD is 3.0 and you make a V curve up to a HFD of 20.0, you can set
-  10.0 here.
-- **Slippage correction** If your focuser is prone to slippage you can
-  activate a correction here. You must have configured the [filter
-  offset](preferences#focus) and the focuser [focuser temperature
-  compensation](preferences#sequence), so we can be confident that the
-  remaining offset is slippage.
-
-The autofocus routine finds the focus in four focus movements using the
-slope information from the [V-curve learning](focuser).
-
-<img src="media/learn_vcurve_marked.png" class="align-right"
-width="200" />
-
-1.  Move beyond the **Start focus HFD** to (1) taken into account any
-    temperature drift. This to fix any mechanical hysteresis in your
-    system.
-2.  Move to calculated **Start focus HFD** (2) taken into account any
-    temperature drift. Here a number of exposures is taken and the
-    average <u>new start HFD</u> is calculated.
-3.  Based on the average <u>new start HFD</u> of step 2) move using the
-    slope factor to the calculated **Near focus HFD** position (3).
-    This (3) will be already adapted to any focus drift and should be
-    spot-on. Take a number of exposures and use the average <u>new near
-    HFD</u> and slope factor to calculate the <u>new focus position</u>.
-4.  Move to the new calculated focus position (4).
-
-- \- If the SNR, signal to noise is too low, the routine is aborted.
-- \- Any focus drift will result in a drift of the <u>new start HFD</u>
-  but not in the <u>new near HFD</u>.
-
-**Iterative parameters**
-
-- **Initial movement** in focuser steps. This is the movement we use
-  between measurement on the first iteration. It is then divided by two
-  every time we change the direction.
-- **Final movement** in focuser steps. When we reach this movement value
-  we consider we are at the focus. This is typically the focus tolerance
-  of your optical system.
 
 **Planet parameters**
 
@@ -605,51 +507,122 @@ width="200" />
   curve show flattening on the top you need to reduce this value. The
   default is the value measured for the dynamic focus during focuser
   calibration. The maximum focuser movement in and out of current
-  position will be (Number of points)\*(Movement between points)/2
+  position will be (Number of points)\*(Movement between points)/2 \*
+- The sharpness detection works better if there is a strong signal.
+  Expose long enough for a bright image of the the planet.
+
+**Options valid when running from a sequence**
+
+**Default behavior** (focuser): Select if you want to slew to a bright
+star or stay on the object you are imaging to do the auto-focus. Stay in
+place works faster and select this if you system picks up enough stars
+for focussing. This option can be selected object by object in the
+[target editor](sequence#target_editor). When the autofocus button is
+used in the Star profile tool it will always stay at the current
+position and in case of manually focussing select the target.
+
+**Focus star selection**:
+
+**Slew to focus star selected**, options:
+
+- <u>Slew to a near star of magnitude:</u>  
+  <img src="media/pref10-4.png" data-query="?300" width="300"
+  alt="pref10-4.png" />  
+  Select the magnitude of a star that give a good SNR for the auto-focus
+  operation using the above exposure time. The telescope is moved to a
+  nearby star of this magnitude to run the auto-focus. You can set here
+  the precision require for the slew to put the star in half the image
+  height. Use a lower precision than for [target slewing](#slew) to
+  speedup the process.
+- <u>Allow to select a brighter star for high filter exposure
+  factor</u>: the program can use a brighter star to avoid too long
+  exposure time with narrow band filter.
+- <u>Slew with precision of</u>: Minimum precision of the slew to the
+  focus star.
+
+**Stay in Place selected**, options:
+
+- <u>sensor area used for focusing</u>: set here the sensor area used
+  for focusing in percent of the sensor area. For small sensors select
+  100%. For large sensors you could set it at around 75% or less to
+  focus on the stars in the center of the image only. If you set it too
+  small then the star detection could fail in star poor areas.  
+  <img src="media/pref10-3.png" data-query="?300" width="300"
+  alt="pref10-3.png" />
+- <u>Pause guiding during autofocus</u> You must pause when using a OAG,
+  but it is recommended to continue guiding when using a separate guide
+  scope.
+
+If the auto-focus fails to find stars and the journaling to file is
+active, the image is saved in the same folder as the log so you can
+review them later to help to adjust the parameters. Counter measures for
+auto focus failure are, set exposure time longer, reduce focuser
+movements between points (The focus curve should typically reach twice
+the HFD value of the perfect focus), increase the used sensor area to
+100% or as a last resort use option “slew to focus star”.
 
 **Expert trick**
 
-At the bottom of the preference list, you can set a defocus amount to
-apply after the focus point is reached. This can help to image with a
-constant defocus value when doing photometry measurement with a color
-sensor.
+<img src="media/autofocus_guider.png" data-query="?400"
+width="400" alt="autofocus_guider.png" />
+
+For photometry: At the bottom of the preference list, you can set a
+**defocus amount** to apply after the focus point is reached. This can
+help to image with a constant defocus value when doing photometry
+measurement with a color sensor.
+
+For spectroscopy: The option **Autofocus using the OAG camera** is for
+use with a slit spectroscope or other case where it is not possible to
+use the main camera for focusing.  
+The guide camera is used to measure the stars reflected by the slit
+mirror.  
+In this case the **defocus amount** can be set to the difference of
+focus position between the guide camera and the spectroscope.
+
+It is possible to always **autofocus with a specific filter**. Use this
+option if you cannot autofocus with a narrow band filter, but be sure to
+set the [focus offset](preferences#focus) correctly.
 
 **Temperature compensation**  
 Temperature compensation and automatic triggering of autofocus after a
-temperature drop can be set in
-[Sequence](#Focuser_temperature_compensation)
+temperature drop can be set in the
+[Sequence](#Focuser_temperature_compensation) options.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Astrometry
 
-<img src="media/pref4.png" width="320" />
-<img src="media/pref5.png" width="320" />
-
-**Global options**  
-It is important the program know your telescope focal length to estimate
-the image scale to speedup the solving process. Enter telescope focal
-length, or if applicable for your driver, check the box to get it
-automatically.
-
-You can also adjust the timeout (in seconds) for a solve operation.
-
 **Software selection**  
 Select the software you want to use for the astrometry resolution of the
-images, you can use [astrometry.net](astrometry.net) ,
-[Star Locator Elbrus](Star Locator Elbrus) ,
-[PlateSolve 2](PlateSolve 2) or [ASTAP](ASTAP).
+images, you can use [ASTAP](ASTAP), [astrometry.net](astrometry.net) or
+[PlateSolve2/PlateSolve3](PlateSolve 2).
 
+You can also adjust the timeout (in seconds) for a solve operation.  
 For each software you can adjust a few option to make them work quickly
 and reliably with your images.
 
-**Astrometry.net options**  
-\* Maximum search radius: Is a tolerance in degrees to the telescope
-position. Set this value high enough if you use the plate solving to
-make a pointing model.
+**ASTAP options**
 
+<img src="media/pref4.png" data-query="?320" width="320"
+alt="pref4.png" />
+
+- Program folder: the folder you install the ASTAP program.
+- Maximum search radius: Is a tolerance in degrees to the telescope
+  position. As ASTAP is very fast there is no reason to change the 90°
+  default value.
+- Downsample: For large images (\>3000 pixels wide) select binning. It
+  is recommended to keep the default value of 0 that let ASTAP select
+  the best depending on the image size.
+
+**Astrometry.net options**  
+<img src="media/pref5.png" data-query="?320" width="320"
+alt="pref5.png" />
+
+- Maximum search radius: Is a tolerance in degrees to the telescope
+  position. Set this value high enough if you use the plate solving to
+  make a pointing model.
 - Scale tolerance: The tolerance on the pixel scale derived from the
   focal length and pixel size.
 - Downsample: the image by this factor. Use at least 4 or 8 for DSLR
@@ -674,86 +647,87 @@ make a pointing model.
   as the primary solution and retry with astrometry.net only if it fail
   because of difficult condition like half cloudy sky.
 
-<div style="page-break-before: always !important;"/> **Elbrus options**
+**PlateSolve 2/3 options**
 
-- Elbrus images folder: the folder where Elbrus wait for new images to
-  solve.
-- Images folder Unix path: **Unix only**, the unix path corresponding to
-  the previous one where CCDciel save the image for measurement.
+<img src="media/pref5a.png" data-query="?320" width="320"
+alt="pref5a.png" />
 
-<img src="media/pref4a.png" width="320" />
-<img src="media/pref5a.png" width="320" />
-
-**PlateSolve 2 options**
-
-- Program folder: the folder you install the PlateSolve2 program.
+- Program folder: the folder you install the PlateSolve2/PlateSolve3
+  program.
 - Wait after solve: the number of second the PlateSolve2 window remain
   visible after solving is complete.
 
-**ASTAP options**
-
-- Program folder: the folder you install the ASTAP program.
-- Maximum search radius: Is a tolerance in degrees to the telescope
-  position. As ASTAP is very fast there is no reason to change the 90°
-  default value.
-- Downsample: For large images (\>3000 pixels wide) select binning. It
-  is recommended to keep the default value of 0 that let ASTAP select
-  the best depending on the image size.
-
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Slewing
 
-<img src="media/pref6.png" width="350" />
+<img src="media/pref6.png" data-query="?350" width="350"
+alt="pref6.png" />
 
 You can adjust how to correct the mount position after plate solving a
 control picture.
 
-**Correction method**
+**Correction method**  
+\* **Mount sync** will send a Sync command to the mount after plate
+solving before to Slew at the requested coordinates.
 
-    ***Mount sync** will send a Sync command to the mount after plate solving before to Slew at the requested coordinates.
-    ***Pointing offset** will compute the RA/Dec offset and send to the mount a Slew to coordinates modified by this offset.
+- **Pointing offset** will compute the RA/Dec offset and send to the
+  mount a Slew to coordinates modified by this offset.
 
-If your mount allow to sync anywhere select "Mount sync", if not select
-"Pointing offset" to make the correction in software.  
-"Pointing offset" can be useful if your telescope use a pointing model,
+If your mount allow to sync anywhere select “Mount sync”, if not select
+“Pointing offset” to make the correction in software.  
+“Pointing offset” can be useful if your telescope use a pointing model,
 this avoid any problem by using Sync with the model, but this can result
 in a wrong position to be reported in other software.  
-With Eqmod it is best to disable the pointing model and select "Mount
-sync" here. With EQAscom, in Alignment/Sync select "Dialog based" and
-"Nearest point". With INDI EQmod select "sync mode=standard sync" and
-"alignment mode=nearest point".
+With Eqmod it is best to disable the pointing model and select “Mount
+sync” here. With EQAscom, in Alignment/Sync select “Dialog based” and
+“Nearest point”. With INDI EQmod select “sync mode=standard sync” and
+“alignment mode=nearest point”.
 
 **Pointing options**  
 Then set the precision you want/can reach and the maximum number of
 pointing/correction retry before to give up. Beware that any backlash in
 the mount drive can limit the possible precision.
 
-**Control exposure**
-
+**Control exposure**  
 If you define a [Finder camera](devices_setup#finder_camera) you can
-select which camera to use.
+select which camera to use.  
+It is important the program know your telescope focal length to estimate
+the image scale to speedup the solving process.  
+Enter the **telescope focal length**, or if applicable for your driver,
+check the box to get it automatically.
 
-Set the parameters (exposure time, gain, offset, binning and filter) for
-the control exposure. This must give enough stars with your
-telescope/camera combination for the astrometry resolver to work.
+Set the parameters (**exposure time, binning and filter**) for the
+control exposure. This must give enough stars with your telescope/camera
+combination for the astrometry resolver to work.  
+If your mount need some **time to stabilize** after the movement you can
+increase the delay to wait before to take the plate solving picture.  
+When using the finder camera you can specify an **alternative solver**,
+other than the main one.
 
-If your mount need some time to stabilize after the movement you can
-increase the delay to wait before to take the plate solving picture.
+**Sync the rotator**  
+When using the main camera it is possible to sync the rotator angle at
+each slew using the astrometry position angle.
 
-When using a separate finder, specify the **Focal length** and if you
-want to use an **alternative solver**, other than the main one for the
-main or guide camera.
+**Astrometry with offset** to avoid bright stars.  
+<img src="media/pref6a.png" data-query="?350" width="350"
+alt="pref6a.png" />  
+This option is visible when using a spectroscope with the finder camera
+and it is the same as the guide camera. Set the magnitude limit to
+restrict this function to bright star and the pointing offset. In this
+case the astrometry is done at this offset from the target before the
+telescope move to the final position.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Meridian
 
-<img src="media/pref11.png" width="350" />
+<img src="media/pref11.png" data-query="?350" width="350"
+alt="pref11.png" />
 
 Configure here what you want to do when the mount reach the meridian.
 
@@ -778,8 +752,14 @@ To avoid error during the flip procedure it is important the
 [mount](devices_setup#mount) and [program](preferences#observatory)
 observatory coordinates and time are set precisely.
 
-    *** Can track past meridian for:** the number of minute your mount can safely track past the meridian without flip. This depend on the declination, set the smaller value here.
-    * **No flip until past meridian for:** the minimum number of minute after the meridian we wait before to initiate the flip. Set this value to at least 10 minutes to avoid mount sync error near the meridian. You can set a negative value here to flip before the meridian, be sure the mount can accept that and support to set SideOfPier.
+- \*\* Can track past meridian for:\*\* the number of minute your mount
+  can safely track past the meridian without flip. This depend on the
+  declination, set the smaller value here.
+- **No flip until past meridian for:** the minimum number of minute
+  after the meridian we wait before to initiate the flip. Set this value
+  to at least 10 minutes to avoid mount sync error near the meridian.
+  You can set a negative value here to flip before the meridian, be sure
+  the mount can accept that and support to set SideOfPier.
 
 Actions to take as part of the meridian flip:
 
@@ -808,38 +788,58 @@ correctly.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Auto-guiding
 
-<img src="media/pref7.png" width="350" />
+**Software selection** Select your autoguiding software, this can be the
+[Internal guider](Internal guider), [PHD2](https://openphdguiding.org/),
+or only dithering using mount command.
 
-**Software selection** Select your autoguiding software, this can be
-[PHD2](https://openphdguiding.org/), [Internal guider](Internal guider),
-[Lin_Guider](https://sourceforge.net/projects/linguider/) or only
-dithering using mount command.
+**Internal guiders**  
+<img src="media/pref7.png" data-query="?350" width="350"
+alt="pref7.png" />
 
-**PHD2 options**  
-For **PHD2** you need to set the network name of the computer running
-PHD2 and the port number.  
-Check if you want to **start PHD2** if it is not running when
-connecting. Indicate the command to start PHD2, the default value
-correspond to the default PHD2 installation on the different platform.
+Setup the guide camera to use in the [devices
+setup](devices_setup#guide_camera).
 
 **Dithering**  
 Set the options for dithering between the exposure, the number of pixels
 (in the guide camera) and if you want to dither only in RA (if you have
-a lot of DEC backlash).  
-If the option **Dither while downloading from the camera** is checked
-the dithering will start as soon the previous exposure is complete,
-making profit of the image download time to advance on the dither.
+a lot of DEC backlash).
 
 **Settle tolerance**  
 The settle tolerance define how we consider the autoguiding as good
 after a dither operation or after it start.  
 It must stay within the number of pixel for Min.time. But we wait for
-the maximum of Timeout if this is not possible.  
+the maximum of Timeout if this is not possible.
+
+All the other internal guider specific settings are in the
+[Internal Guider](Internal Guider) tab.
+
+------------------------------------------------------------------------
+
+\<WRAP pagebreak /\>
+
+**PHD2 options**  
+
+<img src="media/pref7-phd.png" data-query="?350" width="350"
+alt="pref7-phd.png" />
+
+For **PHD2** you need to set the network name of the computer running
+PHD2 and the port number.  
+Check if you want to **start PHD2** if it is not running when
+connecting. Indicate the command to start PHD2, the default value
+correspond to the default PHD2 installation on the current platform.
+
+Define the **Dithering** and **Settle tolerance** options that have the
+same meaning as above.  
 Set also the maximum time to wait if a new calibration is required.
+
+If the option **Dither while downloading from the camera** is checked
+the dithering will start as soon the previous main camera exposure is
+complete, making profit of the image download time to advance on the
+dither.
 
 **Spectroscopy**  
 This set the guide lock position for use with a reflective slit
@@ -870,37 +870,12 @@ number of consecutive restart.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
-
-**Internal guiders**  
-Define the **Dithering** and **Settle tolerance** options that have the
-same meaning as above.  
-Setup the guide camera to use in the [devices
-setup](devices_setup#guide_camera).  
-All the internal guider specific settings are at the
-[Internal Guider](Internal Guider) tab.
-
-<img src="media/pref_7c.png" width="350" />
-
-------------------------------------------------------------------------
-
-**Lin_Guider options**  
-For **Lin_Guider** you can choose to communicate by a local Unix socket
-or by the TCP network, on Windows only the TCP option is available. The
-selection must correspond to the one in the Lin_Guider general setting.
-
-<img src="media/pref7b.png" width="350" />
-
-**Dithering**  
-Set the number of pixels for dithering between the exposure.
-
-------------------------------------------------------------------------
-
 **Dither only options**  
 With this option no auto-guiding is done but the program can initiate
 dithering between the exposure.
 
-<img src="media/pref_dither.png" width="300" />
+<img src="media/pref_dither.png" data-query="?300"
+width="300" alt="pref_dither.png" />
 
 Here you set the mean duration of the dithering guide pulse send to the
 mount. This duration depend on the imaging scale and the mount guide
@@ -909,11 +884,12 @@ stabilize after the dithering.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Dome
 
-<img src="media/pref16.png" width="350" />
+<img src="media/pref16.png" data-query="?350" width="350"
+alt="pref16.png" />
 
 The Dome preference let you configure if you want to automatically
 manage the dome with the mount park/unpark function.  
@@ -922,8 +898,8 @@ or unknown** there will be **NO** check for the safety before to open
 the dome. Use this setting only if your safety monitor is not functional
 until the dome is open.
 
-If you check the box **Automatically slave "Dome Park" to "Mount
-Park"**, every time you unpark the mount from CCDciel the sequence to
+If you check the box **Automatically slave “Dome Park” to “Mount
+Park”**, every time you unpark the mount from CCDciel the sequence to
 open and initialize the dome will be taken. And every time you request
 to park the mount the corresponding action to close and park the dome
 will be taken.
@@ -941,8 +917,8 @@ you want in the order require by your setup. For some configuration you
 need to open the dome first or unpark the telescope first.  
 If some action is not require by your setup just ignore it, you not need
 to fill all the rows. For example if unparking the dome also open the
-shutter select only "Unpark the Dome".  
-But be sure to put "Unpark the telescope" and "Park the telescope"
+shutter select only “Unpark the Dome”.  
+But be sure to put “Unpark the telescope” and “Park the telescope”
 somewhere, otherwise the telescope will never be unparked and any slew
 will fail.
 
@@ -951,11 +927,12 @@ time for the mechanical part to stabilize.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Planetarium
 
-<img src="media/pref8.png" width="350" />
+<img src="media/pref8.png" data-query="?350" width="350"
+alt="pref8.png" />
 
 Select the planetarium application you want to use.
 
@@ -969,24 +946,26 @@ You have the choice between [Skychart](http://www.ap-i.net/skychart).
 [Topcat](http://www.star.bris.ac.uk/~mbt/topcat/).
 
 Check if you want to **start Skychart/SAMP/HNSKY** if it is not running
-when connecting. Indicate the command to start the program, the default
-value correspond to the default installation on the different platform,
-but you may have to adapt for 32bit version on Win64 for example.
+when connecting. Indicate the command to start the program and eventual
+parameters, the default value correspond to the default installation on
+the different platform, but you may have to adapt for 32bit version on
+Win64 for example.
 
 There is two additional options for Skychart.
 
 - **Adjust the chart for the image frame** to automatically zoom and
   center when a frame is send. When unchecked the chart is not modified.
-- **Mark every astrometry result** when checked a mark is set on the
-  chart every time an image is plate solved.
+- **Update chart with every astrometry result** when checked a mark is
+  set on the chart every time an image is plate solved.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Weather station
 
-<img src="media/pref14.png" width="350" />
+<img src="media/pref14.png" data-query="?350" width="350"
+alt="pref14.png" />
 
 **Beware this settings will never close your observatory, even in case
 of rain!** See the [Safety monitor](preferences#safety_monitor) below if
@@ -1015,17 +994,22 @@ avoid to start/stop continuously if a sensor is just at the limit. See
 also if your driver can average the measurement over a period to avoid
 this behavior.
 
+A script can be defined to run every time the weather change between
+good and bad. The script receive the parameter 1 when the weather is
+good, 0 when it is bad.
+
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Safety monitor
 
-<img src="media/pref15.png" width="350" />
+<img src="media/pref15.png" data-query="?350" width="350"
+alt="pref15.png" />
 
 Select the actions you want to run when the Safety monitor detect
 dangerous conditions.  
-**Beware that by default it do nothing!**
+**Beware that by default it only stop the sequence!**
 
 The order to run the different actions depend on your specific equipment
 and need to be carefully tested.  
@@ -1034,30 +1018,36 @@ but maybe the mount need to be parked first. In this case you must also
 test what it do if the telescope cannot park because of cable
 disconnection or other reason.
 
-Use the function "Call external command" if you need additional actions
-not available in the dropdown list.
+It is mandatory to stop the current sequence, a sequence cannot run
+under dangerous condition. But you can move it’s row below other actions
+if need.
+
+Use the function “Run script” or “Call external command” if you need
+additional actions not available in the dropdown list.
 
 For two actions you need to set a parameter:
 
-- Show prompt : the time to wait before to continue automatically, in
+- Show prompt: the time to wait before to continue automatically, in
   seconds.
+- Run script: the script name and it’s parameters
 - Call external command: the full path of the command or script to be
   executed.
 
 If you configure the [Dome](#dome) operation to be slaved to the mount
-park/unpark you only need to use the "Park the telescope" action here to
+park/unpark you only need to use the “Park the telescope” action here to
 also park and close the dome as configured.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Sequence
 
-<img src="media/pref18.png" width="350" alt="pref18.png" />
+<img src="media/pref18.png" data-query="?350" width="350"
+alt="pref18.png" />
 
-This let you set some global actions taken during the execution of a
-sequence.
+This let you set some global actions taken during the [execution of a
+sequence](sequence).
 
 You can select to **Start new exposure as early as possible**, without
 waiting for the previous image to be saved and displayed. With this
@@ -1077,6 +1067,46 @@ without perturbation of the sequence.
 A trend of the measured HFD values is plotted in the trend tab of the
 [focus tool](en/documentation/star_profile).
 
+The measurement can also be used to trigger a new autofocus when the HFD
+change by more than a given percentage.
+
+The HFD Focus Monitoring goes through three states, each of which is
+logged when running:
+
+1.  Reset: All previous measurements and reference data is cleared. This
+    forces the process into the ‘measurement’ state.
+2.  Measurement: During this stage three images are collected and the
+    median HFD value is measured for each. After the third image is
+    collected and measured, the average of the three median HFD values
+    is calculated and this becomes the reference HFD going forward. When
+    completed the process enters the Active state.
+3.  Active: With each new image a running average of the median HFD is
+    calculated and this new average is compared to the reference HFD
+    from step 2. If the running average varies from the reference HFD by
+    the threshold percentage (specified in the Preference/Sequence/%
+    change HFD section), then an autofocus is triggered. If an autofocus
+    is triggered it goes back to the Reset state.
+
+An average is used in the initial reference HFD calculation, as well as
+for the ongoing active-state measurements, so a single bad image (e.g. a
+brief gust of wind or a period of bad seeing) doesn’t trigger an
+autofocus. By averaging these frames together it should only trigger an
+autofocus if the conditions continue, and should more properly represent
+changes in seeing rather than temporary issues with the mount, guiding,
+wind, etc. An autofocus can be triggered when HFD improves or degrades.
+
+**Run astrometry on every image**  
+This show the astrometry result in the log and unlock the following two
+options.  
+When the option to quickly start a new exposure is active the astrometry
+is skipped if the exposure time is shorter than the astrometry timeout.
+To plate solve short exposure images be sure to uncheck the first option
+above.
+
+**Save image with astrometry**  
+After the astrometry is successful the image is saved again with the
+astrometry result.
+
 **Recenter sequence target that drift**  
 For various reason you may observe the target to slowly drift in the
 image field during the night. The obvious symptom is large black border
@@ -1095,6 +1125,19 @@ time](sequence#add_a_step) in the sequence is larger than the
 The last point to check is the drift value you set here must be larger
 than 1.5x the [slew precision](preferences#slew) and also larger than 2x
 or 3x the [dithering](preferences#autoguider) if any.
+
+**Sequence Start/Stop at twilight**  
+The sequence option to start/stop [at
+dusk/dawn](sequence#set_the_begin_and_end_time) use the astronomical
+twilight by default. But there is case you can accept to image when the
+sky is a bit brighter.  
+Set here the (negative) elevation in degree you want for the Sun below
+the horizon. This can be adjusted between the Civil twilight (-12) and
+the astronomical twilight (-18).
+
+**Moon avoidance**  
+Set here the acceptable distance to the Moon when the corresponding
+Sequence [option](sequence#set_the_begin_and_end_time) is checked.
 
 #### Periodic autofocus
 
@@ -1139,11 +1182,12 @@ interval.
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Performance
 
-<img src="media/pref19.png" width="350" />
+<img src="media/pref19.png" data-query="?350" width="350"
+alt="pref19.png" />
 
 When using a computer with limited resource it is good to use this
 resources for the main job of capturing images as quickly as possible.
@@ -1165,15 +1209,16 @@ When the option to not display the images is set, you can temporarily
 change this behavior using a new button that appear on the right of the
 [visualisation](visualisation) tool
 
-![](media/visu2.png)
+![visu2.png](media/visu2.png)
 
 ------------------------------------------------------------------------
 
-<div style="page-break-before: always !important;"/>
+\<WRAP pagebreak /\>
 
 ## Notifications
 
-<img src="media/pref17.png" width="350" />
+<img src="media/pref17.png" data-query="?350" width="350"
+alt="pref17.png" />
 
 #### Email notification
 
@@ -1211,8 +1256,8 @@ destination mailbox for the message. Do not forget to also look at the
 Spam box.
 
 Then select the notifications you want to receive. It is probably best
-to start with all the notifications, then remove the "Sequence normal
-end" if you want to receive only error notifications.
+to start with all the notifications, then remove the “Sequence normal
+end” if you want to receive only error notifications.
 
 #### Voice notification
 

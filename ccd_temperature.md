@@ -1,6 +1,6 @@
 # Sensor Temperature Tool
 
-![](media/tool_ccdtemp.png)
+![tool_ccdtemp.png](media/tool_ccdtemp.png)
 
 With this tool you can set the camera cooling setpoint and read the
 current imaging sensor temperature.
@@ -14,5 +14,5 @@ To stop cooling un-check **Cooler**
 When active the cooler power level, in percent, is show.
 
 If you have configured a [maximum temperature
-rate](preferences#ccd_temperature) the button text change to "Cancel" to
+rate](preferences#ccd_temperature) the button text change to “Cancel” to
 let you cancel the current temperature change.

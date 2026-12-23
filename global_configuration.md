@@ -8,8 +8,12 @@ All this options will be stored in the current profile.
 There are a number of options for every part of the program and many can
 be [examined later](Preferences).
 
-<img src="media/pref1.png" width="290" />
-<img src="media/pref2.png" width="290" />
+<img src="media/pref1.png" data-query="?290" width="290"
+alt="pref1.png" />
+<img src="media/pref2.png" data-query="?290" width="290"
+alt="pref2.png" />
+<img src="media/pref12.png" data-query="?290" width="290"
+alt="pref12.png" />
 
 To start it is essential you set:
 
@@ -19,5 +23,6 @@ To start it is essential you set:
     several program functions.  
     It is also important the right observatory coordinates are set in
     the mount.
+4.  review and set the camera gain and offset to use.
 
 [Next tutorial \>\>](Focusing)

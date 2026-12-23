@@ -1,6 +1,6 @@
 # Safety monitor tool
 
-![](media/tool_safety.png)
+![tool_safety.png](media/tool_safety.png)
 
 This tool show the status of the safety monitor, when the light is green
 it is safe to open the observatory for observing, for example it not

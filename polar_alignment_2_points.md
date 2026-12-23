@@ -4,15 +4,9 @@ This tool is designed to be as quick and easy to use as possible to help
 to refine the mount polar alignment. It can be run on any part of the
 sky and not require pole visibility.
 
-To start the procedure select the menu **Tools -\> Polar alignment,
-without pole visibility**
-
-<img src="media/align1.png" class="align-right"
-width="250" />
-
 Before starting this tool the mount must be pole aligned as good as
 possible. The camera must be connected and the mount initialized to
-allow to slew and report it's coordinates.  
+allow to slew and report it’s coordinates.  
 It is very important the [observatory location](preferences#observatory)
 is set in the preferences and the computer time is set with a reasonable
 precision.  
@@ -21,22 +15,29 @@ and filter. Be sure this setting give a fast enough image refresh.
 If slewing is configured to use a finder camera, this finder is also
 used for the polar alignment.
 
-<img src="media/align2.png" width="220" />
+To start the procedure select the menu **Tools -\> Polar alignment,
+without pole visibility**
+
+<img src="media/align1.png" data-query="?250" width="250"
+alt="align1.png" />
 
 Select where you want to run the measurement. It is recommended to use
 one of the predefined option, but if all point to obstructed part of the
 sky you can define the azimuth and altitude of the two measurement
 points.
 
+<img src="media/align2.png" data-query="?220" width="220"
+alt="align2.png" />
+
 When ready click the **Start** button.
 
 ------------------------------------------------------------------------
 
-<img src="media/align4.png" class="align-right"
-width="250" />
+\<WRAP pagebreak /\> The telescope will move to the two points, take a
+preview image and plate solve.
 
-The telescope will move to the two points, take a preview image and
-plate solve.
+<img src="media/align4.png" data-query="?250" width="250"
+alt="align4.png" />
 
 After it complete, you have the choice to directly go to the adjustment
 screen with the **Next** button or to move the telescope a bit to show a
@@ -52,7 +53,7 @@ Then it show the correction to do on the mount in both the horizontal
 and vertical axis.
 
 <img src="media/align8.png" class="align-center"
-width="500" />
+data-query="?500" width="500" alt="align8.png" />
 
 The direction are to be interpreted this way:
 
@@ -97,7 +98,7 @@ When using a plate solving application that is fast enough, for example
 [ASTAP](ASTAP), you can check the box **Plate solve to update the
 correction**
 
-<img src="media/polar_astrometry.png" width="400" />
+![polar_astrometry.png](media/polar_astrometry.png)
 
 This continuously update the correction value in arc minutes for both
 direction.

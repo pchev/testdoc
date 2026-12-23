@@ -9,7 +9,7 @@ If the tool is not visible you can select it from the [Display](Display)
 menu. By default it is located in the Focus tab when using a single
 column.
 
-![spectra1.png](/en/documentation/spectra1.png)
+![spectra1.png](media/spectra1.png)
 
 Select if you want to show the average or maximum values, then press the
 button **Select area**.  
@@ -17,19 +17,19 @@ Mark the horizontal area you want on the image by pressing the Shift
 key + Left button and move the mouse. You can quickly select a full
 width area with a double click at the spectra position.
 
-![spectra2.png](/en/documentation/spectra2.png)
+![spectra2.png](media/spectra2.png)
 
 If required the scale is show in thousand ADU to save space.
 
-![spectra3.png](/en/documentation/spectra3.png)
+![spectra3.png](media/spectra3.png)
 
 The profile can be opened in a separate window with a click on the
-button <img src="/en/documentation/pin.png" data-query="?nolink"
+button <img src="media/pin.png" data-query="?nolink"
 alt="pin.png" /> on the top right.  
 The scale is show in ADU and pixel position because this is totally
 uncalibrated.
 
-![spectra4.png](/en/documentation/spectra4.png)
+![spectra4.png](media/spectra4.png)
 
 When you move the mouse over the graph it show the position and the
 spectra value, average or maximum, at this position.

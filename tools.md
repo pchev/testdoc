@@ -7,6 +7,10 @@ The **Tools** menu include some useful tools:
 
 ------------------------------------------------------------------------
 
+- [Measure telescope cone error](Cone error)
+
+<!-- -->
+
 - [Polar alignment without pole visibility](Polar alignment 2 points)
 
 <!-- -->

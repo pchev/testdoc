@@ -12,7 +12,7 @@ this preview frames have to transit by the network.
 The video tool appear in a new tab after the Sequence if the INDI camera
 you connected as video stream capability.
 
-<img src="media/tool_video.png" class="align-right"
+<img src="media/tool_video.png" data-query="?180"
 width="180" alt="tool_video.png" />
 
 Select the **Encoder** to use for the images frames. Use RAW for best

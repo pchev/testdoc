@@ -22,14 +22,14 @@ The important points to check in the configuration are:
   length taking account for any corrector or focal reducer. Do not trust
   any label on the equipment, the best way to get the real focal length
   is to do a [blind plate solving](http://nova.astrometry.net/), look at
-  the result for "Pixel scale" and use the formula:  
+  the result for “Pixel scale” and use the formula:  
   Focal_Length = 206.265 \* Pixel_Size / Pixel_Scale.
 - The telescope must return good enough coordinates to use as the
   starting point. The [astrometry options](preferences#astrometry)
-  "Maximum search radius" must be large enough for any error in the
+  “Maximum search radius” must be large enough for any error in the
   initial position.
 
-Then select the software to use and set any of it's specific
+Then select the software to use and set any of it’s specific
 [options](preferences#astrometry).
 
 When all is ready take a preview image that show enough stars, right

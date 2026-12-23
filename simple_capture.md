@@ -1,7 +1,7 @@
 # Tutorial 5. Simple capture
 
-<img src="media/capture.png" class="align-right"
-width="120" />
+<img src="media/capture.png" data-query="?200" width="200"
+alt="capture.png" />
 
 Open the [Capture](Capture) tab and set the required options:
 
@@ -26,7 +26,7 @@ reduces noise. Typically you set this on 1x1 or for large sensors on
 If you have a [filter](filters) wheel you can specifiy the filter to
 use.
 
-You can specify the [frame](frame) dimensions if you don't want to use
+You can specify the [frame](frame) dimensions if you don’t want to use
 the full sensor surface.
 
 If you have a rotator the green/red light indicate if it is
@@ -45,14 +45,19 @@ tracking status and the remaining time to reach the
 
 ------------------------------------------------------------------------
 
-The [status bar](status bar) shows the image number (count) in progress
-and the remaining exposure time  
-![](media/status_exp.png)  
+\<WRAP pagebreak /\> The [status bar](status bar) shows the image number
+(count) in progress and the remaining exposure time
+
+![status_exp.png](media/status_exp.png)
+
 After each exposure is finished, the image is shown and the file is
 saved according the settings. A message in the status bar indicates the
-last saved file  
-![](media/status_save.png)  
-it will continue for the number of exposures (=count) set.  
+last saved file
+
+![status_save.png](media/status_save.png)
+
+it will continue for the number of exposures (=count) set.
+
 After finishing you could change the filter and start the next series.
 Or automate it fully using a sequence.
 

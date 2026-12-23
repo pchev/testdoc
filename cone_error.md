@@ -1,12 +1,12 @@
 ## Measure telescope cone error
 
-<img src="/en/documentation/cone_error2.png" data-query="?400"
+<img src="media/cone_error2.png" data-query="?400"
 width="400" alt="cone_error2.png" />
 
 The “measure cone error” tool measures the slew error after a meridian
 flip. This slew error will be twice the cone error.
 
-<img src="/en/documentation/cone_error1.png" data-query="?400"
+<img src="media/cone_error1.png" data-query="?400"
 width="400" alt="cone_error1.png" />
 
 Cone error is a misalignment of the telescope axis away from or towards
@@ -48,7 +48,7 @@ The cone error is explained in this
 When using multiple camera in CCDciel an additional prompt ask the
 camera to use for the measurement.
 
-<img src="/en/documentation/cone_error3.png" data-query="?400"
+<img src="media/cone_error3.png" data-query="?400"
 width="400" alt="cone_error3.png" />
 
 This allow to first correct the cone error on the main instrument, then

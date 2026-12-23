@@ -23,8 +23,6 @@
   - [Bad pixel map](Bad pixel map)
   - [Dark frame](Dark frame)
   - [Flat frame](Flat frame)
-  - [Open reference image](Open reference image)
-  - [Clear reference image](Open reference image)
 - [Menu Edit](Edit)
 
 <!-- -->
@@ -50,6 +48,7 @@
         *[[Preferences#Files]]
         *[[Preferences#Observatory]]
         *[[Preferences#Camera]]
+        *[[Preferences#Custom image type]]
         *[[Preferences#Preview]]
         *[[Preferences#Flat]]
         *[[Preferences#Focus]]
@@ -65,11 +64,13 @@
         *[[Preferences#Sequence]]
         *[[Preferences#Performance]]
         *[[Preferences#Notifications]]
+      *[[Install script]]
       *[[INDI settings]] 
       *[[ASCOM settings]]
     * [[Tools|Menu Tools]]
       *[[View FITS header]]
       *[[Image statistics]]
+      *[[Cone error|Measure telescope cone error]]
       *[[Polar alignment 2 points|Polar alignment without pole visibility]]
       *[[Polar alignment|Polar alignment near the pole]]
       *[[collimation|Inspection and collimation]]
@@ -89,6 +90,7 @@
       *[[Safety monitor]]
       *[[Focuser]]
       *[[Star profile|Focus]]
+      *[[Spectral profile]]
       *[[Magnifier]]
       *[[Capture]]
       *[[Filters]]
@@ -98,6 +100,7 @@
       *[[Telescope mount]]
       *[[Dome]]
       *[[Switch]]
+      *[[Cover calibrator]]
       *[[Sequence]]
       *[[Video]]
       *[[Visualisation]]
@@ -107,8 +110,7 @@
     * [[Status bar]]
     * [[CCDciel status|CCDciel status web page]]
     * [[ccdscript|Scripting]]
-    * [[jsonrpc_reference|Python JSON-RPC interface]]
-    * [[script_reference|Pascal interface]]
+    * [[jsonrpc_reference|Script reference]]
     * [[cmdline|Command line options]]
     * [[Image preprocessing]]
 

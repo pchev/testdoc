@@ -1,4 +1,4 @@
-#### Windows subsystem for Linux
+#### Astrometry.net on Windows subsystem for Linux
 
 With Windows 10 or 11 64bit you can also install the [Windows subsystem
 for Linux](https://learn.microsoft.com/en-us/windows/wsl/). This let you

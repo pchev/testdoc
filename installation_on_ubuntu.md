@@ -2,21 +2,33 @@
 
 Bellow installation procedure uses only command line approach, because
 this is the simpler way to follow instructions just by copy-pasting the
-commands in terminal.
-
+commands in terminal. This instructions are tested with the currently
+supported versions of Debian and Ubuntu.  
 This same procedure can be used with any system using deb packages
-(Debian, Mint, Raspbian, ...)
+(Mint, Raspbian, …)
 
-CCDciel and it's dependency are available from the same repository as
-[Skychart](https://www.ap-i.net/skychart), but you need the unstable
-repository as long this program is in beta version only.
+This use a script with all the required command to setup the repository,
 
-1.  Install the public
-    key:`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 8B8B57C1AA716FC2`
-2.  Add Skychart unstable
-    repository:`sudo sh -c "echo deb http://www.ap-i.net/apt unstable main > /etc/apt/sources.list.d/skychart.list" `
-3.  Update repository:`sudo apt-get update`
-4.  Install CCDciel:`sudo apt-get install ccdciel`
+1.  Copy and paste this command to a terminal to install the repository:
+        bash <(wget -qO- https://raw.githubusercontent.com/pchev/skychart/master/setup_skychart_deb.sh) 
+
+    Be sure to select the Beta version because this program is in beta
+    version only.  
+    At this point you can install the program using the Software Center
+    or continue using the command line with the instruction below.
+2.  Update repository:
+        sudo apt update
+3.  Install CCDciel Qt6 on a recent distribution (from Debian Trixie,
+    Ubuntu 26.04):
+        sudo apt-get install ccdciel-qt6
+
+      
+    On an older distribution install CCDciel Qt5:
+        sudo apt-get install ccdciel
+
+When upgrading to a distribution that support the Qt6 version it is
+recommanded to install ccdciel-qt6, this automatically remove the old
+Qt5 package.
 
 See also the list of the [optional
 dependencies](start#external_dependencies) to install to take full

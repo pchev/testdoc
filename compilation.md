@@ -51,11 +51,11 @@ After the IDE restart you are ready to use the CCDciel source code.
 
 ### Compile CCDciel
 
-Open the Lazarus IDE, select the menu Project / Open project...  
+Open the Lazarus IDE, select the menu Project / Open project…  
 Navigate to ccdciel/src/, open the file ccdciel.lpi  
 Select the menu Run / Compile
 
-You can change the compilation option using the "Build mode" button.
+You can change the compilation option using the “Build mode” button.
 Most useful is to select Debug.
 
 ### Running and debugging the program
@@ -65,7 +65,7 @@ find the required data files.
 This suppose you also install the latest package for the program
 executable.  
 Select the menu Run / Run Parameters  
-In the field "Working directory" type the following depending on the
+In the field “Working directory” type the following depending on the
 system:  
 - Windows : C:\Program Files\CCDciel  
 - Mac: /Applications/CCDciel  

@@ -1,13 +1,13 @@
 # Tutorial 1. The program screen
 
 When you start the program you see the following screen:  
-<img src="media/default_screen.png" width="400"
-alt="default_screen.png" />
+<img src="media/default_screen.png" data-query="?400"
+width="400" alt="default_screen.png" />
 
 On the top you have the standard menu: [File](File), [Edit](Edit),
 [Tools](Tools), [Image](right_click_menu), [Display](Display),
 [Help](Help), and four menus with a icon: Connect, Focus, Capture and
-Sequence. The four menus with icons are the same as on the left tabbed
+Sequence. The four menus with icons are the same as on the right tabbed
 menus.
 
 These four tabbed menus are used for connecting the equipment, focusing
@@ -31,8 +31,8 @@ You can drag and drop every tool to another part of the screen. Just
 hold left mouse button down and drag the tool title to one of the screen
 border and drop it by releasing the mouse button.
 
-<img src="media/all_control.jpg" width="500"
-alt="all_control.jpg" />
+<img src="media/all_control.jpg" data-query="?500"
+width="500" alt="all_control.jpg" />
 
 If you have a large monitor, you can make all the controls visible at
 the same time without using the tabs. You can also adjust the width of

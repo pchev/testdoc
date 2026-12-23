@@ -8,7 +8,7 @@ purpose.
 Set the **Exposure time** and the **Binning** to use for the preview.  
 The camera lens **F-Stop** when using a supported INDI DSLR.
 
-This setting is totally independent of the [Capture](Capture) setting.
+This setting is totally independent of the [Capture](capture) setting.
 
 By default the **Gain** and **Offset** use the global setting from the
 [camera preferences](preferences#camera). This is the recommended way to
@@ -16,7 +16,7 @@ use the preview in the same conditions as the captures.
 
 If you want to experiment other values you can check the **Gain** box to
 unlock. But first look at the predefined truncation level in the
-[Visualisation](Visualisation) tool.  
+[Visualisation](visualisation) tool.  
 The values entered here are not used in the other part of the program
 and will reset to the default when the box is unchecked or the program
 is restarted.

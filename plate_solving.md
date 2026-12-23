@@ -51,4 +51,4 @@ When your images are reliably solved you can look at the next
 configuration tab, [Slew](preferences#slew). This set additional options
 to automatically position the telescope with a given precision.
 
-[Next tutorial \>\>](Automated sequence)
+[Next tutorial \>\>](automated_sequence)

@@ -5,7 +5,7 @@ quickly show the profile. This immediately give a better idea of what we
 get, and allow to check for a risk of saturation in some part of the
 spectra, specifically in emission lines.
 
-If the tool is not visible you can select it from the [Display](Display)
+If the tool is not visible you can select it from the [Display](display)
 menu. By default it is located in the Focus tab when using a single
 column.
 

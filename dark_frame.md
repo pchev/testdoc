@@ -1,6 +1,6 @@
 ## Dark frame
 
-With some camera it is difficult to use a [bad pixel map](bad pixel map)
+With some camera it is difficult to use a [bad pixel map](bad_pixel_map)
 to cleanup the auto-focus frames. In this case you can define here a
 dark frame that will be subtracted to remove the hot pixels.  
 Beware this processing require the dark frame is acquire with the global

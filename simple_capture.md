@@ -3,7 +3,7 @@
 <img src="media/capture.png" data-query="?200" width="200"
 alt="capture.png" />
 
-Open the [Capture](Capture) tab and set the required options:
+Open the [Capture](capture) tab and set the required options:
 
 - The exposure time
 - The binning
@@ -33,7 +33,7 @@ If you have a rotator the green/red light indicate if it is
 [calibrated](right_click_menu#resolve_and_sync_the_rotator) or not. Then
 you can set the rotation angle.
 
-And if you can control the [CCD temperature](CCD temperature) enter the
+And if you can control the [CCD temperature](ccd_temperature) enter the
 desired value in Setpoint, and click the Set button.
 
 When all settings are correct click on the START button to start
@@ -45,7 +45,7 @@ tracking status and the remaining time to reach the
 
 ------------------------------------------------------------------------
 
-\<WRAP pagebreak /\> The [status bar](status bar) shows the image number
+\<WRAP pagebreak /\> The [status bar](status_bar) shows the image number
 (count) in progress and the remaining exposure time
 
 ![status_exp.png](media/status_exp.png)

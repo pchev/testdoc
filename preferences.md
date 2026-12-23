@@ -19,7 +19,7 @@ the program.
 
 **Journaling**  
 The program record all the messages to a file. You can look at the log
-using the function in the [Help](Help) menu. It also save the images in
+using the function in the [Help](help) menu. It also save the images in
 the case the auto-focus fail to find stars or when plate solving fail,
 they can be used later to help to adjust the parameters.  
 The log file and failed auto-focus images are conserved for a period of
@@ -222,9 +222,9 @@ during the imaging session.
 - **Rotation** correct the alignment for field rotation. This require
   the [astrometry](preferences#astrometry) to be configured.
 - **Apply Dark and BPM** apply the setting from File -\>
-  [Dark frame](Dark frame) and File -\> [Bad pixel map](Bad pixel map).
+  [Dark frame](dark_frame) and file -\> [bad pixel map](bad_pixel_map).
 - **Apply Flat** apply the setting from File -\>
-  [Flat frame](Flat frame).
+  [Flat frame](flat_frame).
 - **Debayer** the image using the
   [preferences#preview](preferences#preview) setting.
 - **Floating point file** using 32bit FITS file. This ensure the maximum
@@ -289,7 +289,7 @@ threshold in ADU for this indicator.
 The **bad pixel map** prevent the auto-focus function to lock on a hot
 pixel.  
 Select the threshold for detection of hot pixels for the
-[bad pixel map](bad pixel map).
+[bad pixel map](bad_pixel_map).
 
 **Image cursor**  
 Select the type and size of mouse cursor you want over the image
@@ -301,7 +301,7 @@ crosshair display.
 
 **Video**  
 Check the box to show the Video tab if available for your camera.  
-Select the preview rate for the **video**. [Video](Video) require a
+Select the preview rate for the **video**. [Video](video) require a
 suitable camera and is available only with INDI devices.
 
 ------------------------------------------------------------------------
@@ -379,7 +379,7 @@ of the zoomed window for the single star and manual focus mode.
 <u>System is undersampled, accept one pixel star</u>: Normally a single
 pixel star is rejected as a hot pixel. If your optical configuration
 produce undersampled image with single pixel star you can check this
-box. But be careful to make a [bad pixel map](bad pixel map) to reject
+box. But be careful to make a [bad pixel map](bad_pixel_map) to reject
 the hot pixel.
 
 **Focuser correction**  
@@ -411,7 +411,7 @@ filter exposure factor” in the [\#auto-focus](#auto-focus) preference.
 **Temperature compensation**  
 Temperature compensation and automatic triggering of autofocus after a
 temperature drop can be set in tab
-[Sequence](#Focuser_temperature_compensation)
+[Sequence](#focuser_temperature_compensation)
 
 ------------------------------------------------------------------------
 
@@ -424,7 +424,7 @@ alt="pref10-1.png" />
 
 This section is initially empty. It can be hard to fill with the right
 values for your specific equipment. It is strongly suggested you use the
-[focuser calibration](focuser calibration) tool to set the correct
+[focuser calibration](focuser_calibration) tool to set the correct
 default parameters.
 
 After the tool is run it select the preferred Dynamic method. You can
@@ -586,7 +586,7 @@ set the [focus offset](preferences#focus) correctly.
 **Temperature compensation**  
 Temperature compensation and automatic triggering of autofocus after a
 temperature drop can be set in the
-[Sequence](#Focuser_temperature_compensation) options.
+[Sequence](#focuser_temperature_compensation) options.
 
 ------------------------------------------------------------------------
 
@@ -596,8 +596,8 @@ temperature drop can be set in the
 
 **Software selection**  
 Select the software you want to use for the astrometry resolution of the
-images, you can use [ASTAP](ASTAP), [astrometry.net](astrometry.net) or
-[PlateSolve2/PlateSolve3](PlateSolve 2).
+images, you can use [ASTAP](astap), [astrometry.net](astrometry.net) or
+[PlateSolve2/PlateSolve3](platesolve_2).
 
 You can also adjust the timeout (in seconds) for a solve operation.  
 For each software you can adjust a few option to make them work quickly
@@ -793,7 +793,7 @@ correctly.
 ## Auto-guiding
 
 **Software selection** Select your autoguiding software, this can be the
-[Internal guider](Internal guider), [PHD2](https://openphdguiding.org/),
+[Internal guider](internal_guider), [phd2](https://openphdguiding.org/),
 or only dithering using mount command.
 
 **Internal guiders**  
@@ -815,7 +815,7 @@ It must stay within the number of pixel for Min.time. But we wait for
 the maximum of Timeout if this is not possible.
 
 All the other internal guider specific settings are in the
-[Internal Guider](Internal Guider) tab.
+[Internal Guider](internal_guider) tab.
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 # Install Hyperleda database
 
-From the [right click menu](right click menu) you can draw an overlay
+From the [right click menu](right_click_menu) you can draw an overlay
 with the position and name of the objects in the image.  
 By default CCDciel use a database of 30’000 objects, if you need more
 faint objects you can install the Hyperleda database with more than 5

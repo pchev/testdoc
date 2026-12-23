@@ -1,12 +1,12 @@
 # Tutorial 3. Global configuration
 
 You access the global configuration from the menu
-**Edit-\>[Preferences](Preferences)**.
+**Edit-\>[Preferences](preferences)**.
 
 All this options will be stored in the current profile.
 
 There are a number of options for every part of the program and many can
-be [examined later](Preferences).
+be [examined later](preferences).
 
 <img src="media/pref1.png" data-query="?290" width="290"
 alt="pref1.png" />
@@ -25,4 +25,4 @@ To start it is essential you set:
     the mount.
 4.  review and set the camera gain and offset to use.
 
-[Next tutorial \>\>](Focusing)
+[Next tutorial \>\>](focusing)

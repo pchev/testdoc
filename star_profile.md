@@ -49,7 +49,7 @@ position to reach the minima of the red curve and the maxima of the
 green. The HFD is in red and the intensity in green.  
 Double click on the graphic to clear and start a new graph.  
 Move the mouse cursor on the curve to show the exact value in the
-[status bar](status bar).
+[status bar](status_bar).
 
 Each of this graphic can be opened in a separate window with a click on
 the button <img src="media/pin.png" data-query="?nolink"

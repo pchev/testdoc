@@ -16,7 +16,7 @@ Some help to use the software.
 
 <!-- -->
 
-- **CCDciel status** open the [CCDciel status](CCDciel status) page in a
+- **CCDciel status** open the [CCDciel status](ccdciel_status) page in a
   web browser
 
 <!-- -->

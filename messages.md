@@ -23,5 +23,5 @@ C:\Users\\your user name\]\AppData\Local\ccdciel\log
 
 Note that above folders are typically hidden.
 
-The [Help](Help) menu provide a quick access to this folder and the
+The [Help](help) menu provide a quick access to this folder and the
 current log file.

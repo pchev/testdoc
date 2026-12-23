@@ -2,17 +2,17 @@
 
 The **File** menu includes the following options:
 
-- [Open FITS or picture file](Open FITS or picture file)
-- [Save FITS file](Save FITS file)
-- [Save picture file](Save picture file)
+- [Open FITS or picture file](open_fits_or_picture_file)
+- [Save FITS file](save_fits_file)
+- [Save picture file](save_picture_file)
 
 ------------------------------------------------------------------------
 
-- [Bad pixel map](Bad pixel map)
-- [Dark frame](Dark frame)
-- [Flat frame](Flat frame)
+- [Bad pixel map](bad_pixel_map)
+- [Dark frame](dark_frame)
+- [Flat frame](flat_frame)
 
 ------------------------------------------------------------------------
 
 - Save configuration now
-- [Quit](Quit)
+- [Quit](quit)

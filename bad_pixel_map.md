@@ -73,4 +73,4 @@ Normally you should suppress maybe 5 to 30 hot pixels but you can go
 much higher.
 
 With some camera it is not possible to get a good result here. In this
-case use a [dark frame](dark frame) instead.
+case use a [dark frame](dark_frame) instead.

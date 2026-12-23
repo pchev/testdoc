@@ -32,7 +32,7 @@ You can set the gain and offset in CCDciel if this is implemented in the
 camera ASCOM or INDI driver.  
 Be sure to configure the gain/offset to use for the different operation
 in the [Camera preferences](preferences#camera).  
-A separate gain can be set temporarily in the [Preview](Preview) for
+A separate gain can be set temporarily in the [Preview](preview) for
 testing purpose.
 
 ### Are DSLR supported?
@@ -54,7 +54,7 @@ advantage of the information stored in the header. Most EXIF tags are
 recorded as FITS keywords.  
 To be able to change the ISO in CCDciel you have to
 [unlock](#can_i_change_the_gain_for_the_camera) the Gain setting.  
-LiveView is supported by the [Video](Video) tool.
+LiveView is supported by the [Video](video) tool.
 
 ### Camera image is very slow to download from remote computer
 
@@ -162,7 +162,7 @@ with a simple INDI client.
 
 Try the same operation in CCDciel with a simulator, this is the first
 thing to do to [isolate the
-problem](https://ascom-standards.org/About/ProblemSolving.htm). Both
+problem](https://ascom-standards.org/about/problemsolving.htm). Both
 ASCOM and INDI have many simulator drivers for all kind of devices. If
 you can reproduce the error with the simulator please open directly a
 new issue in the [CCDciel bug

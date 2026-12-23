@@ -29,7 +29,7 @@ picture 3x8 or 3x16 bit per pixel.
 The image is converted in 16 bit FITS format to show in the preview
 window.  
 If you want you can then save the picture to a FITS file using the menu
-[Save FITS file](Save FITS file).
+[Save FITS file](save_fits_file).
 
 Note CCDciel is not a multi-purpose FITS file viewer. It is intended to
 display images from the camera but it could fail displaying FITS files

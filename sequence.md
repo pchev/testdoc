@@ -183,7 +183,7 @@ the planetarium. No problem if you set the coordinate and name from the
 planetarium.  
 The planetarium must be set to follow the system time, otherwise the
 asteroid position is not updated.  
-When using the [internal guider](internal guider) you can automatically
+When using the [internal guider](internal_guider) you can automatically
 set the object motion and activate tracking on the object.  
 <img src="media/target_tracking.png" data-query="?200"
 width="200" alt="target_tracking.png" />
@@ -584,7 +584,7 @@ Give a description of the step that can be used to make a
 
 Set the type of frame, exposure time, binning, filter, number of
 exposure, F-Stop, autofocus, dither and script as in the
-[Capture](Capture) tool.
+[Capture](capture) tool.
 
 Check corresponding box if you want to run an auto-focus at the start of
 this step.  

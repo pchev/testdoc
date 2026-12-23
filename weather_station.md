@@ -12,7 +12,7 @@ For this tool to work you need to [setup the
 driver](devices_setup#weather_station) and eventually [configure the
 sensors limits](preferences#weather_station)
 
-This is related but independent of the [Safety monitor](Safety monitor).
+This is related but independent of the [Safety monitor](safety_monitor).
 
 The Detail button open a window with all the current sensors values:
 

@@ -2,14 +2,14 @@
 
 The **Edit** menu contain the configuration settings:
 
-    *[[Devices Setup]]
-    *[[Preferences]]
-    *[[Install script]]
+- [Devices Setup](devices_setup)
+- [Preferences](preferences)
+- [Install script](install_script)
 
 ------------------------------------------------------------------------
 
-    *[[INDI settings]] 
+- [INDI settings](indi_settings)
 
 ------------------------------------------------------------------------
 
-    *[[ASCOM settings]]
+- [ASCOM settings](ascom_settings)

@@ -35,7 +35,7 @@ exposure time is set to zero.
 If **Dithering** is required, put a checkmark and enter the image
 interval. Dithering requires the autoguider to be connected,
 [configured](preferences#autoguider) and guiding from the
-[Autoguider](Autoguider) tool before you start capturing.
+[Autoguider](autoguider) tool before you start capturing.
 
 if **Autofocus** is required, put a checkmark to the option you want. It
 is possible to refocus after a given number of image, after a

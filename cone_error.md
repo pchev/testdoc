@@ -43,7 +43,7 @@ move away from the puck.
 Exposure and binning settings are taken from the preview menu.
 
 The cone error is explained in this
-[video](https://www.youtube.com/watch?v=WatdQlPp22Y)
+[video](https://www.youtube.com/watch?v=watdqlpp22y)
 
 When using multiple camera in CCDciel an additional prompt ask the
 camera to use for the measurement.

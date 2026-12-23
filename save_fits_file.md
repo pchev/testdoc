@@ -12,4 +12,4 @@ automatically saved, but this can be useful to save an image taken with
 the Preview function or loaded with File -\> Open FITS file.
 
 Be careful this Preview image can be processed for bad pixel if you
-create a [bad pixel map](bad pixel map).
+create a [bad pixel map](bad_pixel_map).

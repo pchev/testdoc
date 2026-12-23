@@ -12,7 +12,7 @@ actions](preferences#safety_monitor) to take automatically when the
 condition change to bad.
 
 This is related but independent of the
-[Weather station](Weather station). Some sensors of the safety monitor
+[Weather station](weather_station). Some sensors of the safety monitor
 can be related to the weather but not only. You can also be interested
 to monitor the UPS status to be sure you have enough battery to close
 the dome in case of power outage.

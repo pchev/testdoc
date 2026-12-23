@@ -3,7 +3,7 @@
 ### Manual focus
 
 Point your telescope somewhere high in the sky and set the
-[Preview](Preview) exposure time and binning. Click on the Loop button.
+[Preview](preview) exposure time and binning. Click on the Loop button.
 
 ![tool_preview.png](media/tool_preview.png)
 
@@ -13,7 +13,7 @@ focuser to reduce the size. If you near the correct focus reduce the
 exposure time to 1 seconds less.
 
 Leave the preview looping and click on the Focus tab to show the
-[focuser](focuser) and [star profile](star profile)
+[focuser](focuser) and [star profile](star_profile)
 
 <img src="media/focusing.png" data-query="?300" width="300"
 alt="focusing.png" />
@@ -35,7 +35,7 @@ When ready uncheck “Manual focus aid”. \<WRAP pagebreak /\>
 ### Auto-focus
 
 To configure the auto-focus use the
-Tools-\>[focuser calibration](focuser calibration) to help you set the
+Tools-\>[focuser calibration](focuser_calibration) to help you set the
 different parameters specific to your setup.
 
 <img src="media/foccal4.png" data-query="?300" width="300"
@@ -46,4 +46,4 @@ preferences](preferences#auto-focus).
 
 ------------------------------------------------------------------------
 
-[Next tutorial \>\>](Simple capture)
+[Next tutorial \>\>](simple_capture)

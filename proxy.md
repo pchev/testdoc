@@ -2,7 +2,7 @@
 
 The Apache reverse proxy can be used to secure the connection when you
 access resources over the Internet. This concern the
-[CCDciel Status](CCDciel Status) page and the [ASCOM Remote
+[CCDciel Status](ccdciel_status) page and the [ASCOM Remote
 devices](devices_setup#ascom_remote_devices).
 
 You need a Apache web server running on a device accessible from the

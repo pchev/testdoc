@@ -3,7 +3,7 @@
 When you are a first time user, you have to select first the correct
 equipment drivers and set some settings.  
 The first time it is run the program will automatically open the
-**Edit-\>[devices setup](devices setup)** menu.
+**Edit-\>[devices setup](devices_setup)** menu.
 
 Create a new profile for your equipment.  
 All the devices and all the program options will be stored in this
@@ -17,7 +17,7 @@ The devices can be connected locally to your computer, or remotely via a
 INDI or ASCOM Alpaca. You can mix devices using different protocol and
 managed by different server.
 
-For [INDI](INDI) it is important the INDI server with all the driver is
+For [INDI](indi) it is important the INDI server with all the driver is
 running before you can click the **Get** button to list the available
 devices. You can use
 [IndiStarter](https://sourceforge.net/projects/indistarter/) for that.
@@ -25,7 +25,7 @@ devices. You can use
 <img src="media/devsetup_indi.png" data-query="?350"
 width="350" alt="devsetup_indi.png" />
 
-\<WRAP pagebreak /\> For [ASCOM](ASCOM) it is important you install the
+\<WRAP pagebreak /\> For [ASCOM](ascom) it is important you install the
 ASCOM platform and every required driver before to start CCDCiel.  
 ASCOM can also be connected remotely from CCDciel running on Linux or
 macOS.
@@ -69,7 +69,7 @@ device connection problem have look to the [log](messages) for an error
 indication.
 
 Devices with a connection problem could be disabled temporary in
-**Edit-\>[devices setup](devices setup)** menu. As a bare minimum only
+**Edit-\>[devices setup](devices_setup)** menu. As a bare minimum only
 an imaging camera is required to operate.
 
 [Next tutorial \>\>](global_configuration)

@@ -3,7 +3,7 @@
 This tool is designed to help to refine the mount polar alignment. It
 require the telescope ra axis to be pointed within 2 degrees of the
 celestial pole, if this is not possible use the method [without pole
-visibility](Polar alignment 2 points).
+visibility](polar_alignment_2_points).
 
 Before starting this tool the mount must be pole aligned as good as
 possible. For the northern hemisphere you could start by aiming at the
@@ -137,7 +137,7 @@ procedure until the polar error is small enough to show the two circle.
 ------------------------------------------------------------------------
 
 When using a plate solving application that is fast enough, for example
-[ASTAP](ASTAP), you can check the box **Plate solve to update the
+[ASTAP](astap), you can check the box **Plate solve to update the
 correction**
 
 <img src="media/polar_astrometry.png" data-query="?400"

@@ -13,7 +13,7 @@ rotation to match the celestial position angle.
 The light is red when the PA field is the rotator raw value without
 calibration.
 
-Use the [right click menu](right click menu) **Resolve and sync the
+Use the [right click menu](right_click_menu) **Resolve and sync the
 rotator** to calibrate the rotation angle. After that the light is green
 and PA field indicate the celestial position angle.
 

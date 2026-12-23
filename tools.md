@@ -2,29 +2,29 @@
 
 The **Tools** menu include some useful tools:
 
-- [View FITS header](View FITS header)
-- [Image statistics](Image statistics)
+- [View FITS header](view_fits_header)
+- [Image statistics](image_statistics)
 
 ------------------------------------------------------------------------
 
-- [Measure telescope cone error](Cone error)
+- [Measure telescope cone error](cone_error)
 
 <!-- -->
 
-- [Polar alignment without pole visibility](Polar alignment 2 points)
+- [Polar alignment without pole visibility](polar_alignment_2_points)
 
 <!-- -->
 
-- [Polar alignment near the pole](Polar alignment)
+- [Polar alignment near the pole](polar_alignment)
 
 <!-- -->
 
-- [Inspection and collimation](Collimation)
+- [Inspection and collimation](collimation)
 
 <!-- -->
 
-- [Focuser calibration](Focuser calibration)
+- [Focuser calibration](focuser_calibration)
 
 <!-- -->
 
-- [Sensor analysis](Sensor analysis)
+- [Sensor analysis](sensor_analysis)

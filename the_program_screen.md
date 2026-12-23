@@ -4,9 +4,9 @@ When you start the program you see the following screen:
 <img src="media/default_screen.png" data-query="?400"
 width="400" alt="default_screen.png" />
 
-On the top you have the standard menu: [File](File), [Edit](Edit),
-[Tools](Tools), [Image](right_click_menu), [Display](Display),
-[Help](Help), and four menus with a icon: Connect, Focus, Capture and
+On the top you have the standard menu: [File](file), [edit](edit),
+[Tools](tools), [image](right_click_menu), [display](display),
+[Help](help), and four menus with a icon: Connect, Focus, Capture and
 Sequence. The four menus with icons are the same as on the right tabbed
 menus.
 
@@ -19,9 +19,9 @@ messages.
 
 The taken or loaded images will be displayed in the middle.  
 The plate solving functions are available from the image
-[right click menu](right click menu).
+[right click menu](right_click_menu).
 
-The layout is customizable under the [Display](Display) menu for either
+The layout is customizable under the [Display](display) menu for either
 a small monitor or laptop. You can uncheck the Tools you not use, but
 this is done automatically to remove the tools for the devices not
 present in the current profile. The minimal screen size is 1024x600  

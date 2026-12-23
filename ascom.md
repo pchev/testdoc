@@ -10,7 +10,7 @@ manufacturer.
 With [Alpaca](https://www.ascom-alpaca.org/) you can use the device
 remotely, from another Windows computer, or from a computer running
 Linux or macOS. To get started install the [ASCOM Remote
-Server](https://github.com/ASCOMInitiative/ASCOMRemote/releases) on the
+Server](https://github.com/ascominitiative/ascomremote/releases) on the
 Windows computer where the devices are connected.
 
 A very important point when using Windows astronomy software is to  

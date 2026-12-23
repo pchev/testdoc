@@ -95,7 +95,7 @@ alignment procedure is complete.
 ------------------------------------------------------------------------
 
 When using a plate solving application that is fast enough, for example
-[ASTAP](ASTAP), you can check the box **Plate solve to update the
+[ASTAP](astap), you can check the box **Plate solve to update the
 correction**
 
 ![polar_astrometry.png](media/polar_astrometry.png)

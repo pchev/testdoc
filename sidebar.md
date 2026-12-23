@@ -4,26 +4,26 @@
 
 **Tutorial**
 
-- [The program screen](The program screen)
-- [Connecting the equipment](Connecting the equipment)
-- [Global configuration](Global configuration)
-- [Focusing](Focusing)
-- [Simple capture](Simple capture)
-- [Plate solving](Plate solving)
-- [Automated sequence](Automated sequence)
-- [Video tutorial](Video tutorial)
-- [FAQ](FAQ)
+- [The program screen](the_program_screen)
+- [Connecting the equipment](connecting_the_equipment)
+- [Global configuration](global_configuration)
+- [Focusing](focusing)
+- [Simple capture](simple_capture)
+- [Plate solving](plate_solving)
+- [Automated sequence](automated_sequence)
+- [Video tutorial](video_tutorial)
+- [FAQ](faq)
 
 **Reference Manual**
 
-- [Menu File](File)
-  - [Open FITS or picture file](Open FITS or picture file)
-  - [Save FITS file](Save FITS file)
-  - [Save picture file](Save picture file)
-  - [Bad pixel map](Bad pixel map)
-  - [Dark frame](Dark frame)
-  - [Flat frame](Flat frame)
-- [Menu Edit](Edit)
+- [Menu File](file)
+  - [Open FITS or picture file](open_fits_or_picture_file)
+  - [Save FITS file](save_fits_file)
+  - [Save picture file](save_picture_file)
+  - [Bad pixel map](bad_pixel_map)
+  - [Dark frame](dark_frame)
+  - [Flat frame](flat_frame)
+- [Menu Edit](edit)
 
 <!-- -->
 
@@ -116,10 +116,10 @@
 
 **Installation**
 
-- [Installation on Ubuntu, Debian](Installation on Ubuntu)
-- [Installation on Linux](Installation on Linux)
-- [Installation on Windows](Installation on Windows)
-- [Installation on macOS](Installation on Mac OS X)
-- [Installation of Hyperleda database](Hyperleda database)
-- [Compilation](Compilation)
+- [Installation on Ubuntu, Debian](installation_on_ubuntu)
+- [Installation on Linux](installation_on_linux)
+- [Installation on Windows](installation_on_windows)
+- [Installation on macOS](installation_on_mac_os_x)
+- [Installation of Hyperleda database](hyperleda_database)
+- [Compilation](compilation)
 - [External dependencies](start#external_dependencies)

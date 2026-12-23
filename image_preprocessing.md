@@ -65,7 +65,7 @@ case you must be careful of the following condition before to use them:
 
 The following descriptions will use a [sequence](sequence) as an
 example, but you can do the same by using directly the
-[Capture](Capture) and the [Script](Script) tools.
+[Capture](capture) and the [script](script) tools.
 
 First create a plan to take the bias frames:
 

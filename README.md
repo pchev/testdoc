@@ -4,45 +4,45 @@
 
 Start by this tutorial to quickly get an idea how the program work.
 
-- [The program screen](The program screen)
-- [Connecting the equipment](Connecting the equipment)
-- [Global configuration](Global configuration)
-- [Focusing](Focusing)
-- [Simple capture](Simple capture)
-- [Plate solving](Plate solving)
-- [Automated sequence](Automated sequence)
-- [Video tutorial](Video tutorial)
-- [FAQ](FAQ)
+- [The program screen](the_program_screen)
+- [Connecting the equipment](connecting_the_equipment)
+- [Global configuration](global_configuration)
+- [Focusing](focusing)
+- [Simple capture](simple_capture)
+- [Plate solving](plate_solving)
+- [Automated sequence](automated_sequence)
+- [Video tutorial](video_tutorial)
+- [FAQ](faq)
 
 ## Reference Manual
 
 This give detailed information on every program aspect. The pages follow
 the order of the main menu.
 
-- [Menu File](File)
-- [Menu Edit](Edit) with the devices and preferences setting
-- [Menu Tools](Tools)
+- [Menu File](file)
+- [Menu Edit](edit) with the devices and preferences setting
+- [Menu Tools](tools)
 - [Menu Image](right_click_menu) same as the image right click menu
 - [Menu Display](display) to show the different tool box
-- [Menu Help](Help)
-- [Status bar](Status bar)
-- [CCDciel status](CCDciel status) web page.
+- [Menu Help](help)
+- [Status bar](status_bar)
+- [CCDciel status](ccdciel_status) web page.
 - [Scripting](ccdscript)
 - [Script reference](jsonrpc_reference) for Python and other software.
 - [Command line options](cmdline)
-- [Image preprocessing](Image preprocessing)
+- [Image preprocessing](image_preprocessing)
 
 ## Installation
 
 To install the software look at the page corresponding to your computer.
 
-- [Installation on Ubuntu, Debian](Installation on Ubuntu)
-- [Installation on Linux](Installation on Linux)
-- [Installation on Windows](Installation on Windows)
-- [Installation on macOS](Installation on Mac OS X)
-- [Installation of Hyperleda database](Hyperleda database) (all
+- [Installation on Ubuntu, Debian](installation_on_ubuntu)
+- [Installation on Linux](installation_on_linux)
+- [Installation on Windows](installation_on_windows)
+- [Installation on macOS](installation_on_mac_os_x)
+- [Installation of Hyperleda database](hyperleda_database) (all
   computer)
-- [Compilation](Compilation) of the source code
+- [Compilation](compilation) of the source code
 
 \<WRAP pagebreak /\>
 
@@ -77,7 +77,7 @@ CCDciel make use of the following development tools:
 
 - [Free Pascal](https://www.freepascal.org/) compiler
 - [Lazarus](http://www.lazarus-ide.org) IDE and library
-- [BGRABitmap](http://wiki.freepascal.org/BGRABitmap) component
+- [BGRABitmap](http://wiki.freepascal.org/bgrabitmap) component
 - [Synapse](https://www.ararat.cz/synapse) library
 - [WCSTools](http://tdc-www.harvard.edu/wcstools/) library
 - [LibRaw](https://www.libraw.org/) library

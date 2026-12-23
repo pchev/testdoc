@@ -1,7 +1,7 @@
 # Installation on Linux
 
 If your Linux system use deb packages,see [Installation on Ubuntu,
-Debian](Installation on Ubuntu).
+Debian](installation_on_ubuntu).
 
 On Fedora you can install ccdciel packaged with the system.
 

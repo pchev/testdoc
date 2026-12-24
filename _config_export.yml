@@ -21,6 +21,8 @@
 title: Test doc
 email: your-email@example.com
 description: Test documentation
+logo: "ccdciel.png"
+favicon_ico: "favicon.ico"
 
 remote_theme: just-the-docs/just-the-docs
 enable_dark_mode_toggle: false

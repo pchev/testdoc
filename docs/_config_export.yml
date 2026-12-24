@@ -25,7 +25,7 @@ description: Test documentation
 remote_theme: just-the-docs/just-the-docs
 enable_dark_mode_toggle: false
 
-search_enabled: true
+search_enabled: false
 search_tokenizer_separator: /[\s/]+/
 heading_anchors: true
 back_to_top: true

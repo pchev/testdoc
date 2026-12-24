@@ -785,7 +785,7 @@ correctly.
 ## Auto-guiding
 
 **Software selection** Select your autoguiding software, this can be the
-[Internal guider](Internal_guider), [PHD2](https://openphdguiding.org/),
+[Internal guider](internal_guider), [PHD2](https://openphdguiding.org/),
 or only dithering using mount command.
 
 **Internal guiders**  
@@ -1051,7 +1051,7 @@ must be at least of 30 seconds to let the time for this measurement
 without perturbation of the sequence.
 
 A trend of the measured HFD values is plotted in the trend tab of the
-[focus tool](en/documentation/star_profile).
+[focus tool](star_profile).
 
 The measurement can also be used to trigger a new autofocus when the HFD
 change by more than a given percentage.

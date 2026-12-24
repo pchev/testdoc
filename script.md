@@ -19,7 +19,7 @@ the script name.
 
 This create a new script with the following template, see the full
 [reference documentation](jsonrpc_reference) and how to use the
-[editor]([[ccdscript) for the details.
+[editor](ccdscript) for the details.
 
     # Python program for CCDciel
     # see: https://www.ap-i.net/ccdcielmedia/jsonrpc_reference

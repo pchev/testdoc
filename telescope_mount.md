@@ -23,9 +23,14 @@ alt="tool_goto.png" />
 
 There is tree way to define the new telescope coordinates:
 
-    *Enter an object name and click **Search** to get the position from the internal database, if not found and you are connected to Internet, it continue the search using Simbad and NED online.
-    *Select the object in the connected [[planetarium]].
-    *Type directly the RA and Dec J2000 coordinates, using decimal value or the hms/dms format with a variety of separator .\\ {{:en:documentation:tool_goto2.png?200|}}
+- Enter an object name and click **Search** to get the position from the
+  internal database, if not found and you are connected to Internet, it
+  continue the search using Simbad and NED online.
+- Select the object in the connected [planetarium](planetarium).
+- Type directly the RA and Dec J2000 coordinates, using decimal value or
+  the hms/dms format with a variety of separator .  
+  <img src="media/tool_goto2.png" data-query="?200"
+  width="200" alt="tool_goto2.png" />
 
 After the coordinates are entered, the target Azimuth and Elevation is
 show, so you can check if it is safe to slew the telescope there.

@@ -20,8 +20,7 @@ least 45 degrees away from the celestial pole, click on the
 Once calibration is finished click on the **Guide** button an check if
 guiding is satisfactory. Tune the **Gain** and **Hysteresis** settings
 if required. For the best star detection sensitivity make a master dark
-for dark subtraction in guider [tab
-camera](media/internal_guider#tab_camera).
+for dark subtraction in guider [tab camera](#tab_camera).
 
 The trend scale can be adjusted with the up/down button in the graph.
 The trend unit is default in pixels. With the checkmark “in the XY-graph
@@ -74,19 +73,19 @@ calibration phase one is finished without errors you can start guiding.
 
 Note that as soon you slew to the other side of the meridian and start
 guiding a quick second calibration phase will be executed only to test
-the pulse direction. For more details se section t[ab
-advance](media/internal_guider#tab_advanced).
+the pulse direction. For more details se section [tab
+advance](#tab_advanced).
 
 Once the full calibration is done no more calibration is required unless
 you change something in your setup like binning setting, a new camera or
 telescope. The calibration is saved with the CCDCiel settings.
 
-Set in [tab camera](media/internal_guider#tab_camera) the
-guider exposure time to a value between 3 and 5 seconds. Start a simple
-looping with the **Loop** button and check if the guider camera is in
-focus and some stars are visible. Stop the loop and go to the **Guider**
-tab and click on button **Calibrate**. After a few minutes maximum the
-calibration should be completed.
+Set in [tab camera](#tab_camera) the guider exposure time to a value
+between 3 and 5 seconds. Start a simple looping with the **Loop** button
+and check if the guider camera is in focus and some stars are visible.
+Stop the loop and go to the **Guider** tab and click on button
+**Calibrate**. After a few minutes maximum the calibration should be
+completed.
 
 <u>Backlash calibration</u>: This measures the backlash when the
 direction of the declination movement changes. The measured value is
@@ -105,10 +104,10 @@ in place of the main image. This is useful for focusing the guide camera
 for example.
 
 Guiding is started with the **Guide** button in the first [tab
-guider](media/internal_guider#tab_guider). Star detection is
-fully automatic. Even if guiding is interrupted by a cloud, the guiding
-software will recover automatically and continue with guiding unless an
-other action is programmed in a sequence.
+guider](#tab_guider). Star detection is fully automatic. Even if guiding
+is interrupted by a cloud, the guiding software will recover
+automatically and continue with guiding unless an other action is
+programmed in a sequence.
 
 For control there are two settings available for both right ascension
 and declination.

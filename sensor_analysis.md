@@ -13,7 +13,7 @@ and Offset if available”. After using the tool you can uncheck it.
 
 The recorded data values can be copied to a spreadsheet/word-processor.
 
-![](analysis1.png)
+![analysis1.png](media/analysis1.png)
 
 In the main windows you can set the gains to test. If the camera allow
 to set the offset it is very important you set a value as low as
@@ -31,7 +31,7 @@ be required to increase it to 1000 seconds. The dark current test will
 abort is the difference recorderd is two or less adu.
 
 
-Actual gain in e-/adu:![](analysis2.png)
+Actual gain in e-/adu:![analysis2.png](media/analysis2.png)
 
 Read noise for each gain. One line is for the pure read noise. The
 second line is for the combination of read noise and random telegraph
@@ -43,23 +43,25 @@ read noise including RTN := stdev(bias1-bias2)/sqrt(2)
 read noise excluding RTN := stdev2(bias1-bias2)/sqrt(2) where stdev2 is
 using sigma clipping to remove hot pixels.
 
-![](analysis3.png)
+![analysis3.png](media/analysis3.png)
 
 
-Full well capacity: ![](analysis4.png)
+Full well capacity: ![analysis4.png](media/analysis4.png)
 
 Charge persistence (cmos image lag). The bars indicate the median dark
 pixel values. This dark series is taken directly after the last flat. If
 the first bar is higher then the second bar (both are for the same
 camera gain) then there is some minor charge persistent. So there is
 some charge left from the previous flat image. The height & values of
-the other bars can be influenced by the gain setting.![](analysis5.png)
+the other bars can be influenced by the gain
+setting.![analysis5.png](media/analysis5.png)
 
 Dark current. The red line indicates the total measurable noise
 including the random telegraph noise. For some modern cameras it could
 be required to increase the default dark exposure from 400 up to 1000
 seconds. The dark current test will take two dark so the duration will
-double the exposure time.![](analysis6.png)
+double the exposure
+time.![analysis6.png](media/analysis6.png)
 
 Camera info from the camera driver:
 
@@ -69,4 +71,4 @@ the noise. For a clean Gaussian noise only 0.27% of the pixels exceed
 this value. Any more then 0.27% is defined as RTN. The noise sigma value
 is determined using a sigma clip routine.
 
-![](analysis7.png)
+![analysis7.png](media/analysis7.png)

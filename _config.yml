@@ -30,6 +30,6 @@ search_tokenizer_separator: /[\s/]+/
 heading_anchors: true
 back_to_top: true
 back_to_top_text: "Back to top"
-color_scheme: "light"
+color_scheme: "dark"
 
 
